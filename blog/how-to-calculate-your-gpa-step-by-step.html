@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>How to Calculate Your GPA (Step-by-Step) | Omni Free Blog</title>
+<meta name="description" content="Learn how to calculate your GPA step by step: the 4.0 scale, a worked semester example with credit hours, cumulative GPA, weighted vs unweighted, percentage conversion, and common mistakes to avoid." />
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/blog/how-to-calculate-your-gpa-step-by-step.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How to Calculate Your GPA (Step-by-Step) | Omni Free Blog" />
+<meta property="og:description" content="A clear step-by-step guide to calculating semester and cumulative GPA on the 4.0 scale, with a worked example, weighted vs unweighted explained, and percentage conversion." />
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/blog/how-to-calculate-your-gpa-step-by-step.html" />
+<meta property="og:site_name" content="Omni Free" />
+<meta property="article:published_time" content="2026-11-08" />
+<meta property="article:author" content="Yawar Rawi" />
+<meta property="article:section" content="Study Tools" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="How to Calculate Your GPA (Step-by-Step) | Omni Free Blog" />
+<meta name="twitter:description" content="Step-by-step GPA calculation: 4.0 scale table, worked example, cumulative GPA, weighted vs unweighted, and percentage conversion." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Calculate Your GPA (Step-by-Step)",
+  "description": "Learn how to calculate your GPA step by step: the 4.0 scale, a worked semester example with credit hours, cumulative GPA, weighted vs unweighted, percentage conversion, and common mistakes to avoid.",
+  "datePublished": "2026-11-08",
+  "dateModified": "2026-11-08",
+  "author": { "@type": "Person", "name": "Yawar Rawi" },
+  "publisher": { "@type": "Organization", "name": "Omni Free" },
+  "mainEntityOfPage": "https://sigmapack4-design.github.io/omni-free/blog/how-to-calculate-your-gpa-step-by-step.html",
+  "articleSection": "Study Tools"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a good GPA?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on your goals. A 3.0 (B average) is generally considered solid, a 3.5 and above is strong for most college and scholarship applications, and a 3.7+ is highly competitive. What matters most is the requirement of the school, program, or employer you are aiming for, so check their stated minimum rather than chasing a universal number." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an F count in my GPA?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. An F is worth 0 grade points, but the course's credit hours still count in the total you divide by. That is why a single F in a high-credit course can pull your GPA down sharply — it adds credits to the denominator without adding any points to the numerator." }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I raise my GPA?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Focus on high-credit courses first, because each grade there moves your average the most. Retaking a failed or very low course can help if your school replaces the old grade — check your institution's retake policy. Otherwise, consistent B+ and A grades in new courses raise your cumulative GPA gradually, semester by semester." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between semester GPA and cumulative GPA?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Semester GPA covers only the courses you took in one term. Cumulative GPA combines every graded course across all semesters into a single average, weighted by credit hours. Your cumulative GPA changes more slowly over time because each new semester is averaged against a growing total of credits." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a GPA be higher than 4.0?",
+      "acceptedAnswer": { "@type": "Answer", "text": "On an unweighted scale, no — 4.0 is the maximum. On a weighted scale, yes: schools that give bonus points for honours, AP, or IB courses often use a 5.0 scale, so a weighted GPA can exceed 4.0. Always check which scale a GPA is reported on before comparing two students or schools." }
+    }
+  ]
+}
+</script>
+<script>
+  // Gate reveal animations on JS availability before first paint.
+  document.documentElement.classList.add('js-anim');
+</script>
+<style>
+  :root{
+    --navy:#0F172A;
+    --blue:#2563EB;
+    --blue-dark:#1D4ED8;
+    --orange:#F97316;
+    --bg:#FFFFFF;
+    --bg-soft:#F6F8FC;
+    --surface:#FFFFFF;
+    --ink:#0F172A;
+    --ink-soft:#3D4A63;
+    --ink-mute:#64748B;
+    --line:#E2E8F0;
+    --table-head:#0F172A;
+    --table-head-ink:#FFFFFF;
+    --row-alt:#F6F8FC;
+    --code-bg:#EEF2F9;
+    --shadow:0 10px 30px rgba(15,23,42,.08);
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0B1120;
+      --bg-soft:#0F172A;
+      --surface:#111C33;
+      --ink:#E8EDF6;
+      --ink-soft:#B9C4D8;
+      --ink-mute:#8B99B5;
+      --line:#22304D;
+      --table-head:#1E3A8A;
+      --row-alt:#0D1730;
+      --code-bg:#1A2745;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0B1120;
+    --bg-soft:#0F172A;
+    --surface:#111C33;
+    --ink:#E8EDF6;
+    --ink-soft:#B9C4D8;
+    --ink-mute:#8B99B5;
+    --line:#22304D;
+    --table-head:#1E3A8A;
+    --row-alt:#0D1730;
+    --code-bg:#1A2745;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Plus Jakarta Sans','Inter',sans-serif;line-height:1.25;color:var(--ink);}
+  a{color:var(--blue);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:color-mix(in srgb, var(--bg) 82%, transparent);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    max-width:1120px;margin:0 auto;padding:0 20px;
+    height:64px;display:flex;align-items:center;gap:16px;
+  }
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.2rem;color:var(--ink);letter-spacing:-.01em;}
+  .logo:hover{text-decoration:none;}
+  .logo-mark{width:34px;height:34px;flex:none;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--navy));display:flex;align-items:center;justify-content:center;}
+  .logo-mark svg{display:block;}
+  .logo em{font-style:normal;color:var(--orange);}
+  .main-nav{margin-left:auto;display:flex;align-items:center;gap:28px;}
+  .main-nav a{color:var(--ink-soft);font-weight:500;font-size:.95rem;}
+  .main-nav a:hover{color:var(--blue);text-decoration:none;}
+  .header-actions{margin-left:auto;display:flex;align-items:center;gap:10px;}
+  .main-nav + .header-actions{margin-left:0;}
+  .icon-btn{
+    width:40px;height:40px;border-radius:10px;border:1px solid var(--line);
+    background:var(--surface);color:var(--ink);cursor:pointer;
+    display:flex;align-items:center;justify-content:center;flex:none;
+  }
+  .icon-btn:hover{border-color:var(--blue);color:var(--blue);}
+  .icon-btn svg{display:block;}
+  .menu-btn{display:none;}
+  .mobile-nav{display:none;border-top:1px solid var(--line);padding:10px 20px 16px;background:var(--bg);}
+  .mobile-nav.open{display:block;}
+  .mobile-nav a{display:block;padding:10px 4px;color:var(--ink-soft);font-weight:500;border-bottom:1px solid var(--line);}
+  .mobile-nav a:last-child{border-bottom:none;}
+  @media (max-width:760px){
+    .main-nav{display:none;}
+    .menu-btn{display:flex;}
+    .header-actions{margin-left:auto;}
+  }
+
+  /* ---------- Article ---------- */
+  .article-wrap{max-width:780px;margin:0 auto;padding:36px 20px 70px;}
+  .back-link{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:.92rem;color:var(--ink-soft);margin-bottom:26px;}
+  .back-link:hover{color:var(--blue);text-decoration:none;}
+  .cat-pill{display:inline-block;background:rgba(249,115,22,.12);color:var(--orange);font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:16px;}
+  h1{font-size:2.35rem;font-weight:800;letter-spacing:-.02em;margin:0 0 14px;}
+  .meta-line{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--ink-mute);font-size:.92rem;padding-bottom:26px;border-bottom:1px solid var(--line);margin-bottom:30px;}
+  .meta-line span{display:inline-flex;align-items:center;gap:6px;}
+  .lede{font-size:1.13rem;color:var(--ink-soft);line-height:1.7;}
+  article h2{font-size:1.55rem;font-weight:700;letter-spacing:-.01em;margin:44px 0 12px;}
+  article h3{font-size:1.18rem;font-weight:700;margin:30px 0 8px;}
+  article p{margin:0 0 16px;color:var(--ink-soft);}
+  article p strong, article li strong{color:var(--ink);}
+  article ul, article ol{margin:0 0 18px;padding-left:24px;color:var(--ink-soft);}
+  article li{margin-bottom:8px;}
+  article a{font-weight:500;}
+
+  .formula{
+    background:var(--code-bg);border:1px solid var(--line);border-radius:12px;
+    padding:16px 20px;margin:20px 0 24px;
+    font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1.05rem;color:var(--ink);
+    text-align:center;
+  }
+  .formula small{display:block;font-family:'Inter',sans-serif;font-weight:400;font-size:.88rem;color:var(--ink-mute);margin-top:6px;}
+
+  table{width:100%;border-collapse:collapse;margin:20px 0 26px;font-size:.95rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  caption{text-align:left;font-weight:600;color:var(--ink-mute);font-size:.88rem;padding:0 0 8px;}
+  th{background:var(--table-head);color:var(--table-head-ink);font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;text-align:left;padding:11px 14px;}
+  td{padding:10px 14px;border-top:1px solid var(--line);color:var(--ink-soft);}
+  td:first-child{font-weight:600;color:var(--ink);}
+  tbody tr:nth-child(even) td{background:var(--row-alt);}
+  .num{text-align:right;font-variant-numeric:tabular-nums;}
+  th.num{text-align:right;}
+  tr.total td{font-weight:700;color:var(--ink);border-top:2px solid var(--orange);background:transparent;}
+
+  .steps{counter-reset:step;list-style:none;padding:0;margin:22px 0 8px;}
+  .steps li{counter-increment:step;position:relative;padding:0 0 20px 58px;margin:0;}
+  .steps li::before{
+    content:counter(step);position:absolute;left:0;top:2px;
+    width:38px;height:38px;border-radius:50%;
+    background:var(--blue);color:#fff;
+    font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1rem;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .steps li:not(:last-child)::after{content:"";position:absolute;left:18px;top:48px;bottom:2px;width:2px;background:var(--line);}
+  .steps h3{margin:4px 0 6px;}
+  .steps p{margin:0;}
+
+  .note{
+    border:1px solid var(--line);border-left:4px solid var(--orange);
+    background:var(--bg-soft);border-radius:10px;padding:14px 18px;margin:22px 0;
+  }
+  .note p{margin:0;font-size:.96rem;}
+
+  .cta-card{
+    margin:48px 0 8px;border-radius:16px;padding:30px 28px;
+    background:linear-gradient(135deg,var(--navy),#1E3A8A);color:#fff;
+    box-shadow:var(--shadow);
+  }
+  .cta-card h2{color:#fff;margin:0 0 10px;font-size:1.45rem;}
+  .cta-card p{color:#C7D3EA;margin:0 0 20px;}
+  .cta-btn{
+    display:inline-block;background:var(--orange);color:#fff;font-weight:700;
+    font-family:'Plus Jakarta Sans',sans-serif;padding:13px 26px;border-radius:11px;font-size:1rem;
+  }
+  .cta-btn:hover{background:#EA580C;text-decoration:none;}
+
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:18px 20px;margin-bottom:12px;}
+  .faq-item h3{margin:0 0 6px;font-size:1.05rem;}
+  .faq-item p{margin:0;font-size:.97rem;}
+
+  /* ---------- Footer ---------- */
+  .site-footer{border-top:1px solid var(--line);background:var(--bg-soft);margin-top:20px;}
+  .footer-inner{max-width:1120px;margin:0 auto;padding:38px 20px 30px;display:flex;flex-wrap:wrap;gap:26px 48px;justify-content:space-between;}
+  .footer-brand{max-width:320px;}
+  .footer-brand p{color:var(--ink-mute);font-size:.92rem;margin:10px 0 0;line-height:1.6;}
+  .footer-col h3{font-size:.95rem;margin:0 0 12px;}
+  .footer-col a{display:block;color:var(--ink-soft);font-size:.93rem;padding:4px 0;}
+  .footer-col a:hover{color:var(--blue);text-decoration:none;}
+  .footer-bottom{border-top:1px solid var(--line);padding:16px 20px;text-align:center;color:var(--ink-mute);font-size:.88rem;}
+  .footer-bottom strong{color:var(--ink-soft);}
+
+  /* ---------- Back to top ---------- */
+  .to-top{
+    position:fixed;right:20px;bottom:20px;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--blue);color:#fff;box-shadow:var(--shadow);
+    display:flex;align-items:center;justify-content:center;
+    opacity:0;pointer-events:none;transform:translateY(10px);visibility:hidden;
+    transition:opacity .3s ease,transform .3s ease,visibility .3s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:none;visibility:visible;}
+  .to-top:hover{background:var(--blue-dark);}
+
+  /* ---------- Reveal animations (corrected, position-aware system) ---------- */
+  .js-anim [data-reveal]{
+    opacity:0;transform:translateY(56px);
+    transition:opacity .95s ease,transform .95s ease;
+  }
+  .js-anim [data-reveal].revealed{opacity:1;transform:none;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .js-anim [data-reveal]{opacity:1;transform:none;transition:none;}
+    .to-top{transition:none;}
+  }
+  @media (max-width:600px){
+    h1{font-size:1.85rem;}
+    article h2{font-size:1.35rem;}
+    body{font-size:16px;}
+    th,td{padding:9px 10px;}
+    .cta-card{padding:24px 20px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="../index.html" aria-label="Omni Free home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="#F97316" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" fill="#fff"/></svg>
+      </span>
+      Omni<em>Free</em>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../calculators.html">Calculators</a>
+      <a href="../blog.html">Blog</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+        <svg id="themeIconMoon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg id="themeIconSun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="../index.html">Home</a>
+    <a href="../calculators.html">Calculators</a>
+    <a href="../blog.html">Blog</a>
+  </nav>
+</header>
+
+<main class="article-wrap">
+  <a class="back-link" href="../blog.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    Back to Blog
+  </a>
+
+  <span class="cat-pill">Study Tools</span>
+  <h1>How to Calculate Your GPA (Step-by-Step)</h1>
+  <div class="meta-line">
+    <span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      November 8, 2026
+    </span>
+    <span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.83z"/><circle cx="7.5" cy="7.5" r="1" fill="currentColor"/></svg>
+      Study Tools
+    </span>
+    <span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      6 min read
+    </span>
+    <span>By Yawar Rawi</span>
+  </div>
+
+  <article>
+    <p class="lede" data-reveal>Your GPA is one number that follows you through school — it shows up on college applications, scholarship forms, and internship shortlists. The good news is that it is not a mystery number your school invents. It comes from a simple formula, and once you know it, you can calculate your GPA yourself in a few minutes with nothing more than your grades and a calculator.</p>
+
+    <h2 data-reveal>What GPA Is and Why It Matters</h2>
+    <p data-reveal>GPA stands for <strong>Grade Point Average</strong>. It converts your letter grades into numbers, averages them while accounting for how many credit hours each course carries, and reports the result on a scale that usually tops out at 4.0. Instead of saying "mostly A's and B's," you can say "3.4" — and any school or employer instantly understands what that means.</p>
+    <p data-reveal>It matters because it is a quick summary of your overall academic performance. Colleges use it during admissions, many scholarships set a minimum GPA to qualify, and some employers ask for it when hiring recent graduates. Knowing how to calculate it yourself also means you can plan ahead: you can work out what grades you need next semester to reach a target GPA, instead of guessing.</p>
+
+    <h2 data-reveal>The Standard 4.0 GPA Scale</h2>
+    <p data-reveal>Every GPA calculation starts with converting letter grades into grade points. This is the standard unweighted 4.0 scale used by most schools, including the common plus and minus variants:</p>
+
+    <table data-reveal>
+      <caption>Standard 4.0 scale with plus/minus variants and typical percentage ranges</caption>
+      <thead>
+        <tr><th>Letter Grade</th><th class="num">Grade Points</th><th class="num">Typical Percentage</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>A+ / A</td><td class="num">4.0</td><td class="num">93–100</td></tr>
+        <tr><td>A−</td><td class="num">3.7</td><td class="num">90–92</td></tr>
+        <tr><td>B+</td><td class="num">3.3</td><td class="num">87–89</td></tr>
+        <tr><td>B</td><td class="num">3.0</td><td class="num">83–86</td></tr>
+        <tr><td>B−</td><td class="num">2.7</td><td class="num">80–82</td></tr>
+        <tr><td>C+</td><td class="num">2.3</td><td class="num">77–79</td></tr>
+        <tr><td>C</td><td class="num">2.0</td><td class="num">73–76</td></tr>
+        <tr><td>C−</td><td class="num">1.7</td><td class="num">70–72</td></tr>
+        <tr><td>D+</td><td class="num">1.3</td><td class="num">67–69</td></tr>
+        <tr><td>D</td><td class="num">1.0</td><td class="num">65–66</td></tr>
+        <tr><td>D−</td><td class="num">0.7</td><td class="num">60–64</td></tr>
+        <tr><td>F</td><td class="num">0.0</td><td class="num">Below 60</td></tr>
+      </tbody>
+    </table>
+    <p data-reveal>Some schools do not use plus/minus grades at all — there, every A is simply 4.0, every B is 3.0, and so on. Others cap an A+ at 4.0, exactly like a regular A. Always check your own school's scale if your transcript uses one, because small differences change the final number.</p>
+
+    <h2 data-reveal>How to Calculate Your Semester GPA</h2>
+    <p data-reveal>The formula is the same everywhere. For each course, multiply the grade points by the course's credit hours to get <strong>quality points</strong>. Add up all the quality points, add up all the credit hours, and divide:</p>
+    <div class="formula" data-reveal>
+      GPA = Total Quality Points ÷ Total Credit Hours
+      <small>Quality points for a course = grade points × credit hours</small>
+    </div>
+
+    <ol class="steps">
+      <li data-reveal>
+        <h3>List your courses, grades, and credit hours</h3>
+        <p>Write down every graded course from the semester, the letter grade you earned, and how many credit hours the course is worth. Leave out pass/fail courses — most schools exclude them from GPA.</p>
+      </li>
+      <li data-reveal>
+        <h3>Convert each grade to points</h3>
+        <p>Use the scale table above. An A becomes 4.0, a B+ becomes 3.3, and so on.</p>
+      </li>
+      <li data-reveal>
+        <h3>Multiply points by credit hours</h3>
+        <p>This weighting step is the heart of the calculation. A grade in a 4-credit course affects your GPA more than the same grade in a 1-credit course, because it represents more of your workload.</p>
+      </li>
+      <li data-reveal>
+        <h3>Add up and divide</h3>
+        <p>Total the quality points column, total the credit hours column, and divide the first by the second. Round to two decimal places.</p>
+      </li>
+    </ol>
+
+    <h3 data-reveal>Worked Example</h3>
+    <p data-reveal>Suppose you took five courses this semester. Here is the full calculation:</p>
+    <table data-reveal>
+      <caption>Worked semester GPA example</caption>
+      <thead>
+        <tr><th>Course</th><th class="num">Credits</th><th>Grade</th><th class="num">Points</th><th class="num">Quality Points</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>English</td><td class="num">3</td><td>A</td><td class="num">4.0</td><td class="num">12.0</td></tr>
+        <tr><td>Mathematics</td><td class="num">4</td><td>B+</td><td class="num">3.3</td><td class="num">13.2</td></tr>
+        <tr><td>Biology</td><td class="num">3</td><td>B</td><td class="num">3.0</td><td class="num">9.0</td></tr>
+        <tr><td>History</td><td class="num">3</td><td>A−</td><td class="num">3.7</td><td class="num">11.1</td></tr>
+        <tr><td>Art</td><td class="num">2</td><td>A</td><td class="num">4.0</td><td class="num">8.0</td></tr>
+        <tr class="total"><td>Total</td><td class="num">15</td><td></td><td class="num"></td><td class="num">53.3</td></tr>
+      </tbody>
+    </table>
+    <p data-reveal>Now divide: <strong>53.3 ÷ 15 = 3.55</strong>. That is the semester GPA. Notice that the B+ in 4-credit Mathematics contributed more quality points than the A in 2-credit Art — credit hours genuinely matter. If you would rather skip the manual arithmetic, the free <a href="../calculators.html">GPA Calculator on our calculators page</a> does exactly this calculation for you.</p>
+
+    <h2 data-reveal>How to Calculate Your Cumulative GPA</h2>
+    <p data-reveal>Your cumulative GPA combines all semesters into one average. The mistake many students make is averaging the semester GPAs directly — that only works if every semester had the same number of credits. The correct method is to go back to totals:</p>
+    <ol data-reveal>
+      <li>For each semester, multiply the semester GPA by that semester's total credits to recover its quality points.</li>
+      <li>Add the quality points from all semesters together.</li>
+      <li>Add the credit hours from all semesters together.</li>
+      <li>Divide total quality points by total credits.</li>
+    </ol>
+    <p data-reveal><strong>Example:</strong> Semester 1 was 15 credits at a 3.55 GPA, which is 15 × 3.55 = 53.3 quality points. Semester 2 was 16 credits at a 3.40 GPA, which is 16 × 3.40 = 54.4 quality points. Cumulative GPA = (53.3 + 54.4) ÷ (15 + 16) = 107.7 ÷ 31 = <strong>3.47</strong>. Simply averaging 3.55 and 3.40 would give 3.48 — close here, but the gap grows when semesters have very different credit loads.</p>
+
+    <h2 data-reveal>Weighted vs Unweighted GPA</h2>
+    <p data-reveal>An <strong>unweighted GPA</strong> uses the plain 4.0 scale above: an A is 4.0 no matter which course it came from. A <strong>weighted GPA</strong> gives bonus points for harder courses — honours, Advanced Placement (AP), or International Baccalaureate (IB) classes. On a common weighted scale, an A in an AP course counts as 5.0 and an A in an honours course as 4.5, so a weighted GPA can rise above 4.0.</p>
+    <p data-reveal>Neither is "better" — they measure different things. Colleges know both systems exist and usually look at your grades in context, often recalculating on their own scale. When you report your GPA, state which scale it is on so nobody compares your unweighted 3.6 against someone else's weighted 4.2 as if they were the same thing.</p>
+
+    <h2 data-reveal>Converting a Percentage to GPA</h2>
+    <p data-reveal>If your school reports marks as percentages, convert each course's percentage to letter grade points using the table at the top of this page, then run the normal credit-weighted calculation. A score of 88% is a B+ (3.3), 91% is an A− (3.7), and so on.</p>
+    <p data-reveal>For a rough single-number estimate, a common shortcut is to divide your overall percentage by 25 — 92% becomes roughly 3.7, 80% becomes roughly 3.2. Treat this only as a ballpark: it ignores credit weighting and the fact that percentage bands are not evenly spaced, so a precise answer always needs the per-course method.</p>
+
+    <h2 data-reveal>Common Mistakes to Avoid</h2>
+    <ul data-reveal>
+      <li><strong>Averaging semester GPAs directly.</strong> Always combine quality points and credits instead, as shown above.</li>
+      <li><strong>Ignoring credit hours.</strong> A plain average of grade points treats a 1-credit lab the same as a 4-credit lecture course. Your school does not.</li>
+      <li><strong>Including pass/fail courses.</strong> Courses graded pass/fail normally stay out of GPA entirely — neither the points nor the credits count.</li>
+      <li><strong>Forgetting that an F still counts.</strong> An F adds 0 points but its credits still go into the total, which is why one F hurts so much.</li>
+      <li><strong>Mixing scales.</strong> Using weighted points in an unweighted calculation (or the reverse) produces a number that matches neither system.</li>
+      <li><strong>Rounding too early.</strong> Keep full precision through the intermediate steps and round only the final GPA, usually to two decimal places.</li>
+    </ul>
+
+    <div class="note" data-reveal>
+      <p><strong>A note on retakes:</strong> grade-replacement policies differ widely. Some schools replace a repeated course's original grade in your GPA, others average both attempts, and some count both separately. If you are calculating after a retake, check your institution's policy before assuming which grade counts.</p>
+    </div>
+
+    <div class="cta-card" data-reveal>
+      <h2>Skip the arithmetic — use the GPA Calculator</h2>
+      <p>Enter your courses, grades, and credit hours and get your semester or cumulative GPA instantly, using the exact method explained above.</p>
+      <a class="cta-btn" href="../calculators.html">Open the GPA Calculator</a>
+    </div>
+
+    <h2 data-reveal>Frequently Asked Questions</h2>
+
+    <div class="faq-item" data-reveal>
+      <h3>What is a good GPA?</h3>
+      <p>It depends on your goals. A 3.0 (B average) is generally considered solid, a 3.5 and above is strong for most college and scholarship applications, and a 3.7+ is highly competitive. What matters most is the requirement of the school, program, or employer you are aiming for, so check their stated minimum rather than chasing a universal number.</p>
+    </div>
+    <div class="faq-item" data-reveal>
+      <h3>Does an F count in my GPA?</h3>
+      <p>Yes. An F is worth 0 grade points, but the course's credit hours still count in the total you divide by. That is why a single F in a high-credit course can pull your GPA down sharply — it adds credits to the denominator without adding any points to the numerator.</p>
+    </div>
+    <div class="faq-item" data-reveal>
+      <h3>How can I raise my GPA?</h3>
+      <p>Focus on high-credit courses first, because each grade there moves your average the most. Retaking a failed or very low course can help if your school replaces the old grade — check your institution's retake policy. Otherwise, consistent B+ and A grades in new courses raise your cumulative GPA gradually, semester by semester.</p>
+    </div>
+    <div class="faq-item" data-reveal>
+      <h3>What is the difference between semester GPA and cumulative GPA?</h3>
+      <p>Semester GPA covers only the courses you took in one term. Cumulative GPA combines every graded course across all semesters into a single average, weighted by credit hours. Your cumulative GPA changes more slowly over time because each new semester is averaged against a growing total of credits.</p>
+    </div>
+    <div class="faq-item" data-reveal>
+      <h3>Can a GPA be higher than 4.0?</h3>
+      <p>On an unweighted scale, no — 4.0 is the maximum. On a weighted scale, yes: schools that give bonus points for honours, AP, or IB courses often use a 5.0 scale, so a weighted GPA can exceed 4.0. Always check which scale a GPA is reported on before comparing two students or schools.</p>
+    </div>
+
+    <p data-reveal style="margin-top:30px;">Once the formula clicks, GPA stops being a number that happens to you and becomes one you can plan around. Work out where you stand today, decide where you want to be by the end of next semester, and you can calculate exactly which grades will get you there.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="logo" href="../index.html" aria-label="Omni Free home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="#F97316" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" fill="#fff"/></svg>
+        </span>
+        Omni<em>Free</em>
+      </a>
+      <p>Free online tools for PDFs, images, text, and everyday calculations — no sign-up, no uploads to a server, everything runs in your browser.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Tools</h3>
+      <a href="../index.html">PDF Tools</a>
+      <a href="../calculators.html">Calculators</a>
+      <a href="../calculators.html">GPA Calculator</a>
+    </div>
+    <div class="footer-col">
+      <h3>Site</h3>
+      <a href="../index.html">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../blog.html">Study Tools</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Omni Free — Built by <strong>Yawar Rawi</strong>. All tools are free to use.</div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Theme toggle (in-memory only) ---------- */
+  var root = document.documentElement;
+  var moon = document.getElementById('themeIconMoon');
+  var sun = document.getElementById('themeIconSun');
+  function isDark(){
+    var t = root.getAttribute('data-theme');
+    if(t) return t === 'dark';
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function syncIcon(){
+    var d = isDark();
+    moon.style.display = d ? 'none' : 'block';
+    sun.style.display = d ? 'block' : 'none';
+  }
+  syncIcon();
+  document.getElementById('themeToggle').addEventListener('click', function(){
+    root.setAttribute('data-theme', isDark() ? 'light' : 'dark');
+    syncIcon();
+  });
+
+  /* ---------- Mobile menu ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileNav = document.getElementById('mobileNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- Reveal animations: IntersectionObserver + scroll fallback ----------
+     Position-aware only: an element is revealed solely when its top edge is
+     above 95% of the viewport height. No timed global reveal-all. */
+  var pending = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+  function reveal(el){
+    el.classList.add('revealed');
+    var i = pending.indexOf(el);
+    if(i !== -1) pending.splice(i, 1);
+  }
+  function sweep(){
+    var limit = window.innerHeight * 0.95;
+    for(var i = pending.length - 1; i >= 0; i--){
+      if(pending[i].getBoundingClientRect().top < limit) reveal(pending[i]);
+    }
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          reveal(e.target);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
+    pending.slice().forEach(function(el){ io.observe(el); });
+  }
+  var ticking = false;
+  function onScroll(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      sweep();
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  sweep(); // initial position-aware pass for elements already in view
+
+  /* ---------- Back to top (appears after 600px) ---------- */
+  var toTop = document.getElementById('toTop');
+  function syncTop(){
+    if(window.scrollY > 600) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }
+  window.addEventListener('scroll', syncTop, { passive: true });
+  syncTop();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+<script defer src="assets/vercel-insights.js"></script>
+</body>
+</html>

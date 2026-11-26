@@ -1,0 +1,1417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Passport Photo Maker Online Free | Omni Free</title>
+<meta name="description" content="Free online passport photo maker: upload, crop to official size (2×2 inch, 35×45mm) and download a print-ready JPG. No signup, photo stays on your device." />
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/passport-photo-maker" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Omni Free" />
+<meta property="og:title" content="Passport Photo Maker Online Free | Omni Free" />
+<meta property="og:description" content="Free online passport photo maker: upload, crop to official size (2×2 inch, 35×45mm) and download a print-ready JPG. No signup, photo stays on your device." />
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/passport-photo-maker" />
+<meta property="og:image" content="https://sigmapack4-design.github.io/omni-free/assets/og-passport-photo-maker.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Omni Free Passport Size Photo Maker — free online tool" />
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Passport Photo Maker Online Free | Omni Free" />
+<meta name="twitter:description" content="Free online passport photo maker: upload, crop to official size (2×2 inch, 35×45mm) and download a print-ready JPG. No signup, photo stays on your device." />
+<meta name="twitter:url" content="https://sigmapack4-design.github.io/omni-free/passport-photo-maker" />
+<meta name="twitter:image" content="https://sigmapack4-design.github.io/omni-free/assets/og-passport-photo-maker.png" />
+<meta name="twitter:image:alt" content="Omni Free Passport Size Photo Maker — free online tool" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["WebApplication", "SoftwareApplication"],
+  "name": "Passport Size Photo Maker — Omni Free",
+  "url": "https://sigmapack4-design.github.io/omni-free/passport-photo-maker",
+  "image": "https://sigmapack4-design.github.io/omni-free/assets/og-passport-photo-maker.png",
+  "description": "Free online passport photo maker: upload, crop to official size (2×2 inch, 35×45mm) and download a print-ready JPG. No signup, photo stays on your device.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": "Official passport and ID photo sizes for Pakistan, India, USA, UK, Schengen, China, Canada and UAE; AI background removal and background color replacement; brightness and contrast adjustment; 300 DPI print-ready JPG download; 4×6 inch print sheet with multiple copies; no signup and photos processed on-device",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Omni Free",
+    "url": "https://sigmapack4-design.github.io/omni-free/"
+  }
+}
+</script>
+<style>
+  :root{
+    --bg:#f4f7fc; --surface:#ffffff; --surface2:#eef3fb; --ink:#0f172a; --ink2:#3d4c68;
+    --muted:#64748b; --line:#dbe4f0; --navy:#0f172a; --blue:#2563eb; --blue-d:#1d4ed8;
+    --blue-soft:#dbeafe; --good:#15803d; --warn:#b45309; --radius:14px;
+    --shadow:0 10px 30px rgba(15,23,42,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a1120; --surface:#111c33; --surface2:#0f1930; --ink:#e8eef9; --ink2:#b9c6dd;
+      --muted:#8fa1bf; --line:#24334f; --blue:#4f83f8; --blue-d:#3b6fe0; --blue-soft:#1c2c4e;
+      --good:#4ade80; --warn:#fbbf24; --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--blue)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+  /* top bar */
+  .topbar{background:var(--navy);color:#dbe7ff}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
+  .brand .mark{width:38px;height:38px;border-radius:9px;background:var(--blue);display:grid;place-items:center;font-weight:800;font-size:19px;color:#fff;flex:none}
+  .brand b{font-size:19px;letter-spacing:.2px}
+  .brand small{display:block;font-size:11.5px;color:#9db8e8;font-weight:500;line-height:1.2}
+  .topnav{display:flex;gap:4px;flex-wrap:wrap}
+  .topnav a{color:#c7d8f7;text-decoration:none;font-size:14px;font-weight:600;padding:7px 11px;border-radius:8px}
+  .topnav a:hover{background:rgba(255,255,255,.09);color:#fff}
+  /* hero */
+  .hero{padding:38px 0 8px}
+  .hero h1{font-size:clamp(28px,4.6vw,44px);line-height:1.14;margin:0 0 12px;font-weight:800;letter-spacing:-.5px}
+  .hero h1 .hl{color:var(--blue)}
+  .hero p.lede{font-size:clamp(16px,2vw,18.5px);color:var(--ink2);max-width:760px;margin:0 0 18px}
+  .trustrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+  .chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;color:var(--ink2);display:inline-flex;gap:7px;align-items:center}
+  .chip svg{width:15px;height:15px;stroke:var(--good);flex:none}
+  /* tool layout */
+  .tool{display:grid;grid-template-columns:1fr 340px;gap:20px;margin:22px 0 10px;align-items:start}
+  @media (max-width:880px){.tool{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .stage-card{padding:18px}
+  .drop{border:2px dashed var(--line);border-radius:12px;background:var(--surface2);
+    padding:34px 18px;text-align:center;cursor:pointer;transition:border-color .15s}
+  .drop:hover,.drop.over{border-color:var(--blue)}
+  .drop svg{width:46px;height:46px;stroke:var(--blue);margin-bottom:8px}
+  .drop b{font-size:17px;display:block}
+  .drop span{color:var(--muted);font-size:14px}
+  .editor{display:none}
+  .canvas-holder{position:relative;border-radius:12px;overflow:hidden;background:#0b1220;touch-action:none}
+  canvas#stage{display:block;width:100%;height:auto;cursor:grab}
+  canvas#stage:active{cursor:grabbing}
+  .editor .hint{font-size:13px;color:var(--muted);margin:10px 2px 0}
+  .ctrl{margin-top:14px}
+  .ctrl label{display:flex;justify-content:space-between;font-size:13.5px;font-weight:600;color:var(--ink2);margin-bottom:5px}
+  .ctrl label output{color:var(--blue);font-variant-numeric:tabular-nums}
+  input[type=range]{width:100%;accent-color:var(--blue);height:26px}
+  .btnrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+  button,.btn{font:inherit;font-weight:700;font-size:14.5px;border-radius:10px;border:1px solid var(--line);
+    background:var(--surface);color:var(--ink);padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+  button:hover{border-color:var(--blue)}
+  .btn-primary{background:var(--blue);border-color:var(--blue);color:#fff}
+  .btn-primary:hover{background:var(--blue-d)}
+  .btn-primary:disabled{background:var(--muted);border-color:var(--muted);cursor:not-allowed}
+  /* side panel */
+  .panel{padding:18px}
+  .panel h2{font-size:16px;margin:0 0 12px}
+  .presets{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .preset{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 10px;text-align:left;cursor:pointer}
+  .preset b{display:block;font-size:13.5px;line-height:1.3}
+  .preset span{font-size:12px;color:var(--muted)}
+  .preset.active{border-color:var(--blue);background:var(--blue-soft)}
+  .custom-size{display:none;gap:8px;margin-top:10px}
+  .custom-size.show{display:flex}
+  .custom-size label{flex:1;font-size:12.5px;font-weight:600;color:var(--ink2)}
+  .custom-size input{width:100%;margin-top:4px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px}
+  .bgrow{display:flex;gap:10px;margin-top:6px;flex-wrap:wrap}
+  .bgswatch{width:38px;height:38px;border-radius:9px;border:2px solid var(--line);cursor:pointer;padding:0;flex:none}
+  .bgswatch.active{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue-soft)}
+  .bgitem{display:flex;flex-direction:column;align-items:center;gap:4px;width:54px}
+  .bgitem span{font-size:11px;color:var(--muted);font-weight:600;text-align:center;line-height:1.25}
+  .bgitem.on span{color:var(--blue)}
+  input[type=color].bgswatch{padding:3px;background:var(--surface)}
+  input[type=color].bgswatch::-webkit-color-swatch-wrapper{padding:0}
+  input[type=color].bgswatch::-webkit-color-swatch{border:none;border-radius:5px}
+  .bgstatus{font-size:12.5px;color:var(--blue);min-height:1.2em;margin-top:8px;font-weight:600}
+  .bgstatus:empty{display:none}
+  .panel .note{font-size:12.5px;color:var(--muted);margin-top:6px}
+  .dl-main{width:100%;justify-content:center;margin-top:16px;padding:13px}
+  .dl-sub{width:100%;justify-content:center;margin-top:9px}
+  .spec{margin-top:16px;border-top:1px solid var(--line);padding-top:12px;font-size:13.5px;color:var(--ink2)}
+  .spec div{display:flex;justify-content:space-between;padding:3px 0}
+  .spec b{color:var(--ink);font-variant-numeric:tabular-nums}
+  /* sections */
+  section.block{padding:34px 0 6px}
+  section.block h2{font-size:clamp(22px,3vw,30px);margin:0 0 8px;font-weight:800;letter-spacing:-.3px}
+  section.block .sub{color:var(--ink2);max-width:760px;margin:0 0 18px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media (max-width:880px){.steps{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .step .num{width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:10px}
+  .step h3{margin:0 0 6px;font-size:16px}
+  .step p{margin:0;font-size:14px;color:var(--ink2)}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+  @media (max-width:600px){
+    table{min-width:0;font-size:13px}
+    th,td{padding:8px 9px}
+    th:nth-child(3),td:nth-child(3){display:none}
+  }
+  th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font-size:13.5px}
+  td{padding:10px 14px;border-top:1px solid var(--line);color:var(--ink2)}
+  td:first-child{font-weight:700;color:var(--ink)}
+  .checklist{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+  .checklist ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+  @media (max-width:640px){.checklist ul{grid-template-columns:1fr}}
+  .checklist li{display:flex;gap:10px;font-size:14.5px;color:var(--ink2)}
+  .checklist li svg{width:19px;height:19px;flex:none;stroke:var(--good);margin-top:2px}
+  /* blog */
+  .blog{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(20px,4vw,44px)}
+  .blog .kicker{font-size:12.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue);margin:0 0 8px}
+  .blog h2{font-size:clamp(25px,3.6vw,36px);line-height:1.2;margin:0 0 10px}
+  .blog .meta{color:var(--muted);font-size:13.5px;margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:16px}
+  .blog h3{font-size:20px;margin:26px 0 8px}
+  .blog p{color:var(--ink2);margin:0 0 13px;font-size:16px}
+  .blog ul,.blog ol{color:var(--ink2);font-size:16px;margin:0 0 13px;padding-left:22px}
+  .blog li{margin-bottom:6px}
+  .blog .tip{background:var(--surface2);border-radius:10px;padding:14px 17px;font-size:15px;color:var(--ink2);margin:16px 0}
+  .blog .tip b{color:var(--ink)}
+  details{border:1px solid var(--line);border-radius:10px;padding:13px 17px;margin-bottom:10px;background:var(--surface)}
+  details summary{font-weight:700;cursor:pointer;font-size:15.5px}
+  details p{margin:9px 0 2px;color:var(--ink2);font-size:15px}
+  /* share */
+  .share{background:var(--navy);border-radius:var(--radius);padding:26px;text-align:center;color:#e6efff;margin:30px 0 8px}
+  .share h2{color:#fff;margin:0 0 6px;font-size:23px}
+  .share p{color:#a9c2ee;margin:0 auto 18px;max-width:560px;font-size:15px}
+  .share .btnrow{justify-content:center;margin:0}
+  .share a.btn{border:none;color:#fff}
+  .wa{background:#22a35a}.fb{background:#1877f2}
+  /* footer */
+  footer{border-top:1px solid var(--line);margin-top:36px;padding:24px 0 34px;color:var(--muted);font-size:13.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  footer nav{display:flex;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--ink2);text-decoration:none;font-weight:600}
+  footer a:hover{color:var(--blue)}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:var(--navy);color:#fff;
+    padding:12px 20px;border-radius:10px;font-size:14.5px;font-weight:600;opacity:0;transition:.3s;z-index:50;max-width:92vw;text-align:center}
+  .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+  /* ad slots — one banner + one native unit, labelled, never overlaying the tool */
+  .ad-slot{margin:20px 0 2px;text-align:center}
+  .ad-slot .ad-label{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+  .ad-slot .ad-box{max-width:728px;margin:0 auto;overflow:hidden}
+  .ad-slot .ad-box iframe{max-width:100%}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="https://sigmapack4-design.github.io/omni-free/">
+      <span class="mark">O</span>
+      <span><b>Omni Free</b><small>Free Online Tools — No Signup</small></span>
+    </a>
+    <nav class="topnav">
+      <a href="https://sigmapack4-design.github.io/omni-free/">PDF Tools</a>
+      <a href="https://sigmapack4-design.github.io/omni-free/image-tools.html">Image Tools</a>
+      <a href="https://sigmapack4-design.github.io/omni-free/calculators.html">Calculators</a>
+      <a href="https://sigmapack4-design.github.io/omni-free/blog.html">Blog</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <div class="hero">
+    <h1>Passport Size Photo Maker — <span class="hl">Free, Online, in 2 Minutes</span></h1>
+    <p class="lede">Upload any photo, crop it to the official size and download a print-ready passport photo. No need to visit a studio — everything happens on your phone or computer, completely free.</p>
+    <div class="trustrow">
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>100% Free</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>No Signup</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Photo never leaves your device</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>300 DPI Print-Ready</span>
+    </div>
+  </div>
+
+  <!-- ============ AD: 728x90 banner (once, below hero) ============ -->
+  <div class="ad-slot" aria-label="Advertisement">
+    <p class="ad-label">Advertisement</p>
+    <div class="ad-box">
+      <script>
+        atOptions = {
+          'key' : '9ee96de8e55041f231cac352b040f41d',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script src="https://www.highrevenueformat.com/9ee96de8e55041f231cac352b040f41d/invoke.js"></script>
+    </div>
+  </div>
+
+  <!-- ============ TOOL ============ -->
+  <div class="tool">
+    <div class="card stage-card">
+      <div class="drop" id="drop">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.4"/><path d="M8.5 5l1.2-2h4.6L15.5 5"/></svg>
+        <b>Upload your photo</b>
+        <span>Click or drag &amp; drop your photo here (JPG / PNG)</span>
+        <input type="file" id="file" accept="image/*" hidden />
+      </div>
+
+      <div class="editor" id="editor">
+        <div class="canvas-holder">
+          <canvas id="stage" width="720" height="720"></canvas>
+        </div>
+        <p class="hint">Drag the photo to position it — keep your face inside the blue guide oval, with the top of your head near the top of the frame. Use the slider or mouse wheel to zoom.</p>
+        <div class="ctrl">
+          <label>Zoom <output id="zoomOut">100%</output></label>
+          <input type="range" id="zoom" min="100" max="400" value="100" />
+        </div>
+        <div class="ctrl">
+          <label>Brightness <output id="briOut">100%</output></label>
+          <input type="range" id="bri" min="60" max="150" value="100" />
+        </div>
+        <div class="ctrl">
+          <label>Contrast <output id="conOut">100%</output></label>
+          <input type="range" id="con" min="60" max="150" value="100" />
+        </div>
+        <div class="ctrl" id="edgeCtrl">
+          <label>Edge Cleanup <output id="edgeOut">50%</output></label>
+          <input type="range" id="edge" min="0" max="100" value="50" />
+          <p class="hint" style="margin:4px 2px 0">The AI model cuts clean edges automatically, so you usually don't need to adjust this. If a color halo from the old background remains on the edge, increase the value (the halo will be trimmed); if hair or the edge starts getting cut off, decrease it.</p>
+        </div>
+        <div class="btnrow">
+          <button type="button" id="rotateBtn">⟳ Rotate 90°</button>
+          <button type="button" id="resetBtn">Reset Position</button>
+          <button type="button" id="changeBtn">Change Photo</button>
+        </div>
+      </div>
+    </div>
+
+    <aside class="card panel">
+      <h2>1. Choose Photo Size</h2>
+      <div class="presets" id="presets">
+        <button type="button" class="preset active" data-w="51" data-h="51" data-pxw="600" data-pxh="600" data-name="Pakistan Passport / CNIC"><b>Pakistan Passport / CNIC</b><span>2 × 2 inch · 600×600 px</span></button>
+        <button type="button" class="preset" data-w="35" data-h="45" data-pxw="413" data-pxh="531" data-name="35 × 45 mm"><b>35 × 45 mm</b><span>UK / EU / Schengen · 413×531 px</span></button>
+        <button type="button" class="preset" data-w="51" data-h="51" data-pxw="600" data-pxh="600" data-name="US Passport / Visa"><b>US Passport / Visa</b><span>2 × 2 inch · 600×600 px</span></button>
+        <button type="button" class="preset" data-w="33" data-h="48" data-pxw="390" data-pxh="567" data-name="China Visa"><b>China Visa</b><span>33 × 48 mm · 390×567 px</span></button>
+        <button type="button" class="preset" data-w="50" data-h="70" data-pxw="591" data-pxh="827" data-name="Canada Passport"><b>Canada Passport</b><span>50 × 70 mm · 591×827 px</span></button>
+        <button type="button" class="preset" data-w="0" data-h="0" data-name="Custom Size"><b>Custom Size</b><span>Enter your size in mm</span></button>
+      </div>
+      <div class="custom-size" id="customSize">
+        <label>Width (mm)<input type="number" id="cw" value="35" min="10" max="100" /></label>
+        <label>Height (mm)<input type="number" id="ch" value="45" min="10" max="120" /></label>
+      </div>
+
+      <h2 style="margin-top:20px">2. Background Color</h2>
+      <div class="bgrow" id="bgrow">
+        <div class="bgitem on">
+          <button type="button" class="bgswatch active" data-bg="" data-name="Original" title="Original (no change)" style="background:repeating-conic-gradient(#cbd5e1 0 25%, #f1f5f9 0 50%) 0 0/14px 14px"></button>
+          <span>Original</span>
+        </div>
+        <div class="bgitem">
+          <button type="button" class="bgswatch" data-bg="#ffffff" data-name="White" title="White" style="background:#ffffff"></button>
+          <span>White</span>
+        </div>
+        <div class="bgitem">
+          <button type="button" class="bgswatch" data-bg="#dcebfb" data-name="Light Blue" title="Light Blue" style="background:#dcebfb"></button>
+          <span>Light Blue</span>
+        </div>
+        <div class="bgitem">
+          <button type="button" class="bgswatch" data-bg="#438edb" data-name="Blue" title="Blue" style="background:#438edb"></button>
+          <span>Blue</span>
+        </div>
+        <div class="bgitem">
+          <button type="button" class="bgswatch" data-bg="#e5e5e5" data-name="Light Grey" title="Light Grey (UK)" style="background:#e5e5e5"></button>
+          <span>Light Grey</span>
+        </div>
+        <div class="bgitem" id="bgCustomItem">
+          <input type="color" class="bgswatch" id="bgCustom" value="#438edb" title="Choose your color" aria-label="Choose your background color" />
+          <span>Custom Color</span>
+        </div>
+      </div>
+      <p class="bgstatus" id="bgStatus"></p>
+      <p class="note">Note: As soon as you select a color, the tool removes the photo's old background and applies the new color — in both the preview and the download. The cut-out is created with a <b>Portrait AI model (MODNet)</b> — a matting model built specifically for people in photos, so it traces individual hair strands instead of cutting a blocky outline. Light feathering and color decontamination are also applied so the edge doesn't look pasted on. <b>On the first photo, the model (~7 MB) downloads once</b> — the status line shows progress and elapsed time. If it can't run on this device, the tool automatically tries the Pro AI (ISNet) model, then a standard engine — the status line tells you which engine was used. If a color halo from the old background still remains on an edge, raise the <b>"Edge Cleanup"</b> slider in the editor. For most passport/CNIC photos, a <b>white background</b> works best with dark-colored clothing.</p>
+
+      <button type="button" class="btn btn-primary dl-main" id="dlSingle" disabled>⬇ Download Passport Photo (JPG)</button>
+      <button type="button" class="btn dl-sub" id="dlSheet" disabled>⬇ Download 4×6 Photo Sheet (6 copies)</button>
+
+      <div class="spec">
+        <div><span>Selected size</span><b id="specSize">2 × 2 inch</b></div>
+        <div><span>Background</span><b id="specBg">Original</b></div>
+        <div><span>Output pixels</span><b id="specPx">600 × 600 px</b></div>
+        <div><span>Resolution</span><b>300 DPI</b></div>
+        <div><span>Format</span><b>JPG</b></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ============ STEPS ============ -->
+  <section class="block">
+    <h2>How to Make a Passport Photo — 4 Easy Steps</h2>
+    <p class="sub">The whole process takes less than 2 minutes. No app to install, no account to create.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Upload Your Photo</h3><p>Upload a clear photo taken on your mobile — a photo with a plain background and good lighting gives the best result.</p></div>
+      <div class="step"><div class="num">2</div><h3>Select the Size</h3><p>2×2 inch for Pakistan passport/CNIC, 35×45mm for Europe/UK — choose your country's size.</p></div>
+      <div class="step"><div class="num">3</div><h3>Crop &amp; Background</h3><p>Drag the photo to set your face in the guide oval, adjust zoom/brightness and select a background color — white, blue or your own custom color.</p></div>
+      <div class="step"><div class="num">4</div><h3>Download &amp; Print</h3><p>Download a single photo or a 4×6 photo sheet and get it printed at any photo studio — or print it at home.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ SIZES TABLE ============ -->
+  <section class="block">
+    <h2>Passport Photo Sizes — By Country</h2>
+    <p class="sub">Every country has a different passport/visa photo size. A photo in the wrong size can get your application rejected — confirm your size from the table below.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Country / Document</th><th>Size (mm)</th><th>Size (inch)</th><th>Pixels (300 DPI)</th><th>Background</th></tr></thead>
+        <tbody>
+          <tr><td>Pakistan — Passport &amp; CNIC</td><td>51 × 51</td><td>2 × 2</td><td>600 × 600</td><td>White</td></tr>
+          <tr><td>India — Passport</td><td>51 × 51</td><td>2 × 2</td><td>600 × 600</td><td>White</td></tr>
+          <tr><td>USA — Passport &amp; Visa</td><td>51 × 51</td><td>2 × 2</td><td>600 × 600</td><td>White</td></tr>
+          <tr><td>UK — Passport</td><td>35 × 45</td><td>1.38 × 1.77</td><td>413 × 531</td><td>Light grey / cream</td></tr>
+          <tr><td>Schengen (Europe) Visa</td><td>35 × 45</td><td>1.38 × 1.77</td><td>413 × 531</td><td>Light grey</td></tr>
+          <tr><td>China — Visa</td><td>33 × 48</td><td>1.3 × 1.89</td><td>390 × 567</td><td>White</td></tr>
+          <tr><td>Canada — Passport</td><td>50 × 70</td><td>1.97 × 2.76</td><td>591 × 827</td><td>White</td></tr>
+          <tr><td>UAE — Visa / Emirates ID</td><td>43 × 55</td><td>1.69 × 2.17</td><td>508 × 650</td><td>White</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ CHECKLIST ============ -->
+  <section class="block">
+    <h2>Avoid Rejection — Follow This Checklist</h2>
+    <p class="sub">These small mistakes are the most common reasons passport offices reject photos:</p>
+    <div class="checklist">
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Face straight toward the camera, both ears visible</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Plain white or light background — nothing or no shadow behind you</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Eyes open, mouth closed, neutral expression (no smiling)</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Remove your glasses — many offices reject photos with glasses</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Photo should not be older than 6 months</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>No flash shadow or red-eye on the face</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Head sized so the face takes up 60–70% of the photo</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>No tilted selfie — ask someone else to take the photo</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ BLOG ============ -->
+  <section class="block">
+    <article class="blog">
+      <p class="kicker">Omni Free Blog · Guide</p>
+      <h2>How to Make a Passport Size Photo — In 2 Minutes (From Your Mobile, Completely Free)</h2>
+      <p class="meta">Omni Free Team · 5 November 2026 · 6 minute read</p>
+
+      <p>Whether you're applying for a passport, renewing your CNIC or filling out a university admission form — the first thing asked for everywhere is a <b>passport size photo</b>. And usually we rush straight to a studio, pay 200–300 rupees, wait in line, and still the photo's size or background often comes out wrong.</p>
+      <p>The good news is that nowadays you don't need to visit a studio at all. The camera in your mobile is enough. In this guide we'll learn step-by-step <b>how to make a perfectly correct passport size photo at home, in just 2 minutes</b> — completely free, with Omni Free's Passport Photo Maker tool.</p>
+
+      <h3>First of All: Take the Right Photo</h3>
+      <p>No matter how good the tool is, the real magic happens when you take the photo. Remember these 5 things:</p>
+      <ul>
+        <li><b>Background:</b> Stand in front of a white or light-colored wall. No curtain, door or furniture should appear behind you.</li>
+        <li><b>Lighting:</b> Stand in front of a window during the day so light falls evenly on your face. An overhead tube light casts shadows on the face.</li>
+        <li><b>Distance:</b> The person taking the photo should stand 4–5 feet away from you. A selfie taken at arm's length distorts the face.</li>
+        <li><b>Pose:</b> Stand straight, shoulders straight, look at the camera, keep your eyes open.</li>
+        <li><b>Clothing:</b> If the background is white, wear a dark color (blue, black, maroon) so the outline is clear.</li>
+      </ul>
+
+      <h3>Step 1: Open the Tool and Upload Your Photo</h3>
+      <p>Open the <a href="#top">Passport Photo Maker</a> at the top of this page. Click the "Upload your photo" box to select your photo — or drag the file and drop it into the box. As soon as the photo uploads, the editor will open.</p>
+      <p class="tip"><b>Privacy note:</b> This tool never sends your photo to any server. All processing happens inside your own phone/browser — so it's safe even for sensitive photos like CNIC and passport. As soon as you close the page, the photo is gone.</p>
+
+      <h3>Step 2: Choose Your Document's Size</h3>
+      <p>This is the most important step, because every document has a different size:</p>
+      <ul>
+        <li><b>Pakistan Passport and CNIC:</b> 2 × 2 inch (51 × 51 mm)</li>
+        <li><b>UK Passport / Europe (Schengen) Visa:</b> 35 × 45 mm</li>
+        <li><b>US Passport and Visa:</b> 2 × 2 inch</li>
+        <li><b>China Visa:</b> 33 × 48 mm</li>
+        <li><b>Canada Passport:</b> 50 × 70 mm</li>
+      </ul>
+      <p>Choose yours from the size buttons on the right (below on mobile). If your form's size isn't listed, enter the width and height in mm under "Custom Size".</p>
+
+      <h3>Step 3: Adjust the Crop</h3>
+      <p>Drag the photo with your finger or mouse and set it so that:</p>
+      <ul>
+        <li>Your face is right in the center of the blue guide oval</li>
+        <li>The top of your head is near the top of the frame, but not cut off</li>
+        <li>Your shoulders are visible at the bottom of the frame</li>
+      </ul>
+      <p>Use the zoom slider to make the photo bigger/smaller. If the photo is too dark, increase Brightness slightly — but not so much that the face turns white. Usually 105–115% is enough.</p>
+
+      <h3>Step 4: Download — Single Photo or a Full 4×6 Sheet</h3>
+      <p>The tool gives you two options:</p>
+      <ul>
+        <li><b>Single Photo (JPG):</b> For uploading to an online form, NADRA online application or visa application. This file is at the exact official size at 300 DPI.</li>
+        <li><b>4×6 Photo Sheet:</b> Download this sheet when you need prints. Any photo studio prints a 4×6 sheet for 30–50 rupees — it comes with multiple ready-made copies depending on size (6 copies at 2×2 inch, 8 copies at 35×45mm) that you can cut and use. A direct saving compared to the studio's 300-rupee fee!</li>
+      </ul>
+
+      <h3>Common Mistakes That Get Photos Rejected</h3>
+      <p>Every year thousands of applications are returned just because of the photo. Avoid these mistakes:</p>
+      <ul>
+        <li><b>Wrong size:</b> Using a 2×2 inch photo where 35×45mm is required — this is the most common reason.</li>
+        <li><b>Wearing glasses:</b> Many offices reject photos because of glare or frames on glasses. Take them off for the photo.</li>
+        <li><b>Old photo:</b> A photo older than 6 months can cause problems — especially since children's appearance changes quickly.</li>
+        <li><b>Filtered photo:</b> Beauty filters and Snapchat/Instagram photos are not accepted at all. Use a plain camera photo.</li>
+        <li><b>Shadow in the background:</b> Standing pressed against the wall creates a shadow behind you — stand 1 foot away from the wall.</li>
+        <li><b>Low quality print:</b> Prints on plain paper from a home inkjet printer are often rejected. Get it printed on photo paper at a studio.</li>
+      </ul>
+
+      <h3>Final Word</h3>
+      <p>Making a passport size photo is no longer a studio job. One clear mobile photo, the right size selection, and 2 minutes — that's all you need. Try making your first photo with the tool above, and if you found this guide useful, share it with your friends and family groups using the buttons below — it will surely save someone a trip to the studio and 300 rupees.</p>
+      <p>Omni Free has many more free tools: <a href="https://sigmapack4-design.github.io/omni-free/">PDF merge/compress</a>, <a href="https://sigmapack4-design.github.io/omni-free/image-tools.html">image resize/compress</a> and much more — all free, with no signup.</p>
+    </article>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="block">
+    <h2>Frequently Asked Questions (FAQ)</h2>
+    <details>
+      <summary>What is the passport size photo size in Pakistan?</summary>
+      <p>For a Pakistani passport and CNIC, the photo size is 2 × 2 inches (51 × 51 mm), with a white background. For a digital file this is 600 × 600 pixels (300 DPI) — which is this tool's default "Pakistan Passport / CNIC" preset.</p>
+    </details>
+    <details>
+      <summary>Is this tool really free? Are there any hidden charges?</summary>
+      <p>Yes, it's completely free. No signup, no watermark, no download limit. Your photo is processed on your device, so it costs us almost nothing to run this tool — and there's no reason to charge you.</p>
+    </details>
+    <details>
+      <summary>Where is my photo saved? Is it safe?</summary>
+      <p>Your photo is never uploaded to any server. Upload, crop and download — all three steps happen inside your browser. As soon as you close the page, the photo is removed from memory.</p>
+    </details>
+    <details>
+      <summary>Where can I get the 4×6 sheet printed?</summary>
+      <p>Get the downloaded 4×6 inch sheet printed on photo paper at any photo studio or printing shop (usually 30–50 rupees). The sheet contains copies according to the photo size — 6 at 2×2 inch, 8 at 35×45mm — cut them out and use them. If printing at home, use glossy photo paper and the "Actual Size / 100%" setting.</p>
+    </details>
+    <details>
+      <summary>How do I make the photo background white (or blue)?</summary>
+      <p>In the tool's "2. Background Color" section, select White, Light Blue, Blue or Light Grey — or choose any color of your own with "Custom Color". The tool first removes the photo's old background using its Portrait AI model (MODNet — a matting model built for people, so hair edges come out clean) and applies the new color; if that model can't run on this device, the Pro AI (ISNet) model and then a standard engine are tried instead — the status line shows which engine was used. The same color appears in the download too. The first time may take a little longer because the model downloads (~7 MB, once). Even so, the cleanest result comes when you take the photo standing in front of a plain wall with good lighting.</p>
+    </details>
+    <details>
+      <summary>My photo won't upload to the online form — is the file too big?</summary>
+      <p>If the form has a small file-size limit (for example 100–200 KB), first make the photo here, then use Omni Free's <a href="https://sigmapack4-design.github.io/omni-free/image-tools.html">Image Compressor</a> to reduce its size and upload it.</p>
+    </details>
+  </section>
+
+  <!-- ============ SHARE ============ -->
+  <div class="share">
+    <h2>Share This Tool in Your Groups</h2>
+    <p>One share can save a friend a trip to the studio and 300 rupees. Press a button to send it to a WhatsApp or Facebook group:</p>
+    <div class="btnrow">
+      <a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text=Make%20a%20passport%20size%20photo%20at%20home%20in%202%20minutes%20for%20free%20%E2%80%94%20no%20need%20to%20visit%20a%20studio%3A%20https%3A%2F%2Fsigmapack4-design.github.io%2Fomni-free%2Fpassport-photo-maker">Share on WhatsApp</a>
+      <a class="btn fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsigmapack4-design.github.io%2Fomni-free%2Fpassport-photo-maker">Share on Facebook</a>
+    </div>
+  </div>
+
+  <!-- ============ AD: native banner (once, before footer) ============ -->
+  <div class="ad-slot" aria-label="Advertisement">
+    <p class="ad-label">Advertisement</p>
+    <script async="async" data-cfasync="false" src="https://pl32197155.profitableratecpmnetwork.com/a34a7875cfad205972fc12fbc1377072/invoke.js"></script>
+    <div id="container-a34a7875cfad205972fc12fbc1377072"></div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Omni Free — Free online tools, no signup. Photos are processed on your device and never uploaded.</span>
+    <nav>
+      <a href="https://sigmapack4-design.github.io/omni-free/">PDF Tools</a>
+      <a href="https://sigmapack4-design.github.io/omni-free/image-tools.html">Image Tools</a>
+      <a href="https://sigmapack4-design.github.io/omni-free/blog.html">Blog</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<!-- Background replacement engines (run fully on-device): Pro AI model via ONNX Runtime, MediaPipe as fallback -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/selfie_segmentation/selfie_segmentation.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.19.2/dist/ort.webgpu.min.js" crossorigin="anonymous"></script>
+<script>
+(function(){
+  var stage = document.getElementById('stage');
+  var ctx = stage.getContext('2d');
+  var drop = document.getElementById('drop');
+  var fileInput = document.getElementById('file');
+  var editor = document.getElementById('editor');
+  var dlSingle = document.getElementById('dlSingle');
+  var dlSheet = document.getElementById('dlSheet');
+  var toast = document.getElementById('toast');
+
+  var img = null;               // loaded Image
+  var sizeMM = { w: 51, h: 51 };// current preset in mm
+  var pxOverride = { w: 600, h: 600 }; // exact official pixels for known presets
+  var sizeName = 'Pakistan Passport / CNIC';
+  var bgColor = '';             // '' = original
+  var bgName = 'Original';
+  var cutout = null;            // canvas: person cut out, edge-refined, transparent background
+  var rawMask = null;           // canvas: raw segmentation mask at processing resolution
+  var procW = 0, procH = 0;     // processing resolution of rawMask / cutout
+  var edgeLevel = 50;           // 0..100 — Edge Cleanup (edge refinement) strength
+  var seg = null;               // MediaPipe SelfieSegmentation instance
+  var segState = 'idle';        // idle | loading | ready | error
+  var engineName = '';          // 'pro' (ISNet) | 'fast' (MediaPipe fallback)
+  var segDetail = '';           // live progress text while the pro model works
+  var segRunId = 0;             // stale-result guard when the photo changes mid-run
+  var proModelBuf = null;       // downloaded ISNet model, kept in memory
+  var proSessionGPU = null, proSessionWasm = null;
+  var zoom = 1, bri = 100, con = 100;
+  var offX = 0, offY = 0;       // pan offset in stage px
+  var rotation = 0;             // quarter turns
+
+  var SW = 720;                 // stage internal width
+  function frameRect(){
+    var ar = sizeMM.w / sizeMM.h;
+    var fh = 620, fw = fh * ar;
+    if (fw > 640){ fw = 640; fh = fw / ar; }
+    return { x:(SW-fw)/2, y:(680-fh)/2, w:fw, h:fh };
+  }
+  function stageH(){ return 680; }
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+  }
+
+  function imgDims(){
+    if (!img) return { w:0, h:0 };
+    return (rotation % 2 === 0) ? { w: img.naturalWidth, h: img.naturalHeight }
+                                : { w: img.naturalHeight, h: img.naturalWidth };
+  }
+  function baseScale(){
+    var f = frameRect(), d = imgDims();
+    return Math.max(f.w / d.w, f.h / d.h);
+  }
+  function photoSource(){
+    // when a background color is chosen and the cutout is ready, draw the
+    // person-only cutout so the fill color behind it becomes the background
+    return (bgColor && segState === 'ready' && cutout) ? cutout : img;
+  }
+  function clampPan(){
+    var f = frameRect(), d = imgDims(), s = baseScale() * zoom;
+    var maxX = Math.max(0, (d.w * s - f.w) / 2);
+    var maxY = Math.max(0, (d.h * s - f.h) / 2);
+    offX = Math.min(maxX, Math.max(-maxX, offX));
+    offY = Math.min(maxY, Math.max(-maxY, offY));
+  }
+
+  function draw(){
+    ctx.clearRect(0, 0, SW, stageH());
+    ctx.fillStyle = '#0b1220';
+    ctx.fillRect(0, 0, SW, stageH());
+    if (!img) return;
+    var f = frameRect();
+    ctx.save();
+    // dim everything, then bright window via clip redraw
+    ctx.beginPath(); ctx.rect(f.x, f.y, f.w, f.h); ctx.clip();
+    if (bgColor){ ctx.fillStyle = bgColor; ctx.fillRect(f.x, f.y, f.w, f.h); }
+    var d = imgDims(), s = baseScale() * zoom;
+    var cx = f.x + f.w/2 + offX, cy = f.y + f.h/2 + offY;
+    ctx.filter = 'brightness(' + bri + '%) contrast(' + con + '%)';
+    ctx.translate(cx, cy);
+    ctx.rotate(rotation * Math.PI / 2);
+    ctx.scale(s, s);
+    ctx.drawImage(photoSource(), -img.naturalWidth/2, -img.naturalHeight/2, img.naturalWidth, img.naturalHeight);
+    ctx.filter = 'none';
+    ctx.restore();
+
+    // dark overlay outside frame
+    ctx.fillStyle = 'rgba(4,10,24,.62)';
+    ctx.fillRect(0, 0, SW, f.y);
+    ctx.fillRect(0, f.y + f.h, SW, stageH() - f.y - f.h);
+    ctx.fillRect(0, f.y, f.x, f.h);
+    ctx.fillRect(f.x + f.w, f.y, SW - f.x - f.w, f.h);
+    // frame border
+    ctx.strokeStyle = '#4f83f8'; ctx.lineWidth = 3;
+    ctx.strokeRect(f.x, f.y, f.w, f.h);
+    // head guide oval
+    ctx.strokeStyle = 'rgba(120,170,255,.85)'; ctx.lineWidth = 2; ctx.setLineDash([7,6]);
+    ctx.beginPath();
+    ctx.ellipse(f.x + f.w/2, f.y + f.h*0.40, f.w*0.235, f.h*0.27, 0, 0, Math.PI*2);
+    ctx.stroke();
+    // chin / top guides
+    ctx.beginPath();
+    ctx.moveTo(f.x, f.y + f.h*0.10); ctx.lineTo(f.x + f.w, f.y + f.h*0.10);
+    ctx.moveTo(f.x, f.y + f.h*0.68); ctx.lineTo(f.x + f.w, f.y + f.h*0.68);
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
+
+  function outPx(){
+    if (pxOverride) return { w: pxOverride.w, h: pxOverride.h };
+    return { w: Math.round(sizeMM.w / 25.4 * 300), h: Math.round(sizeMM.h / 25.4 * 300) };
+  }
+  function sheetFit(p){
+    // best of portrait (1200x1800) / landscape (1800x1200) 4x6in @300dpi, no gaps so sizes stay exact
+    function fit(W, H){ return { W:W, H:H, cols: Math.floor(W / p.w), rows: Math.floor(H / p.h) }; }
+    var a = fit(1200, 1800), b = fit(1800, 1200);
+    var best = (b.cols * b.rows > a.cols * a.rows) ? b : a;
+    if (best.cols < 1) best.cols = 1;
+    if (best.rows < 1) best.rows = 1;
+    best.count = best.cols * best.rows;
+    return best;
+  }
+  function updateSpec(){
+    var p = outPx();
+    document.getElementById('specSize').textContent =
+      (sizeMM.w === sizeMM.h && sizeMM.w === 51) ? '2 × 2 inch' : sizeMM.w + ' × ' + sizeMM.h + ' mm';
+    document.getElementById('specPx').textContent = p.w + ' × ' + p.h + ' px';
+    dlSheet.textContent = '⬇ Download 4×6 Photo Sheet (' + sheetFit(p).count + ' copies)';
+    stage.height = stageH();
+    clampPan(); draw();
+  }
+
+  function renderPhoto(targetCtx, tw, th){
+    // draw the cropped, adjusted photo onto targetCtx at tw x th
+    var d = imgDims();
+    var s = Math.max(tw / d.w, th / d.h) * zoom;
+    // map stage pan (in stage px relative to frame) to output scale
+    var f = frameRect();
+    var panScale = (tw / f.w);
+    targetCtx.save();
+    if (bgColor){ targetCtx.fillStyle = bgColor; targetCtx.fillRect(0, 0, tw, th); }
+    targetCtx.beginPath(); targetCtx.rect(0, 0, tw, th); targetCtx.clip();
+    targetCtx.filter = 'brightness(' + bri + '%) contrast(' + con + '%)';
+    targetCtx.translate(tw/2 + offX * panScale, th/2 + offY * panScale);
+    targetCtx.rotate(rotation * Math.PI / 2);
+    targetCtx.scale(s, s);
+    targetCtx.drawImage(photoSource(), -img.naturalWidth/2, -img.naturalHeight/2, img.naturalWidth, img.naturalHeight);
+    targetCtx.restore();
+  }
+
+  function download(canvas, name){
+    var a = document.createElement('a');
+    a.download = name;
+    a.href = canvas.toDataURL('image/jpeg', 0.92);
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  function bgNotReady(){
+    if (!bgColor || segState === 'ready') return false;
+    if (segState === 'loading'){
+      showToast('Background is still being prepared — wait a few seconds and download again');
+      return true;
+    }
+    return false; // error: fall back to original photo, status line already explains
+  }
+
+  dlSingle.addEventListener('click', function(){
+    if (!img || bgNotReady()) return;
+    var p = outPx();
+    var c = document.createElement('canvas'); c.width = p.w; c.height = p.h;
+    renderPhoto(c.getContext('2d'), p.w, p.h);
+    download(c, 'passport-photo-' + p.w + 'x' + p.h + '.jpg');
+    showToast('Passport photo downloaded — ' + p.w + '×' + p.h + ' px, 300 DPI');
+  });
+
+  dlSheet.addEventListener('click', function(){
+    if (!img || bgNotReady()) return;
+    var p = outPx();
+    var one = document.createElement('canvas'); one.width = p.w; one.height = p.h;
+    renderPhoto(one.getContext('2d'), p.w, p.h);
+    var fit = sheetFit(p);
+    var sheet = document.createElement('canvas'); sheet.width = fit.W; sheet.height = fit.H;
+    var sctx = sheet.getContext('2d');
+    sctx.fillStyle = '#ffffff'; sctx.fillRect(0, 0, fit.W, fit.H);
+    var totalW = fit.cols * p.w, totalH = fit.rows * p.h;
+    var sx = (fit.W - totalW) / 2, sy = (fit.H - totalH) / 2;
+    sctx.strokeStyle = '#c8c8c8'; sctx.lineWidth = 1;
+    for (var r = 0; r < fit.rows; r++){
+      for (var col = 0; col < fit.cols; col++){
+        var x = sx + col * p.w, y = sy + r * p.h;
+        sctx.drawImage(one, x, y);
+        sctx.strokeRect(x + .5, y + .5, p.w - 1, p.h - 1);
+      }
+    }
+    download(sheet, 'passport-photo-sheet-4x6.jpg');
+    showToast('4×6 sheet downloaded — ' + fit.count + ' copies');
+  });
+
+  // ---- upload ----
+  function loadFile(file){
+    if (!file || !/^image\//.test(file.type)){ showToast('Please select an image file'); return; }
+    var url = URL.createObjectURL(file);
+    var im = new Image();
+    im.onload = function(){
+      img = im; rotation = 0; zoom = 1; offX = 0; offY = 0; bri = 100; con = 100;
+      cutout = null; rawMask = null; procW = 0; procH = 0; segState = 'idle'; engineName = ''; segDetail = ''; segRunId++;
+      document.getElementById('zoom').value = 100;
+      document.getElementById('bri').value = 100;
+      document.getElementById('con').value = 100;
+      document.getElementById('zoomOut').textContent = '100%';
+      document.getElementById('briOut').textContent = '100%';
+      document.getElementById('conOut').textContent = '100%';
+      drop.style.display = 'none';
+      editor.style.display = 'block';
+      dlSingle.disabled = false; dlSheet.disabled = false;
+      updateSpec();
+      runSegmentation();
+      showToast('Photo loaded — now adjust the crop');
+    };
+    im.onerror = function(){ showToast('This file could not be opened — try another photo'); };
+    im.src = url;
+  }
+  drop.addEventListener('click', function(){ fileInput.click(); });
+  fileInput.addEventListener('change', function(){ loadFile(fileInput.files[0]); });
+  drop.addEventListener('dragover', function(e){ e.preventDefault(); drop.classList.add('over'); });
+  drop.addEventListener('dragleave', function(){ drop.classList.remove('over'); });
+  drop.addEventListener('drop', function(e){
+    e.preventDefault(); drop.classList.remove('over');
+    if (e.dataTransfer.files.length) loadFile(e.dataTransfer.files[0]);
+  });
+  document.getElementById('changeBtn').addEventListener('click', function(){ fileInput.click(); });
+
+  // ---- pan (mouse + touch via pointer events) ----
+  var dragging = false, lastX = 0, lastY = 0;
+  function toStage(e){
+    var r = stage.getBoundingClientRect();
+    return { x: (e.clientX - r.left) * (SW / r.width), y: (e.clientY - r.top) * (stageH() / r.height) };
+  }
+  stage.addEventListener('pointerdown', function(e){
+    if (!img) return;
+    dragging = true; var p = toStage(e); lastX = p.x; lastY = p.y;
+    stage.setPointerCapture(e.pointerId);
+  });
+  stage.addEventListener('pointermove', function(e){
+    if (!dragging || !img) return;
+    var p = toStage(e);
+    offX += p.x - lastX; offY += p.y - lastY; lastX = p.x; lastY = p.y;
+    clampPan(); draw();
+  });
+  stage.addEventListener('pointerup', function(){ dragging = false; });
+  stage.addEventListener('pointercancel', function(){ dragging = false; });
+  stage.addEventListener('wheel', function(e){
+    if (!img) return;
+    e.preventDefault();
+    var z = Math.min(4, Math.max(1, zoom + (e.deltaY < 0 ? 0.08 : -0.08)));
+    zoom = z;
+    document.getElementById('zoom').value = Math.round(z * 100);
+    document.getElementById('zoomOut').textContent = Math.round(z * 100) + '%';
+    clampPan(); draw();
+  }, { passive:false });
+
+  // ---- controls ----
+  document.getElementById('zoom').addEventListener('input', function(){
+    zoom = this.value / 100;
+    document.getElementById('zoomOut').textContent = this.value + '%';
+    clampPan(); draw();
+  });
+  document.getElementById('bri').addEventListener('input', function(){
+    bri = +this.value;
+    document.getElementById('briOut').textContent = this.value + '%';
+    draw();
+  });
+  document.getElementById('con').addEventListener('input', function(){
+    con = +this.value;
+    document.getElementById('conOut').textContent = this.value + '%';
+    draw();
+  });
+  var edgeTimer = null;
+  document.getElementById('edge').addEventListener('input', function(){
+    edgeLevel = +this.value;
+    document.getElementById('edgeOut').textContent = this.value + '%';
+    if (!rawMask || segState !== 'ready') return;
+    // re-refine from the cached raw mask — no need to re-run segmentation
+    if (edgeTimer) clearTimeout(edgeTimer);
+    edgeTimer = setTimeout(function(){ refineCutout(); draw(); }, 140);
+  });
+  document.getElementById('rotateBtn').addEventListener('click', function(){
+    if (!img) return;
+    rotation = (rotation + 1) % 4; offX = 0; offY = 0;
+    clampPan(); draw();
+  });
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    zoom = 1; offX = 0; offY = 0;
+    document.getElementById('zoom').value = 100;
+    document.getElementById('zoomOut').textContent = '100%';
+    clampPan(); draw();
+  });
+
+  // ---- presets ----
+  var presetBtns = document.querySelectorAll('.preset');
+  var customBox = document.getElementById('customSize');
+  presetBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      presetBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      sizeName = btn.getAttribute('data-name');
+      var w = +btn.getAttribute('data-w'), h = +btn.getAttribute('data-h');
+      if (w > 0 && h > 0){
+        sizeMM = { w:w, h:h }; customBox.classList.remove('show');
+        pxOverride = { w: +btn.getAttribute('data-pxw'), h: +btn.getAttribute('data-pxh') };
+      }
+      else {
+        customBox.classList.add('show');
+        pxOverride = null;
+        sizeMM = { w: +document.getElementById('cw').value || 35, h: +document.getElementById('ch').value || 45 };
+      }
+      offX = 0; offY = 0;
+      updateSpec();
+    });
+  });
+  function customChanged(){
+    pxOverride = null;
+    sizeMM = { w: Math.max(10, +document.getElementById('cw').value || 35),
+               h: Math.max(10, +document.getElementById('ch').value || 45) };
+    offX = 0; offY = 0; updateSpec();
+  }
+  document.getElementById('cw').addEventListener('input', customChanged);
+  document.getElementById('ch').addEventListener('input', customChanged);
+
+  // ---- background color selection ----
+  var bgCustom = document.getElementById('bgCustom');
+  var bgCustomItem = document.getElementById('bgCustomItem');
+  var bgStatus = document.getElementById('bgStatus');
+
+  function updateBgStatus(){
+    if (!bgStatus) return;
+    var msg = '';
+    if (img && bgColor){
+      if (segState === 'loading') msg = segDetail || 'Background is being prepared — this will take a few seconds…';
+      else if (segState === 'error') msg = 'The background of this photo could not be changed automatically — the original photo will be downloaded. Check your internet and upload the photo again.';
+      else if (segState === 'ready') msg = 'Background "' + bgName + '" applied — with ' + (engineName === 'modnet' ? 'a hair-level clean cut-out from the Portrait AI model' : (engineName === 'pro' ? 'a clean cutout from the Pro AI (ISNet) model' : 'an edge-refined cutout')) + '. The same color will appear in both the preview and the download.';
+    }
+    else if (img && segState === 'loading'){
+      msg = segDetail || 'Background is being prepared — this will take a few seconds…';
+    }
+    if (msg && segState === 'loading' && segStartedAt){
+      var secs = Math.round((Date.now() - segStartedAt) / 1000);
+      if (secs >= 3) msg += ' (' + secs + ' seconds elapsed)';
+    }
+    bgStatus.textContent = msg;
+  }
+
+  function setBg(color, name, activeEl){
+    bgColor = color; bgName = name;
+    document.querySelectorAll('#bgrow .bgswatch').forEach(function(s){ s.classList.remove('active'); });
+    document.querySelectorAll('#bgrow .bgitem').forEach(function(i){ i.classList.remove('on'); });
+    if (activeEl){
+      activeEl.classList.add('active');
+      var item = activeEl.closest('.bgitem');
+      if (item) item.classList.add('on');
+    }
+    document.getElementById('specBg').textContent = name;
+    if (color && img && segState === 'idle') runSegmentation();
+    if (color && img && segState === 'error') showToast('Background could not be changed — try uploading the photo again');
+    updateBgStatus();
+    draw();
+  }
+
+  document.querySelectorAll('#bgrow button.bgswatch').forEach(function(sw){
+    sw.addEventListener('click', function(){
+      setBg(sw.getAttribute('data-bg'), sw.getAttribute('data-name'), sw);
+    });
+  });
+  bgCustom.addEventListener('input', function(){
+    setBg(bgCustom.value, 'Custom ' + bgCustom.value.toUpperCase(), bgCustom);
+  });
+  bgCustom.addEventListener('click', function(){
+    setBg(bgCustom.value, 'Custom ' + bgCustom.value.toUpperCase(), bgCustom);
+  });
+
+  // ---- background removal (on-device person segmentation) ----
+  function ensureSeg(){
+    if (seg) return seg;
+    if (typeof SelfieSegmentation === 'undefined'){ segState = 'error'; return null; }
+    try {
+      seg = new SelfieSegmentation({ locateFile: function(f){
+        return 'https://cdn.jsdelivr.net/npm/@mediapipe/selfie_segmentation/' + f;
+      }});
+      seg.setOptions({ modelSelection: 1 });
+      seg.onResults(onSegResults);
+    } catch (e){ segState = 'error'; return null; }
+    return seg;
+  }
+  var segStartedAt = 0, segTicker = null;
+  function runSegmentation(){
+    if (!img) return;
+    segState = 'loading'; segDetail = ''; segStartedAt = Date.now();
+    if (segTicker) clearInterval(segTicker);
+    segTicker = setInterval(function(){
+      if (segState !== 'loading'){ clearInterval(segTicker); segTicker = null; return; }
+      updateBgStatus();
+    }, 1000);
+    updateBgStatus(); draw();
+    runPortraitCutout().then(function(ok){
+      if (ok) return true;
+      return runProCutout();
+    }).then(function(ok){
+      if (ok) return;
+      // Neither AI model could run — fall back to the standard (MediaPipe) engine
+      segDetail = ''; runFastSegmentation();
+    });
+  }
+
+  // ---- Pro AI cutout engine: ISNet (BRIA RMBG-1.4) via ONNX Runtime Web ----
+  // Second engine, used when the portrait model can't run or rejects a
+  // photo (e.g. no person fills the frame). General-purpose salient-object
+  // matting at 1024x1024.
+  var ISNET_URL = 'https://huggingface.co/briaai/RMBG-1.4/resolve/main/onnx/model_quantized.onnx';
+  var ORT_BASE = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.19.2/dist/';
+  var proFetchPromise = null;   // in-flight model download — all attempts share this one
+  function withTimeout(p, ms, label){
+    return Promise.race([p, new Promise(function(_, rej){
+      setTimeout(function(){ rej(new Error('timeout: ' + label)); }, ms);
+    })]);
+  }
+  function fetchModelBuffer(){
+    if (proModelBuf) return Promise.resolve(proModelBuf);
+    if (proFetchPromise) return proFetchPromise;
+    var dl = fetch(ISNET_URL).then(function(res){
+      if (!res.ok) throw new Error('model http ' + res.status);
+      var total = parseInt(res.headers.get('Content-Length') || '0', 10) || 44403226;
+      if (!res.body || !res.body.getReader) return res.arrayBuffer();
+      var reader = res.body.getReader();
+      var chunks = [], received = 0, lastPct = -1;
+      function step(){
+        return reader.read().then(function(r){
+          if (r.done){
+            var buf = new Uint8Array(received), off = 0;
+            chunks.forEach(function(ch){ buf.set(ch, off); off += ch.length; });
+            return buf.buffer;
+          }
+          chunks.push(r.value); received += r.value.length;
+          var pct = Math.floor(received / total * 100);
+          if (pct !== lastPct && pct % 5 === 0){
+            lastPct = pct;
+            segDetail = 'Downloading Pro AI model — ' + pct + '% (first time only, ~44 MB). After this, the cutout will be very clean.';
+            updateBgStatus();
+          }
+          return step();
+        });
+      }
+      return step();
+    });
+    proFetchPromise = withTimeout(dl, 150000, 'model download')
+      .then(function(buf){ proModelBuf = buf; proFetchPromise = null; return buf; })
+      .catch(function(e){ proFetchPromise = null; throw e; });
+    return proFetchPromise;
+  }
+  function getProSession(buf, useWebGPU){
+    if (useWebGPU && proSessionGPU) return Promise.resolve(proSessionGPU);
+    if (!useWebGPU && proSessionWasm) return Promise.resolve(proSessionWasm);
+    ort.env.wasm.wasmPaths = ORT_BASE;
+    ort.env.wasm.numThreads = (window.crossOriginIsolated === true && typeof SharedArrayBuffer !== 'undefined')
+      ? Math.min(4, navigator.hardwareConcurrency || 2) : 1;
+    var providers = useWebGPU ? ['webgpu', 'wasm'] : ['wasm'];
+    return ort.InferenceSession.create(buf, { executionProviders: providers, graphOptimizationLevel: 'all' })
+      .then(function(s){ if (useWebGPU) proSessionGPU = s; else proSessionWasm = s; return s; });
+  }
+  // ---- Portrait AI cutout engine: MODNet via ONNX Runtime Web (PRIMARY) ----
+  // MODNet is a portrait-matting model — built specifically for people in
+  // photos, it predicts a true alpha matte with individual hair strands
+  // instead of a blocky segmentation mask. Verified offline at build time
+  // against this page's ISNet pipeline on a hard test photo (flyaway hair,
+  // busy street background): MODNet's edges came out clean where the ISNet
+  // matte left chunks of the old background stuck in the hair. It is also
+  // small (~7 MB) and fast on CPU, so it runs on the plain WASM provider.
+  var MODNET_URL = 'https://huggingface.co/Xenova/modnet/resolve/main/onnx/model_quantized.onnx';
+  var modnetBuf = null, modnetFetchPromise = null, modnetSession = null;
+  function fetchModnetBuffer(){
+    if (modnetBuf) return Promise.resolve(modnetBuf);
+    if (modnetFetchPromise) return modnetFetchPromise;
+    var dl = fetch(MODNET_URL).then(function(res){
+      if (!res.ok) throw new Error('portrait model http ' + res.status);
+      var total = parseInt(res.headers.get('Content-Length') || '0', 10) || 6632188;
+      if (!res.body || !res.body.getReader) return res.arrayBuffer();
+      var reader = res.body.getReader();
+      var chunks = [], received = 0, lastPct = -1;
+      function step(){
+        return reader.read().then(function(r){
+          if (r.done){
+            var buf = new Uint8Array(received), off = 0;
+            chunks.forEach(function(ch){ buf.set(ch, off); off += ch.length; });
+            return buf.buffer;
+          }
+          chunks.push(r.value); received += r.value.length;
+          var pct = Math.floor(received / total * 100);
+          if (pct !== lastPct && pct % 5 === 0){
+            lastPct = pct;
+            segDetail = 'Downloading Portrait AI model — ' + pct + '% (first time only, ~7 MB). After this, hair edges will be cut cleanly.';
+            updateBgStatus();
+          }
+          return step();
+        });
+      }
+      return step();
+    });
+    modnetFetchPromise = withTimeout(dl, 120000, 'portrait model download')
+      .then(function(buf){ modnetBuf = buf; modnetFetchPromise = null; return buf; })
+      .catch(function(e){ modnetFetchPromise = null; throw e; });
+    return modnetFetchPromise;
+  }
+  function runPortraitCutout(){
+    if (typeof ort === 'undefined' || !ort.InferenceSession) return Promise.resolve(false);
+    var myRun = segRunId;
+    segDetail = modnetBuf ? 'Cutting background with the Portrait AI model — this will take a few seconds…'
+                          : 'Downloading the Portrait AI model for the first time (~7 MB) — after this it will stay saved in your browser…';
+    updateBgStatus();
+    var S = 512;
+    return fetchModnetBuffer()
+      .then(function(buf){
+        if (modnetSession) return modnetSession;
+        ort.env.wasm.wasmPaths = ORT_BASE;
+        ort.env.wasm.numThreads = (window.crossOriginIsolated === true && typeof SharedArrayBuffer !== 'undefined')
+          ? Math.min(4, navigator.hardwareConcurrency || 2) : 1;
+        return withTimeout(ort.InferenceSession.create(buf, { executionProviders: ['wasm'], graphOptimizationLevel: 'all' }), 60000, 'portrait session')
+          .then(function(s){ modnetSession = s; return s; });
+      })
+      .then(function(session){
+        segDetail = 'Cutting background with the Portrait AI model — this will take a few seconds…';
+        updateBgStatus();
+        // MODNet input: photo resized to 512x512, normalised with (x − 0.5) / 0.5
+        var c = document.createElement('canvas'); c.width = S; c.height = S;
+        var cx = c.getContext('2d', { willReadFrequently: true });
+        cx.drawImage(img, 0, 0, S, S);
+        var px = cx.getImageData(0, 0, S, S).data;
+        var data = new Float32Array(3 * S * S);
+        var plane = S * S;
+        for (var i = 0; i < plane; i++){
+          data[i]             = px[i * 4]     / 127.5 - 1;
+          data[plane + i]     = px[i * 4 + 1] / 127.5 - 1;
+          data[2 * plane + i] = px[i * 4 + 2] / 127.5 - 1;
+        }
+        var feeds = {};
+        feeds[session.inputNames[0]] = new ort.Tensor('float32', data, [1, 3, S, S]);
+        // give it one frame so the "cutting" status can paint
+        return new Promise(function(res){ setTimeout(res, 30); })
+          .then(function(){ return withTimeout(session.run(feeds), 90000, 'portrait inference'); })
+          .then(function(out){ return { session: session, out: out }; });
+      })
+      .then(function(r){
+        if (myRun !== segRunId) return false; // photo changed — discard the stale result
+        var t = r.out[r.session.outputNames[0]];
+        var dims = t.dims, mw = dims[dims.length - 1], mh = dims[dims.length - 2];
+        var md = t.data, N = mw * mh, i, fg = 0;
+        for (i = 0; i < N; i++){ if (md[i] > 0.5) fg++; }
+        // sanity check: a usable matte has the person covering a sensible
+        // share of the frame — reject an all-foreground / all-background
+        // result so the next engine gets its chance instead of shipping junk
+        if (fg < N * 0.02 || fg > N * 0.92) return false;
+        var mc = document.createElement('canvas'); mc.width = mw; mc.height = mh;
+        var mctx = mc.getContext('2d');
+        var mid = mctx.createImageData(mw, mh), mp = mid.data;
+        for (i = 0; i < N; i++){
+          var v = md[i]; v = v < 0 ? 0 : (v > 1 ? 1 : v);
+          var g = Math.round(v * 255), j = i * 4;
+          mp[j] = g; mp[j + 1] = g; mp[j + 2] = g; mp[j + 3] = 255;
+        }
+        mctx.putImageData(mid, 0, 0);
+        var w = img.naturalWidth, h = img.naturalHeight;
+        var sc = Math.min(1, 1600 / Math.max(w, h));
+        procW = Math.max(1, Math.round(w * sc));
+        procH = Math.max(1, Math.round(h * sc));
+        var big = document.createElement('canvas'); big.width = procW; big.height = procH;
+        var bctx = big.getContext('2d');
+        bctx.imageSmoothingEnabled = true; bctx.imageSmoothingQuality = 'high';
+        bctx.drawImage(mc, 0, 0, procW, procH);
+        rawMask = big;
+        refineCutout();
+        if (!cutout) return false;
+        engineName = 'modnet'; segDetail = '';
+        segState = 'ready';
+        updateBgStatus(); draw();
+        return true;
+      })
+      .catch(function(){ return false; });
+  }
+
+  function runProCutout(){
+    if (typeof ort === 'undefined' || !ort.InferenceSession) return Promise.resolve(false);
+    var myRun = segRunId;
+    segDetail = proModelBuf ? 'Cutting background with the Pro AI model — this will take a few seconds…'
+                            : 'Downloading the Pro AI model for the first time (~44 MB) — after this it will stay saved in your browser…';
+    updateBgStatus();
+    var S = 1024;
+    function attempt(useWebGPU){
+      return fetchModelBuffer()
+        .then(function(buf){ return withTimeout(getProSession(buf, useWebGPU), 60000, 'session'); })
+        .then(function(session){
+          segDetail = 'Cutting background with the Pro AI model — this will take a few seconds…';
+          updateBgStatus();
+          // model input: photo resized to 1024x1024 + normalised (CHW float).
+          // NOTE: this ONNX export expects (x − 0.5) / 0.5 normalisation —
+          // NOT ImageNet mean/std. Verified offline: with ImageNet stats the
+          // matte comes out washed out (mean alpha ≈ 0.95, almost the whole
+          // frame "foreground"), and that haze is exactly what survived the
+          // old cleanup as background chunks stuck in the hair and rough,
+          // blocky edges. With (x − 0.5) / 0.5 the same model cuts cleanly.
+          var c = document.createElement('canvas'); c.width = S; c.height = S;
+          var cx = c.getContext('2d', { willReadFrequently: true });
+          cx.drawImage(img, 0, 0, S, S);
+          var px = cx.getImageData(0, 0, S, S).data;
+          var data = new Float32Array(3 * S * S);
+          var plane = S * S;
+          for (var i = 0; i < plane; i++){
+            data[i]             = px[i * 4]     / 127.5 - 1;
+            data[plane + i]     = px[i * 4 + 1] / 127.5 - 1;
+            data[2 * plane + i] = px[i * 4 + 2] / 127.5 - 1;
+          }
+          var feeds = {};
+          feeds[session.inputNames[0]] = new ort.Tensor('float32', data, [1, 3, S, S]);
+          // give it one frame so the "cutting" status can paint
+          return new Promise(function(res){ setTimeout(res, 30); })
+            .then(function(){ return withTimeout(session.run(feeds), useWebGPU ? 90000 : 150000, 'inference'); })
+            .then(function(out){ return { session: session, out: out }; });
+        });
+    }
+    var tryOrder = (window.navigator && navigator.gpu) ? [true, false] : [false];
+    var firstTry = attempt(tryOrder[0]);
+    if (tryOrder.length > 1) firstTry = firstTry.catch(function(){ return attempt(false); });
+    return firstTry
+      .then(function(r){
+        if (myRun !== segRunId) return false; // photo changed — discard the stale result
+        var t = r.out[r.session.outputNames[0]];
+        var md = t.data, N = S * S, i, fg = 0;
+        for (i = 0; i < N; i++){ if (md[i] > 0.5) fg++; }
+        // sanity check (same as the portrait engine): reject a matte that
+        // is ~all foreground or ~all background instead of shipping it.
+        // The output is already a 0..1 matte — do NOT min-max stretch it:
+        // stretching lifts faint background haze into visible fringe.
+        if (fg < N * 0.02 || fg > N * 0.92) return false;
+        var mc = document.createElement('canvas'); mc.width = S; mc.height = S;
+        var mctx = mc.getContext('2d');
+        var mid = mctx.createImageData(S, S), mp = mid.data;
+        for (i = 0; i < N; i++){
+          var v = md[i]; v = v < 0 ? 0 : (v > 1 ? 1 : v);
+          var g = Math.round(v * 255), j = i * 4;
+          mp[j] = g; mp[j + 1] = g; mp[j + 2] = g; mp[j + 3] = 255;
+        }
+        mctx.putImageData(mid, 0, 0);
+        var w = img.naturalWidth, h = img.naturalHeight;
+        var sc = Math.min(1, 1600 / Math.max(w, h));
+        procW = Math.max(1, Math.round(w * sc));
+        procH = Math.max(1, Math.round(h * sc));
+        var big = document.createElement('canvas'); big.width = procW; big.height = procH;
+        var bctx = big.getContext('2d');
+        bctx.imageSmoothingEnabled = true; bctx.imageSmoothingQuality = 'high';
+        bctx.drawImage(mc, 0, 0, procW, procH);
+        rawMask = big;
+        refineCutout();
+        if (!cutout) return false;
+        engineName = 'pro'; segDetail = '';
+        segState = 'ready';
+        updateBgStatus(); draw();
+        return true;
+      })
+      .catch(function(){ return false; });
+  }
+
+  function runFastSegmentation(){
+    if (!img) return;
+    var s = ensureSeg();
+    if (!s){ updateBgStatus(); draw(); return; }
+    segState = 'loading'; updateBgStatus();
+    // downscale for speed; the mask is scaled back up when compositing
+    var maxDim = 1280;
+    var sc = Math.min(1, maxDim / Math.max(img.naturalWidth, img.naturalHeight));
+    var c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(img.naturalWidth * sc));
+    c.height = Math.max(1, Math.round(img.naturalHeight * sc));
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    var p;
+    try { p = s.send({ image: c }); }
+    catch (e){ segState = 'error'; updateBgStatus(); return; }
+    if (p && p.catch) p.catch(function(){ if (segState === 'loading'){ segState = 'error'; updateBgStatus(); } });
+  }
+  function onSegResults(results){
+    if (!img || !results || !results.segmentationMask){ segState = 'error'; updateBgStatus(); return; }
+    // Keep the raw mask at a capped processing resolution (long edge 1600px) —
+    // high enough for crisp hair/shoulder detail, fast enough on a phone.
+    var w = img.naturalWidth, h = img.naturalHeight;
+    var sc = Math.min(1, 1600 / Math.max(w, h));
+    procW = Math.max(1, Math.round(w * sc));
+    procH = Math.max(1, Math.round(h * sc));
+    var mc = document.createElement('canvas'); mc.width = procW; mc.height = procH;
+    var mctx = mc.getContext('2d');
+    mctx.imageSmoothingEnabled = true;
+    mctx.imageSmoothingQuality = 'high';
+    mctx.drawImage(results.segmentationMask, 0, 0, procW, procH);
+    rawMask = mc;
+    refineCutout();
+    if (!cutout){ segState = 'error'; updateBgStatus(); return; }
+    engineName = 'fast'; segDetail = '';
+    segState = 'ready';
+    updateBgStatus();
+    draw();
+  }
+
+  // ---- Pro edge refinement (Photoshop "Refine Edge"-style pipeline) ----
+  // 1) Levels: push faint low-confidence haze around hair/shoulders to fully
+  //    transparent and the solid core to fully opaque — kills the grey halo.
+  // 2) Contract: erode (min-filter) the alpha so the 1–2px rim that is mixed
+  //    with the OLD background colour is cut away instead of carried over.
+  // 3) Feather: separable blur re-antialiases the contracted edge so it looks
+  //    smooth and natural instead of jagged / stair-stepped.
+  // 4) Decontamination: for the remaining semi-transparent edge pixels, the old
+  //    background colour (estimated from definite-background pixels) is
+  //    un-mixed from the pixel, restoring the true foreground colour — this is
+  //    what removes the light/dark fringe when the new background is very
+  //    different (e.g. white photo moved onto blue).
+  function erodeAlpha(a, W, H){
+    var out = new Float32Array(a.length);
+    for (var y = 0; y < H; y++){
+      for (var x = 0; x < W; x++){
+        var m = 1;
+        for (var dy = -1; dy <= 1; dy++){
+          var yy = y + dy; if (yy < 0) yy = 0; else if (yy > H - 1) yy = H - 1;
+          for (var dx = -1; dx <= 1; dx++){
+            var xx = x + dx; if (xx < 0) xx = 0; else if (xx > W - 1) xx = W - 1;
+            var v = a[yy * W + xx]; if (v < m) m = v;
+          }
+        }
+        out[y * W + x] = m;
+      }
+    }
+    return out;
+  }
+  function blurAlpha(a, W, H){
+    // separable 3-tap box blur, one horizontal + one vertical pass
+    var tmp = new Float32Array(a.length), out = new Float32Array(a.length);
+    var x, y, i;
+    for (y = 0; y < H; y++){
+      for (x = 0; x < W; x++){
+        i = y * W + x;
+        var l = a[y * W + Math.max(0, x - 1)], r = a[y * W + Math.min(W - 1, x + 1)];
+        tmp[i] = (l + a[i] * 2 + r) / 4;
+      }
+    }
+    for (y = 0; y < H; y++){
+      for (x = 0; x < W; x++){
+        i = y * W + x;
+        var u = tmp[Math.max(0, y - 1) * W + x], d = tmp[Math.min(H - 1, y + 1) * W + x];
+        out[i] = (u + tmp[i] * 2 + d) / 4;
+      }
+    }
+    return out;
+  }
+  // Mask cleanup (connected components): apart from the largest foreground
+  // region, isolated small fragments — e.g. old background stuck above the
+  // hair that becomes "person" in a coarse mask — are removed, and small
+  // enclosed holes inside the foreground are filled. This is the mess that
+  // erode/blur alone can never clean.
+  function cleanupMask(a, W, H){
+    var N = W * H, i;
+    var bin = new Uint8Array(N);
+    for (i = 0; i < N; i++) bin[i] = a[i] >= 0.5 ? 1 : 0;
+    var labels = new Int32Array(N).fill(-1);
+    var sizes = [], isFg = [], touchesBorder = [];
+    var stack = [], comp = 0;
+    for (i = 0; i < N; i++){
+      if (labels[i] !== -1) continue;
+      var val = bin[i], size = 0, border = false;
+      stack.length = 0; stack.push(i); labels[i] = comp;
+      while (stack.length){
+        var p = stack.pop(), px = p % W, py = (p / W) | 0;
+        size++;
+        if (px === 0 || py === 0 || px === W - 1 || py === H - 1) border = true;
+        if (px > 0     && labels[p - 1] === -1 && bin[p - 1] === val){ labels[p - 1] = comp; stack.push(p - 1); }
+        if (px < W - 1 && labels[p + 1] === -1 && bin[p + 1] === val){ labels[p + 1] = comp; stack.push(p + 1); }
+        if (py > 0     && labels[p - W] === -1 && bin[p - W] === val){ labels[p - W] = comp; stack.push(p - W); }
+        if (py < H - 1 && labels[p + W] === -1 && bin[p + W] === val){ labels[p + W] = comp; stack.push(p + W); }
+      }
+      sizes.push(size); isFg.push(val === 1); touchesBorder.push(border);
+      comp++;
+    }
+    var maxFg = 0;
+    for (i = 0; i < comp; i++) if (isFg[i] && sizes[i] > maxFg) maxFg = sizes[i];
+    if (!maxFg || maxFg < N * 0.03) return; // mask looks odd — skip cleanup, keep the original mask
+    for (i = 0; i < N; i++){
+      var L = labels[i];
+      if (isFg[L]){ if (sizes[L] < maxFg * 0.2) a[i] = 0; }
+      else if (!touchesBorder[L] && sizes[L] < N * 0.01) a[i] = 1;
+    }
+  }
+  function refineCutout(){
+    if (!img || !rawMask || !procW || !procH) return;
+    var PW = procW, PH = procH, N = PW * PH, i, idx;
+    // source pixels at processing resolution
+    var srcC = document.createElement('canvas'); srcC.width = PW; srcC.height = PH;
+    var sctx = srcC.getContext('2d');
+    sctx.drawImage(img, 0, 0, PW, PH);
+    var srcData;
+    try { srcData = sctx.getImageData(0, 0, PW, PH); }
+    catch (e){ cutout = null; return; }
+    var sd = srcData.data;
+    // raw mask values 0..1 (segmentation lives in the mask's alpha channel;
+    // fall back to the red channel if a build returns an opaque grey mask)
+    var md;
+    try { md = rawMask.getContext('2d').getImageData(0, 0, PW, PH).data; }
+    catch (e){ cutout = null; return; }
+    var alphaVaries = false;
+    for (i = 0; i < N; i += 997){ if (md[i * 4 + 3] < 250){ alphaVaries = true; break; } }
+    var raw = new Float32Array(N);
+    for (i = 0; i < N; i++) raw[i] = (alphaVaries ? md[i * 4 + 3] : md[i * 4]) / 255;
+    // 0) mask cleanup — remove isolated fragments (old background stuck on the
+    //    hair), fill enclosed holes; before levels so the edge comes out clean
+    cleanupMask(raw, PW, PH);
+    // 1) levels — keep it very light: the AI mattes hold semi-transparent
+    //    hair detail, crushing it makes hair look cut off with scissors
+    var t = edgeLevel / 100;
+    var low = 0.02 + 0.06 * t, high = 0.98 - 0.06 * t;
+    var a = new Float32Array(N), v;
+    for (i = 0; i < N; i++){
+      v = (raw[i] - low) / (high - low);
+      a[i] = v < 0 ? 0 : (v > 1 ? 1 : v);
+    }
+    // 2) contract the edge — ONLY at high Edge Cleanup settings. The old
+    //    default of one erosion pass at every setting ate hair strands and
+    //    left the chewed, jagged outline users complained about; the AI
+    //    matte is already clean, so the default is now zero passes.
+    var passes = edgeLevel > 66 ? (edgeLevel > 88 ? 2 : 1) : 0;
+    for (var p = 0; p < passes; p++) a = erodeAlpha(a, PW, PH);
+    // 3) feather
+    if (edgeLevel > 0){
+      a = blurAlpha(a, PW, PH);
+      if (edgeLevel > 66) a = blurAlpha(a, PW, PH);
+    }
+    // estimate the OLD background colour from definite-background pixels
+    var br = 0, bg = 0, bb = 0, cnt = 0;
+    for (i = 0; i < N; i++){
+      if (raw[i] < 0.05){ idx = i * 4; br += sd[idx]; bg += sd[idx + 1]; bb += sd[idx + 2]; cnt++; }
+    }
+    var haveBg = cnt > 50;
+    if (haveBg){ br /= cnt; bg /= cnt; bb /= cnt; }
+    // 4) compose with colour decontamination on the edge band
+    var outC = document.createElement('canvas'); outC.width = PW; outC.height = PH;
+    var octx = outC.getContext('2d');
+    var outData = octx.createImageData(PW, PH);
+    var od = outData.data;
+    for (i = 0; i < N; i++){
+      idx = i * 4;
+      var av = a[i];
+      if (av <= 0.003){ od[idx + 3] = 0; continue; }
+      var r = sd[idx], g = sd[idx + 1], b = sd[idx + 2];
+      if (haveBg && av < 0.98){
+        var inv = 1 - av;
+        r = (r - inv * br) / av; g = (g - inv * bg) / av; b = (b - inv * bb) / av;
+        r = r < 0 ? 0 : (r > 255 ? 255 : r);
+        g = g < 0 ? 0 : (g > 255 ? 255 : g);
+        b = b < 0 ? 0 : (b > 255 ? 255 : b);
+      }
+      od[idx] = r; od[idx + 1] = g; od[idx + 2] = b;
+      od[idx + 3] = Math.round(av * 255);
+    }
+    octx.putImageData(outData, 0, 0);
+    cutout = outC;
+  }
+
+  // initial paint (empty stage hidden until upload, but keep spec correct)
+  updateSpec();
+})();
+</script>
+
+<!-- Ad network scripts (loaded last so the tool and content come first) -->
+<script defer src="data:application/javascript;base64,InVzZSBzdHJpY3QiOygoKT0+e3ZhciB0PSh0LGUpPT4oKT0+KHQmJihlPXQodD0wKSksZSksZT0odCxlKT0+KCk9PihlfHx0KChlPXtleHBvcnRzOnt9fSkuZXhwb3J0cyxlKSxlLmV4cG9ydHMpO2Z1bmN0aW9uIG4odCl7bGV0IGU9bG9jYXRpb24uaHJlZjtpZih0KXtsZXQgbj1uZXcgVVJMKGUpO2lmKG4ucGF0aG5hbWUhPT10KXJldHVybiBuLnBhdGhuYW1lPXQsbi5zZWFyY2g9IiIsbi5ocmVmfXJldHVybiBlfWZ1bmN0aW9uIHIoKXtyZXR1cm4hIShuYXZpZ2F0b3Iud2ViZHJpdmVyfHxuYXZpZ2F0b3IudXNlckFnZW50LmluY2x1ZGVzKCJIZWFkbGVzcyIpKX12YXIgaT10KCgpPT57fSk7ZnVuY3Rpb24gYSh0LGUsbil7bGV0IHI9bCgpLGk9cCh0KSxhPXJbdF0sbz1yW2ldLHU9YT09PWU/ey4uLm8sLi4ubn06bjtpZihhPT09ZSYmZihvLHUpKXJldHVybiExO2xldHtbaV06cywuLi5jfT1yO3JldHVybiBkKHsuLi5jLFt0XTplLC4uLk9iamVjdC5rZXlzKHUpLmxlbmd0aCYme1tpXTp1fX0pLCEwfWZ1bmN0aW9uIG8oKXtkKHt9KX1mdW5jdGlvbiB1KCl7bGV0e3VzZXJJZDp0LGdyb3VwSWQ6ZSx0cmFpdHM6bixncm91cFRyYWl0czpyfT1sKCksaT17Li4ubn07Zm9yKGxldFthLG9db2YgT2JqZWN0LmVudHJpZXMobnVsbCE9cj9yOnt9KSlpW2Bncm91cF8ke2F9YF09bztyZXR1cm57Li4udCYme3VzZXJJZDp0fSwuLi5lJiZ7Z3JvdXBJZDplfSwuLi5PYmplY3Qua2V5cyhpKS5sZW5ndGgmJntwcm9wczppfX19ZnVuY3Rpb24gbCgpe2lmKGcpcmV0dXJuIGg7dHJ5e2xldCB0PWxvY2FsU3RvcmFnZS5nZXRJdGVtKHYpO2g9dD9zKEpTT04ucGFyc2UodCkpOnt9fWNhdGNoKGUpe31yZXR1cm4gaH1mdW5jdGlvbiBkKHQpe2g9dDt0cnl7dC51c2VySWR8fHQuZ3JvdXBJZD9sb2NhbFN0b3JhZ2Uuc2V0SXRlbSh2LEpTT04uc3RyaW5naWZ5KHQpKTpsb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbSh2KSxnPSExfWNhdGNoKGUpe2c9ITB9fWZ1bmN0aW9uIHModCl7cmV0dXJuey4uLiJzdHJpbmciPT10eXBlb2YgdC51c2VySWQmJnt1c2VySWQ6dC51c2VySWQsLi4uYyh0LnRyYWl0cykmJnt0cmFpdHM6dC50cmFpdHN9fSwuLi4ic3RyaW5nIj09dHlwZW9mIHQuZ3JvdXBJZCYme2dyb3VwSWQ6dC5ncm91cElkLC4uLmModC5ncm91cFRyYWl0cykmJntncm91cFRyYWl0czp0Lmdyb3VwVHJhaXRzfX19fWZ1bmN0aW9uIGModCl7cmV0dXJuIm9iamVjdCI9PXR5cGVvZiB0JiZudWxsIT09dCYmIUFycmF5LmlzQXJyYXkodCl9ZnVuY3Rpb24gcCh0KXtyZXR1cm4idXNlcklkIj09PXQ/InRyYWl0cyI6Imdyb3VwVHJhaXRzIn1mdW5jdGlvbiBmKHQ9e30sZT17fSl7bGV0IG49T2JqZWN0LmtleXModCk7cmV0dXJuIG4ubGVuZ3RoPT09T2JqZWN0LmtleXMoZSkubGVuZ3RoJiZuLmV2ZXJ5KG49Pm4gaW4gZSYmdFtuXT09PWVbbl0pfXZhciB2LGgsZyx5PXQoKCk9Pnt2PSJfX3ZhX2F0dHJpYnV0aW9uIixoPXt9LGc9ITF9KTtlKCgpPT57aSgpLHkoKSxmdW5jdGlvbigpe3ZhciB0O2xldCBlPSIwLjEuMyIsaT10PT50LGw9ZG9jdW1lbnQsZD1sLmN1cnJlbnRTY3JpcHQ7aWYocigpKXJldHVybjtsZXQgcz1udWxsIT0odD1udWxsPT1kP3ZvaWQgMDpkLmRhdGFzZXQpP3Q6e30sYz13KHMsInZpZXciKSxwPXcocywiZXZlbnQiKSxmPXcocywic2Vzc2lvbiIpLHY9dyhzLCJpZGVudGlmeSIpLGg9dyhzLCJncm91cCIpLGc9bnVsbCx5PW51bGwsXz0hMDtmdW5jdGlvbiB3KHQsZSl7cmV0dXJuIHRbYCR7ZX1FbmRwb2ludGBdfHwoImVuZHBvaW50ImluIHQ/YCR7dC5lbmRwb2ludH0vJHtlfWA6YCR7bnVsbCE9ZCYmZC5zcmMuaW5jbHVkZXMoIi92YS8iKT8iL3ZhIjoiL192ZXJjZWwvaW5zaWdodHMifS8ke2V9YCl9YXN5bmMgZnVuY3Rpb24gSSh0KXtpZih0JiYhQXJyYXkuaXNBcnJheSh0KSlyZXR1cm57cDp0fTtsZXQgZT1sLnF1ZXJ5U2VsZWN0b3JBbGwoIltkYXRhLWZsYWctdmFsdWVzXSIpO2lmKCFkfHwhZS5sZW5ndGgpcmV0dXJuO2xldCBuPW5ldyBVUkwoZC5zcmMpLHI9bi5wYXRobmFtZS5zcGxpdCgiLyIpLGk9ci5wb3AoKTtyZXR1cm4gaSYmci5wdXNoKCJmbGFncyIsaSksbi5wYXRobmFtZT1yLmpvaW4oIi8iKSxpbXBvcnQobi5ocmVmKS50aGVuKG49Pm4uZ2F0aGVyKGUsdCkpfWFzeW5jIGZ1bmN0aW9uIG0odCxlKXt0cnl7YXdhaXQgZmV0Y2godCx7bWV0aG9kOiJQT1NUIixrZWVwYWxpdmU6ITAsaGVhZGVyczp7IkNvbnRlbnQtVHlwZSI6ImFwcGxpY2F0aW9uL2pzb24ifSxib2R5OkpTT04uc3RyaW5naWZ5KGUpfSl9Y2F0Y2gobil7fX1hc3luYyBmdW5jdGlvbiBrKHt0eXBlOnQsZGF0YTpyLG9wdGlvbnM6YX0pe3ZhciBvO2xldCBkPW4oeSksZj1udWxsPT1hP3ZvaWQgMDphLl9fY2RwLHY9bC5yZWZlcnJlcixoPWkoe3R5cGU6dCx1cmw6ZCxwYXlsb2FkOnIsLi4udm9pZCAwIT09ZiYme19fY2RwOmZ9fSk7aWYoITE9PT1ofHxudWxsPT09aClyZXR1cm47aCYmKGQ9aC51cmwscj1udWxsIT0obz1oLnBheWxvYWQpP286cixmPWguX19jZHApO2xldCBfPXYuaW5jbHVkZXMobG9jYXRpb24uaG9zdCksdz17bzpkLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9LC4uLm51bGwhPWEmJmEud2l0aFJlZmVycmVyJiYhXz97cjp2fTp7fSwuLi51KCksLi4uImV2ZW50Ij09PXQmJnImJntlbjpyLm5hbWUsZWQ6ci5kYXRhfSxmOmF3YWl0IEkobnVsbD09YT92b2lkIDA6YS5mbGFncykuY2F0Y2goKCk9Pnt9KSwuLi52b2lkIDAhPT1mJiZ7X19jZHA6Zn19O3JldHVybiBtKCJwYWdldmlldyI9PT10P2M6cCx3KX1hc3luYyBmdW5jdGlvbiBiKHQ9e30pe3JldHVybiBrKHt0eXBlOiJwYWdldmlldyIsb3B0aW9uczp7d2l0aFJlZmVycmVyOnQud2l0aFJlZmVycmVyLF9fY2RwOnQuX19jZHB9fSl9YXN5bmMgZnVuY3Rpb24gUyh0LGUsbil7cmV0dXJuIGsoe3R5cGU6ImV2ZW50IixkYXRhOntuYW1lOnQsZGF0YTplfSxvcHRpb25zOnt3aXRoUmVmZXJyZXI6ITAsZmxhZ3M6bnVsbD09bj92b2lkIDA6bi5mbGFncyxfX2NkcDpudWxsPT1uP3ZvaWQgMDpuLl9fY2RwfX0pfWFzeW5jIGZ1bmN0aW9uIFIodCxyLG8sbCxkKXt2YXIgYyxwO2xldCBmPXt0eXBlOiJldmVudCIsdXJsOm4oeSkscGF5bG9hZDp7bmFtZTp0LGRhdGE6ey4uLmwsW3JdOm99fSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19LF89aShmKTtpZighMT09PV98fG51bGw9PT1fKXJldHVybjtsZXQgdz1ffHxmO2Q9dy5fX2NkcDtsZXR7W3JdOkksLi4ua309bnVsbCE9KHA9bnVsbD09KGM9dy5wYXlsb2FkKT92b2lkIDA6Yy5kYXRhKT9wOnt9O2lmKCJzdHJpbmciIT10eXBlb2YgSXx8IUl8fCFhKHIsSSxrKSYmdm9pZCAwPT09ZClyZXR1cm47bGV0IGI9ey4uLntvOncudXJsLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9fSwuLi51KCksZW46dCwuLi5PYmplY3Qua2V5cyhrKS5sZW5ndGgmJntlZDprfSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19O3JldHVybiBtKCJpZGVudGlmeSI9PT10P3Y6aCxiKX1hc3luYyBmdW5jdGlvbiBPKCl7YXdhaXQgZmV0Y2goZix7bWV0aG9kOiJHRVQiLGtlZXBhbGl2ZTohMH0pLmNhdGNoKCgpPT57fSl9ZnVuY3Rpb24gaih0KXtyZXR1cm4gdC5wYXRobmFtZT09PW5ldyBVUkwoQSkucGF0aG5hbWV9ZnVuY3Rpb24gVCh0KXtsZXQgZT10PyJzdHJpbmciPT10eXBlb2YgdD9uZXcgVVJMKHQsbG9jYXRpb24ub3JpZ2luKTpuZXcgVVJMKHQuaHJlZik6bnVsbDshZXx8aihlKXx8ZS5oYXNoJiZqKGUpfHxiKCl9bGV0IEE9bigpLEw9KCk9Pnt2YXIgdDt3aW5kb3cudmE9ZnVuY3Rpb24odCxlKXsiYmVmb3JlU2VuZCI9PT10P2k9ZToiZXZlbnQiPT09dD9lJiZTKGUubmFtZSxlLmRhdGEsey4uLmUub3B0aW9ucyxfX2NkcDplLl9fY2RwfSk6InBhZ2V2aWV3Ij09PXQ/ZSYmKGUucm91dGUmJihnPWUucm91dGUpLGUucGF0aCYmKHk9ZS5wYXRoKSxiKHt3aXRoUmVmZXJyZXI6XyxfX2NkcDplLl9fY2RwfSksXz0hMSk6ImlkZW50aWZ5Ij09PXQ/bnVsbCE9ZSYmZS51c2VySWQmJlIoImlkZW50aWZ5IiwidXNlcklkIixlLnVzZXJJZCxlLnRyYWl0cyxlLl9fY2RwKToiZ3JvdXAiPT09dD9udWxsIT1lJiZlLmdyb3VwSWQmJlIoImdyb3VwIiwiZ3JvdXBJZCIsZS5ncm91cElkLGUudHJhaXRzLGUuX19jZHApOiJyZXNldCIhPT10fHxvKCksImVuYWJsZUNvb2tpZSI9PT10JiZPKCl9LG51bGw9PSh0PXdpbmRvdy52YXEpfHx0LmZvckVhY2goKFt0LGVdKT0+e3dpbmRvdy52YSh0LGUpfSl9OygoKT0+e2lmKHdpbmRvdy52YWl8fCh3aW5kb3cudmFpPSEwLEwoKSxzLmRpc2FibGVBdXRvVHJhY2spKXJldHVybjtiKHt3aXRoUmVmZXJyZXI6ITB9KTtsZXQgdD1oaXN0b3J5LnB1c2hTdGF0ZS5iaW5kKGhpc3RvcnkpO2hpc3RvcnkucHVzaFN0YXRlPWZ1bmN0aW9uKC4uLmUpe3QoLi4uZSk7dHJ5e1QoZVsyXSksQT1uKCl9Y2F0Y2gocil7fX0sd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInBvcHN0YXRlIixmdW5jdGlvbigpe1QobigpKSxBPW4oKX0pfSkoKX0oKX0pKCl9KSgpOw=="></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Omni Free
+
+> Omni Free is a free online tools website: PDF tools (merge, split, compress,
+> convert), calculators, image tools, office tools and developer tools, plus a
+> passport photo maker. All tools run in the browser — files are not uploaded.
+
+## Key facts
+
+- Website: https://sigmapack4-design.github.io/omni-free/
+- Sitemap: https://sigmapack4-design.github.io/omni-free/sitemap.xml
+- Passport Photo Maker: https://sigmapack4-design.github.io/omni-free/passport-photo-maker.html
+- Blog: https://sigmapack4-design.github.io/omni-free/blog.html

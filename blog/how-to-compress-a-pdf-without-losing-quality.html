@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>How to Compress a PDF Without Losing Quality | Omni Free Blog</title>
+<meta name="description" content="Learn how to compress a PDF without losing quality: why PDFs get large, what compression really does, a step-by-step guide with the free Omni Free Compress PDF tool, and the right settings for email, print, and archiving." />
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/blog/how-to-compress-a-pdf-without-losing-quality.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Omni Free" />
+<meta property="og:title" content="How to Compress a PDF Without Losing Quality | Omni Free Blog" />
+<meta property="og:description" content="Why PDFs get large, what compression actually does, and a step-by-step guide to shrinking a PDF while keeping text sharp — free, in your browser." />
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/blog/how-to-compress-a-pdf-without-losing-quality.html" />
+<meta property="article:published_time" content="2026-11-04" />
+<meta property="article:author" content="Yawar Rawi" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="How to Compress a PDF Without Losing Quality | Omni Free Blog" />
+<meta name="twitter:description" content="A practical, honest guide to shrinking PDFs without ruining readability — plus the right settings for email, print, and archiving." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Compress a PDF Without Losing Quality",
+  "description": "Why PDFs get large, what compression actually does, a step-by-step guide using the free Omni Free Compress PDF tool, and how to pick the right setting for email, printing, and archiving.",
+  "datePublished": "2026-11-04",
+  "dateModified": "2026-11-04",
+  "author": { "@type": "Person", "name": "Yawar Rawi" },
+  "publisher": { "@type": "Organization", "name": "Omni Free" },
+  "mainEntityOfPage": "https://sigmapack4-design.github.io/omni-free/blog/how-to-compress-a-pdf-without-losing-quality.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does compressing a PDF reduce its quality?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It can, but it does not have to. Text and vector graphics in a PDF are not pictures, so they stay perfectly sharp when compressed. Only embedded images are affected, and only when they are downsampled or re-encoded at a lower quality. A sensible middle setting usually shrinks the file a lot while keeping images looking the same on screen. Always zoom in and check a page or two before sending the compressed copy." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it safe and private to compress a PDF online?",
+      "acceptedAnswer": { "@type": "Answer", "text": "With Omni Free, yes. The Compress PDF tool runs entirely in your browser using JavaScript, so your file is never uploaded to a server and never leaves your device. That makes it suitable for contracts, ID documents, and other files you would not want to send to a third-party server. You can even disconnect from the internet after the page loads and the tool still works." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I compress a PDF on my phone?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Because the Omni Free tools run in the browser, they work on Android and iPhone browsers the same way they do on a computer. Open the Omni Free homepage, choose Compress PDF, add the file from your phone's storage, compress, and save the result. Very large files may process a little slower on older phones, but there is nothing to install." }
+    },
+    {
+      "@type": "Question",
+      "name": "How small can a PDF actually get?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends entirely on what is inside it. A text-heavy PDF with a few images often shrinks by half or more. A scan is already one big image per page, so savings are smaller and pushing too far makes the text fuzzy. A PDF that is mostly text with fonts already subset may barely shrink at all — that is normal, not a failure. Compression removes waste; it cannot remove content." }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I need print quality?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Use the lightest compression setting, or skip compression for the print copy entirely and only compress a second copy for emailing or sharing. Print needs higher image resolution than a screen does, so check the compressed file at 100% zoom and, if possible, print one test page before committing to a full run." }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --navy:#0F172A; --blue:#2563EB; --blue-dark:#1D4ED8; --orange:#F97316;
+    --bg:#FFFFFF; --bg-soft:#F4F6FB; --surface:#FFFFFF;
+    --text:#0F172A; --muted:#475569; --faint:#64748B;
+    --border:#E2E8F0; --code-bg:#EEF2F7;
+    --header-bg:rgba(255,255,255,.82);
+    --shadow:0 10px 30px rgba(15,23,42,.08);
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0B1120; --bg-soft:#0F172A; --surface:#111C33;
+      --text:#E7EDF7; --muted:#A9B7CC; --faint:#8494AC;
+      --border:#22314F; --code-bg:#0F1B31;
+      --header-bg:rgba(11,17,32,.82);
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      color-scheme:dark;
+    }
+  }
+  :root[data-theme="light"]{
+    --bg:#FFFFFF; --bg-soft:#F4F6FB; --surface:#FFFFFF;
+    --text:#0F172A; --muted:#475569; --faint:#64748B;
+    --border:#E2E8F0; --code-bg:#EEF2F7;
+    --header-bg:rgba(255,255,255,.82);
+    --shadow:0 10px 30px rgba(15,23,42,.08);
+    color-scheme:light;
+  }
+  :root[data-theme="dark"]{
+    --bg:#0B1120; --bg-soft:#0F172A; --surface:#111C33;
+    --text:#E7EDF7; --muted:#A9B7CC; --faint:#8494AC;
+    --border:#22314F; --code-bg:#0F1B31;
+    --header-bg:rgba(11,17,32,.82);
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{ font-family:"Plus Jakarta Sans","Inter",sans-serif; line-height:1.25; color:var(--text); }
+  a{ color:var(--blue); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  ::selection{ background:rgba(37,99,235,.22); }
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky; top:0; z-index:50;
+    background:var(--header-bg);
+    -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border);
+  }
+  .header-inner{
+    max-width:1120px; margin:0 auto; padding:0 20px;
+    height:64px; display:flex; align-items:center; gap:20px;
+  }
+  .brand{
+    font-family:"Plus Jakarta Sans",sans-serif; font-weight:800; font-size:21px;
+    color:var(--text); letter-spacing:-.02em; white-space:nowrap;
+  }
+  .brand:hover{ text-decoration:none; }
+  .brand .accent{ color:var(--orange); }
+  .main-nav{ display:flex; gap:26px; margin-left:12px; }
+  .main-nav a{ color:var(--muted); font-size:15px; font-weight:500; }
+  .main-nav a:hover{ color:var(--text); text-decoration:none; }
+  .main-nav a[aria-current="page"]{ color:var(--blue); font-weight:600; }
+  .header-actions{ margin-left:auto; display:flex; align-items:center; gap:10px; }
+  .icon-btn{
+    width:40px; height:40px; border-radius:10px; border:1px solid var(--border);
+    background:var(--surface); color:var(--text); cursor:pointer;
+    display:inline-flex; align-items:center; justify-content:center; flex:none;
+  }
+  .icon-btn:hover{ border-color:var(--blue); color:var(--blue); }
+  .icon-btn svg{ width:19px; height:19px; }
+  .menu-btn{ display:none; }
+  .mobile-nav{
+    display:none; border-top:1px solid var(--border);
+    padding:10px 20px 16px; background:var(--header-bg);
+    -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  }
+  .mobile-nav.open{ display:block; }
+  .mobile-nav a{ display:block; padding:10px 4px; color:var(--muted); font-weight:500; font-size:16px; border-bottom:1px solid var(--border); }
+  .mobile-nav a:last-child{ border-bottom:none; }
+  .mobile-nav a[aria-current="page"]{ color:var(--blue); font-weight:600; }
+
+  /* ---------- Article layout ---------- */
+  .wrap{ max-width:760px; margin:0 auto; padding:0 20px; }
+  .breadcrumb{ padding:26px 0 0; font-size:14px; color:var(--faint); }
+  .breadcrumb a{ color:var(--faint); }
+  .breadcrumb a:hover{ color:var(--blue); }
+  .breadcrumb .sep{ margin:0 7px; }
+  .post-head{ padding:14px 0 8px; }
+  .tag{
+    display:inline-block; font-size:12.5px; font-weight:600; letter-spacing:.04em;
+    color:var(--blue); background:rgba(37,99,235,.1);
+    padding:5px 12px; border-radius:999px; margin-bottom:18px;
+  }
+  h1{ font-size:clamp(31px, 6vw, 44px); font-weight:800; letter-spacing:-.02em; margin:0 0 16px; }
+  .lede{ font-size:19px; color:var(--muted); margin:0 0 22px; line-height:1.65; }
+  .byline{
+    display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center;
+    font-size:14.5px; color:var(--faint);
+    padding:14px 0 20px; border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+    margin-bottom:34px;
+  }
+  .byline .author{ color:var(--text); font-weight:600; }
+  .byline .dot{ width:4px; height:4px; border-radius:50%; background:var(--faint); }
+
+  article h2{ font-size:26px; font-weight:700; letter-spacing:-.01em; margin:42px 0 12px; }
+  article h3{ font-size:19px; font-weight:700; margin:28px 0 8px; }
+  article p{ margin:0 0 16px; }
+  article ul, article ol{ margin:0 0 18px; padding-left:24px; }
+  article li{ margin-bottom:8px; }
+  article strong{ color:var(--text); font-weight:600; }
+  article code{
+    font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size:.88em; background:var(--code-bg); padding:2px 6px; border-radius:6px;
+  }
+
+  .callout{
+    background:var(--bg-soft); border:1px solid var(--border); border-radius:12px;
+    padding:18px 20px; margin:24px 0;
+  }
+  .callout p{ margin:0; }
+  .callout .callout-title{ font-family:"Plus Jakarta Sans",sans-serif; font-weight:700; font-size:15px; margin-bottom:6px; color:var(--text); }
+
+  .steps{ counter-reset:step; list-style:none; padding:0; margin:0 0 18px; }
+  .steps li{
+    counter-increment:step; position:relative;
+    padding:0 0 20px 52px; margin:0;
+  }
+  .steps li::before{
+    content:counter(step);
+    position:absolute; left:0; top:1px;
+    width:34px; height:34px; border-radius:50%;
+    background:var(--blue); color:#fff;
+    font-family:"Plus Jakarta Sans",sans-serif; font-weight:700; font-size:16px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .steps li::after{
+    content:""; position:absolute; left:16.5px; top:42px; bottom:2px;
+    width:1px; background:var(--border);
+  }
+  .steps li:last-child{ padding-bottom:4px; }
+  .steps li:last-child::after{ display:none; }
+  .steps .step-title{ font-weight:600; color:var(--text); display:block; margin-bottom:2px; }
+
+  .settings-table{ width:100%; border-collapse:collapse; margin:20px 0 26px; font-size:15.5px; }
+  .settings-table th, .settings-table td{ text-align:left; padding:12px 14px; border:1px solid var(--border); vertical-align:top; }
+  .settings-table th{ font-family:"Plus Jakarta Sans",sans-serif; font-weight:700; background:var(--bg-soft); color:var(--text); }
+  .settings-table td:first-child{ font-weight:600; color:var(--text); white-space:nowrap; }
+
+  .problem{ border:1px solid var(--border); border-radius:12px; padding:16px 20px; margin:0 0 14px; background:var(--surface); }
+  .problem h3{ margin:0 0 6px; font-size:17px; }
+  .problem p{ margin:0; color:var(--muted); font-size:16px; }
+
+  .faq-item{ border-bottom:1px solid var(--border); padding:20px 0; }
+  .faq-item:first-of-type{ border-top:1px solid var(--border); }
+  .faq-item h3{ margin:0 0 8px; font-size:18px; }
+  .faq-item p{ margin:0; color:var(--muted); }
+
+  .cta{
+    margin:44px 0 10px; border-radius:16px; padding:30px 28px;
+    background:var(--navy); color:#E7EDF7; text-align:left;
+  }
+  .cta h2{ color:#fff; margin:0 0 8px; font-size:24px; }
+  .cta p{ color:#B9C6DC; margin:0 0 20px; }
+  .cta-btn{
+    display:inline-flex; align-items:center; gap:9px;
+    background:var(--orange); color:#fff; font-weight:600; font-size:16px;
+    padding:13px 24px; border-radius:10px;
+  }
+  .cta-btn:hover{ text-decoration:none; background:#EA6A0A; }
+  .cta-btn svg{ width:18px; height:18px; }
+  .cta .cta-note{ font-size:13.5px; color:#8494AC; margin:14px 0 0; }
+
+  .more-links{ margin:36px 0 0; padding:22px 0 6px; border-top:1px solid var(--border); }
+  .more-links h2{ font-size:19px; margin:0 0 12px; }
+  .more-links ul{ list-style:none; padding:0; margin:0; }
+  .more-links li{ margin-bottom:9px; }
+  .more-links a{ font-weight:500; }
+
+  /* ---------- Footer ---------- */
+  footer{
+    margin-top:56px; border-top:1px solid var(--border); background:var(--bg-soft);
+  }
+  .footer-inner{
+    max-width:1120px; margin:0 auto; padding:34px 20px 40px;
+    display:flex; flex-wrap:wrap; gap:22px 40px; justify-content:space-between; align-items:flex-start;
+  }
+  .footer-brand{ font-family:"Plus Jakarta Sans",sans-serif; font-weight:800; font-size:19px; color:var(--text); }
+  .footer-brand .accent{ color:var(--orange); }
+  .footer-tag{ color:var(--faint); font-size:14.5px; margin-top:5px; max-width:340px; }
+  .footer-links{ display:flex; gap:44px; flex-wrap:wrap; }
+  .footer-links h3{ font-size:14px; margin:0 0 10px; }
+  .footer-links ul{ list-style:none; margin:0; padding:0; }
+  .footer-links li{ margin-bottom:7px; }
+  .footer-links a{ color:var(--muted); font-size:14.5px; }
+  .footer-bottom{
+    max-width:1120px; margin:0 auto; padding:16px 20px 26px;
+    border-top:1px solid var(--border);
+    display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:space-between;
+    font-size:13.5px; color:var(--faint);
+  }
+
+  /* ---------- Ads (single placements, no overlays) ---------- */
+  .ad-slot{
+    margin:26px auto; text-align:center; max-width:100%;
+    overflow:hidden;
+  }
+  .ad-slot .ad-label{
+    display:block; font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--faint); margin-bottom:8px;
+  }
+  .ad-slot-banner{ display:flex; flex-direction:column; align-items:center; }
+  .ad-slot-banner .ad-frame{ max-width:100%; overflow:hidden; display:flex; justify-content:center; }
+  .ad-slot-native{ margin:34px auto 6px; }
+
+  /* ---------- Back to top ---------- */
+  .to-top{
+    position:fixed; right:20px; bottom:20px; z-index:60;
+    width:46px; height:46px; border-radius:12px; border:none; cursor:pointer;
+    background:var(--blue); color:#fff; box-shadow:var(--shadow);
+    display:flex; align-items:center; justify-content:center;
+    opacity:0; visibility:hidden; transform:translateY(10px);
+    transition:opacity .3s ease, transform .3s ease, visibility .3s;
+  }
+  .to-top svg{ width:20px; height:20px; }
+  .to-top.show{ opacity:1; visibility:visible; transform:none; }
+  .to-top:hover{ background:var(--blue-dark); }
+
+  /* ---------- Reveal animations (js-anim gated, position-aware) ---------- */
+  .js-anim [data-reveal]{ opacity:0; transform:translateY(56px); }
+  .js-anim [data-reveal].revealed{
+    opacity:1; transform:translateY(0);
+    transition:opacity .95s cubic-bezier(.22,.61,.36,1), transform .95s cubic-bezier(.22,.61,.36,1);
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .js-anim [data-reveal]{ opacity:1; transform:none; }
+    .js-anim [data-reveal].revealed{ transition:none; }
+    .to-top{ transition:none; }
+  }
+
+  @media (max-width:760px){
+    .main-nav{ display:none; }
+    .menu-btn{ display:inline-flex; }
+    body{ font-size:16.5px; }
+    .settings-table td:first-child{ white-space:normal; }
+    .settings-table th, .settings-table td{ padding:10px; }
+    .cta{ padding:24px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">Omni<span class="accent">Free</span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../index.html">PDF Tools</a>
+      <a href="../image-tools.html">Image Tools</a>
+      <a href="../calculators.html">Calculators</a>
+      <a href="../dev-tools.html">Dev Tools</a>
+      <a href="../blog.html" aria-current="page">Blog</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark / light theme">
+        <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="../index.html">PDF Tools</a>
+    <a href="../image-tools.html">Image Tools</a>
+    <a href="../calculators.html">Calculators</a>
+    <a href="../dev-tools.html">Dev Tools</a>
+    <a href="../blog.html" aria-current="page">Blog</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb" data-reveal>
+    <a href="../index.html">Home</a><span class="sep">/</span><a href="../blog.html">Blog</a><span class="sep">/</span><span>Compress a PDF</span>
+  </nav>
+
+  <div class="post-head" data-reveal>
+    <span class="tag">PDF Guides</span>
+    <h1>How to Compress a PDF Without Losing Quality</h1>
+    <p class="lede">A PDF that is too big to email is almost always carrying more image data than anyone needs. Here is how compression actually works, how to shrink a file with the free Omni Free tool, and how to keep the text sharp while you do it.</p>
+    <div class="byline">
+      <span>By <span class="author">Yawar Rawi</span></span>
+      <span class="dot" aria-hidden="true"></span>
+      <time datetime="2026-11-04">November 4, 2026</time>
+      <span class="dot" aria-hidden="true"></span>
+      <span>5 min read</span>
+    </div>
+  </div>
+
+  <!-- Ad: 728x90 banner (single placement, below the article header) -->
+  <div class="ad-slot ad-slot-banner" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-frame">
+      <script>
+        atOptions = {
+          'key' : '9ee96de8e55041f231cac352b040f41d',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script src="https://www.highrevenueformat.com/9ee96de8e55041f231cac352b040f41d/invoke.js"></script>
+    </div>
+  </div>
+
+  <article>
+    <h2 data-reveal>Why PDFs get so large in the first place</h2>
+    <p data-reveal>A PDF is a container, and its size depends almost entirely on what has been packed inside it. In most oversized files, one of three things is responsible:</p>
+    <ul data-reveal>
+      <li><strong>Images.</strong> The big one. A single photo pasted from a phone camera can be several megabytes, and design or presentation exports often embed images at full camera resolution even when they appear small on the page.</li>
+      <li><strong>Scans.</strong> A scanned page is not text at all — it is one large photograph of a page. A 20-page scanned document is 20 full-page images, each potentially far bigger than it needs to be.</li>
+      <li><strong>Embedded fonts and leftover data.</strong> PDFs often carry whole font files so the document looks identical everywhere, plus editing history and unused objects left behind by the software that created them.</li>
+    </ul>
+    <p data-reveal>Knowing which of these you are dealing with matters: compression works brilliantly on the first and third, and needs a gentler touch on scans.</p>
+
+    <h2 data-reveal>What compression actually does — and what it cannot do</h2>
+    <p data-reveal>Good PDF compression does two honest things. First, it <strong>downsamples and re-encodes the images</strong> inside the file: a photo stored at print resolution might be reduced to screen resolution and saved with more efficient encoding, which is where most of the savings come from. Second, it <strong>removes waste</strong> — unused objects, duplicate resources, and unnecessary metadata — and packs what remains more tightly.</p>
+    <p data-reveal>Just as important is what it does <em>not</em> touch. Real text and vector graphics (logos, charts, line drawings) are stored as instructions, not pictures, so they stay razor sharp at any compression level. Compression also cannot invent detail that was never there: a blurry scan stays blurry. And there is a floor — a clean, text-only PDF may barely shrink, and that is fine. It means there was little waste to remove.</p>
+    <div class="callout" data-reveal>
+      <p class="callout-title">The one rule that keeps quality safe</p>
+      <p>Your original file is never changed. Compression always produces a new copy, so keep the original until you have opened the compressed version, zoomed in, and confirmed it still reads well.</p>
+    </div>
+
+    <h2 data-reveal>Step by step: compress a PDF with Omni Free</h2>
+    <p data-reveal>The <a href="../index.html">Omni Free Compress PDF tool</a> runs entirely in your browser — the file is processed on your own device and is never uploaded to a server. The whole job takes under a minute:</p>
+    <ol class="steps" data-reveal>
+      <li><span class="step-title">Open the tool</span>Go to the <a href="../index.html">Omni Free homepage</a> and choose <strong>Compress PDF</strong> from the PDF tools.</li>
+      <li><span class="step-title">Add your PDF</span>Click to browse for the file or drag and drop it onto the tool. On a phone, pick it from your files or downloads folder.</li>
+      <li><span class="step-title">Pick a sensible balance</span>Choose the middle, recommended setting for everyday use. It targets the images — the real source of the bulk — while leaving text untouched. Use maximum compression only when size matters more than image detail, such as a strict upload limit.</li>
+      <li><span class="step-title">Compress and download</span>Run the compression and save the new file. It gets a clear name so it never overwrites your original.</li>
+      <li><span class="step-title">Check before you send</span>Open the compressed copy, jump to a page with a photo or dense table, and zoom to 100–150%. If text is crisp and images look clean, you are done. If not, re-run with a lighter setting.</li>
+    </ol>
+
+    <h2 data-reveal>Choosing the right setting: email, print, or archive</h2>
+    <p data-reveal>There is no single "best" compression level — there is only the right one for where the file is going:</p>
+    <table class="settings-table" data-reveal>
+      <thead>
+        <tr><th scope="col">Purpose</th><th scope="col">Setting</th><th scope="col">Why</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Email &amp; uploads</td>
+          <td>Recommended / balanced</td>
+          <td>Attachment limits are the usual problem, and screens are forgiving. Balanced compression clears typical limits while looking identical on a monitor or phone.</td>
+        </tr>
+        <tr>
+          <td>Printing</td>
+          <td>Light compression</td>
+          <td>Paper shows image softness that a screen hides. Compress lightly, or keep an uncompressed copy for print and a compressed one for sharing.</td>
+        </tr>
+        <tr>
+          <td>Archiving</td>
+          <td>Light, or none</td>
+          <td>An archive copy is the one you may need in five years. Remove waste if you like, but do not throw away image resolution you cannot get back.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 data-reveal>Tips for scanned PDFs</h2>
+    <p data-reveal>Scans deserve extra care because every page is an image — compress too hard and the text itself turns fuzzy. Start with the lightest setting and increase gradually, checking a page of small print each time. If you control the scanner, most of the battle is won there: 200–300 DPI in grayscale is plenty for ordinary documents, while colour scans at very high DPI are the most common cause of 50 MB "documents." Black-and-white paperwork re-scanned in grayscale will usually beat any compressor.</p>
+
+    <h2 data-reveal>Still too large? Two honest fallbacks</h2>
+    <p data-reveal>If a file refuses to shrink enough, the content itself is the limit, and there are two practical options. <strong>Split it:</strong> a 120-page report sent as three parts is easier to email, upload, and read than one giant file — and the recipient probably only needs one section anyway. <strong>Re-scan at a lower resolution:</strong> for scanned documents, 200 DPI grayscale instead of 600 DPI colour cuts size dramatically with no visible difference for text. What will not help is compressing an already-compressed file again; the second pass finds almost nothing left to save.</p>
+
+    <h2 data-reveal>Common problems and fixes</h2>
+    <div class="problem" data-reveal>
+      <h3>The text looks blurry afterwards</h3>
+      <p>Your PDF is almost certainly a scan, so the "text" is part of the page image and was downsampled with it. Re-compress from the original with a lighter setting, and check at 100% zoom rather than fit-to-page.</p>
+    </div>
+    <div class="problem" data-reveal>
+      <h3>The file barely shrank</h3>
+      <p>That usually means the PDF was already efficient — mostly text, fonts already subset, images already small. There is no fault to fix. If it still exceeds a limit, splitting is the way forward.</p>
+    </div>
+    <div class="problem" data-reveal>
+      <h3>The PDF is password-protected</h3>
+      <p>A protected file cannot be compressed until the restriction is removed. If it is your document and you know the password, unlock it first with the Omni Free Unlock PDF tool on the <a href="../index.html">homepage</a>, then compress the unlocked copy.</p>
+    </div>
+
+    <h2 data-reveal>Frequently asked questions</h2>
+    <div data-reveal>
+      <div class="faq-item">
+        <h3>Does compressing a PDF reduce its quality?</h3>
+        <p>It can, but it does not have to. Text and vector graphics in a PDF are not pictures, so they stay perfectly sharp when compressed. Only embedded images are affected, and only when they are downsampled or re-encoded at a lower quality. A sensible middle setting usually shrinks the file a lot while keeping images looking the same on screen. Always zoom in and check a page or two before sending the compressed copy.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is it safe and private to compress a PDF online?</h3>
+        <p>With Omni Free, yes. The Compress PDF tool runs entirely in your browser using JavaScript, so your file is never uploaded to a server and never leaves your device. That makes it suitable for contracts, ID documents, and other files you would not want to send to a third-party server. You can even disconnect from the internet after the page loads and the tool still works.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I compress a PDF on my phone?</h3>
+        <p>Yes. Because the Omni Free tools run in the browser, they work on Android and iPhone browsers the same way they do on a computer. Open the Omni Free homepage, choose Compress PDF, add the file from your phone's storage, compress, and save the result. Very large files may process a little slower on older phones, but there is nothing to install.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How small can a PDF actually get?</h3>
+        <p>It depends entirely on what is inside it. A text-heavy PDF with a few images often shrinks by half or more. A scan is already one big image per page, so savings are smaller and pushing too far makes the text fuzzy. A PDF that is mostly text with fonts already subset may barely shrink at all — that is normal, not a failure. Compression removes waste; it cannot remove content.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What if I need print quality?</h3>
+        <p>Use the lightest compression setting, or skip compression for the print copy entirely and only compress a second copy for emailing or sharing. Print needs higher image resolution than a screen does, so check the compressed file at 100% zoom and, if possible, print one test page before committing to a full run.</p>
+      </div>
+    </div>
+
+    <!-- Ad: native banner (single placement, end of article) -->
+    <div class="ad-slot ad-slot-native" aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <script async="async" data-cfasync="false" src="https://pl32197155.profitableratecpmnetwork.com/a34a7875cfad205972fc12fbc1377072/invoke.js"></script>
+      <div id="container-a34a7875cfad205972fc12fbc1377072"></div>
+    </div>
+
+    <div class="cta" data-reveal>
+      <h2>Ready to shrink that PDF?</h2>
+      <p>Open the free Compress PDF tool — no sign-up, no uploads, and your file never leaves your device.</p>
+      <a class="cta-btn" href="../index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m8 15 2.5 2.5L8 20"/><path d="m16 15-2.5 2.5L16 20"/></svg>
+        Compress a PDF now
+      </a>
+      <p class="cta-note">Runs 100% in your browser. Works on phone and desktop.</p>
+    </div>
+
+    <div class="more-links" data-reveal>
+      <h2>Keep reading</h2>
+      <ul>
+        <li><a href="../blog/how-to-merge-pdf-files-online-free.html">How to Merge PDF Files Online for Free</a></li>
+        <li><a href="../blog.html">All articles on the Omni Free blog</a></li>
+        <li><a href="../index.html">Browse all free Omni Free tools</a></li>
+      </ul>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Omni<span class="accent">Free</span></div>
+      <p class="footer-tag">Free online tools for PDFs, images, and everyday calculations — everything runs in your browser.</p>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h3>Tools</h3>
+        <ul>
+          <li><a href="../index.html">PDF Tools</a></li>
+          <li><a href="../image-tools.html">Image Tools</a></li>
+          <li><a href="../calculators.html">Calculators</a></li>
+          <li><a href="../office-tools.html">Office Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../dev-tools.html">Dev Tools</a></li>
+          <li><a href="../index.html">Home</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Omni Free. All rights reserved.</span>
+    <span>Built by Yawar Rawi</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+  // Gate reveal animations on JS availability (no-JS visitors see everything).
+  document.documentElement.classList.add('js-anim');
+
+  // ---------- Theme toggle (in-memory for this visit; default follows system) ----------
+  (function () {
+    var root = document.documentElement;
+    var sun = document.getElementById('themeIconSun');
+    var moon = document.getElementById('themeIconMoon');
+    function effectiveDark() {
+      var t = root.getAttribute('data-theme');
+      if (t === 'dark') return true;
+      if (t === 'light') return false;
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    function paint() {
+      var dark = effectiveDark();
+      sun.style.display = dark ? 'none' : 'block';
+      moon.style.display = dark ? 'block' : 'none';
+    }
+    document.getElementById('themeToggle').addEventListener('click', function () {
+      root.setAttribute('data-theme', effectiveDark() ? 'light' : 'dark');
+      paint();
+    });
+    if (window.matchMedia) {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      if (mq.addEventListener) mq.addEventListener('change', paint);
+    }
+    paint();
+  })();
+
+  // ---------- Mobile menu ----------
+  (function () {
+    var btn = document.getElementById('menuToggle');
+    var nav = document.getElementById('mobileNav');
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+  })();
+
+  // ---------- Reveal on scroll: IntersectionObserver + position-aware fallback ----------
+  (function () {
+    var items = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+    if (!items.length) return;
+    var pending = items.slice();
+
+    function reveal(el) {
+      el.classList.add('revealed');
+      var i = pending.indexOf(el);
+      if (i !== -1) pending.splice(i, 1);
+    }
+    // Position-aware sweep: only reveal elements whose top is above 95% of the viewport.
+    function sweep() {
+      var limit = window.innerHeight * 0.95;
+      for (var i = pending.length - 1; i >= 0; i--) {
+        if (pending[i].getBoundingClientRect().top < limit) reveal(pending[i]);
+      }
+    }
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            reveal(entry.target);
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
+      items.forEach(function (el) { io.observe(el); });
+    }
+
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () { sweep(); ticking = false; });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    sweep(); // initial pass for anything already in view
+  })();
+
+  // ---------- Back to top (appears after 600px) ----------
+  (function () {
+    var btn = document.getElementById('toTop');
+    function check() {
+      if (window.scrollY > 600) btn.classList.add('show');
+      else btn.classList.remove('show');
+    }
+    window.addEventListener('scroll', check, { passive: true });
+    check();
+    btn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+</script>
+
+<!-- Ad network scripts (loaded once, at the end of the page) -->
+<script defer src="assets/vercel-insights.js"></script>
+</body>
+</html>

@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<script>if(!window.matchMedia||!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js-anim")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Free Developer Tools - JSON Formatter, Base64, Password Generator | Omni Free</title>
+<meta name="description" content="21 free developer & text tools that run 100% in your browser: JSON formatter & validator, Base64 encoder/decoder, CSS/JS/HTML minifiers, RegEx tester, password, QR & UUID generators, SHA-256 & MD5 hash tools. No sign-up, nothing uploaded.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/dev-tools.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Omni Free">
+<meta property="og:title" content="Free Developer Tools - JSON Formatter, Base64, Password Generator | Omni Free">
+<meta property="og:description" content="21 free developer & text tools, 100% client-side. JSON, Base64, minifiers, RegEx, password & QR generators and more. No sign-up.">
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/dev-tools.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Omni Free","url":"https://sigmapack4-design.github.io/omni-free/","potentialAction":{"@type":"SearchAction","target":"https://sigmapack4-design.github.io/omni-free/dev-tools.html?q={query}","query-input":"required name=query"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are these developer tools really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every tool on this page is completely free with no sign-up, no account and no usage limits. Open a tool, paste or upload your content, and get your result instantly."}},
+{"@type":"Question","name":"Is my code or text uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. All 21 tools run 100% in your browser using JavaScript. Your JSON, passwords, hashes and files never leave your device, which makes these tools safe for sensitive snippets and credentials."}},
+{"@type":"Question","name":"How does the JSON validator pinpoint errors?","acceptedAnswer":{"@type":"Answer","text":"When your JSON is invalid, the formatter reports the exact line and column of the first problem, along with the parser message, so you can jump straight to the broken character instead of hunting through the whole document."}},
+{"@type":"Question","name":"Are the generated passwords secure?","acceptedAnswer":{"@type":"Answer","text":"Yes. The password generator uses the Web Crypto API (crypto.getRandomValues), the same cryptographically secure randomness your browser uses for security tasks - never Math.random. You control the length and character sets, and an entropy estimate shows the strength of each password."}},
+{"@type":"Question","name":"Can I use these tools offline or on my phone?","acceptedAnswer":{"@type":"Answer","text":"The page and its core tools work on any modern phone, tablet or desktop browser. Once loaded, most tools keep working without a connection because everything is computed locally; only the QR and MD5 tools fetch a small library the first time you open them."}}]}
+</script>
+<style>
+:root{--navy:#0F172A;--blue:#2563EB;--blue2:#0EA5E9;--orange:#F97316;--bg:#F8FAFC;--surface:#fff;--surface2:#EFF6FF;--ink:#0F172A;--muted:#5B6B82;--line:#E2E8F0;--ok:#16A34A;--bad:#DC2626;--code:#F1F5F9;--shadow:0 1px 3px rgba(15,23,42,.07),0 8px 24px -12px rgba(15,23,42,.12);--shadow-lg:0 12px 32px -8px rgba(37,99,235,.25)}
+html[data-theme="dark"]{--bg:#0B1220;--surface:#111C33;--surface2:#16263F;--ink:#E8EEF7;--muted:#9FB0C7;--line:#22334F;--code:#0D1830;--shadow:0 1px 3px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.5);--shadow-lg:0 12px 32px -8px rgba(0,0,0,.6)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.logo-t{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.site{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;font-size:1.22rem}
+.logo .mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--blue2));display:grid;place-items:center;color:#fff;font-family:"Plus Jakarta Sans";font-weight:800;font-size:1.05rem;box-shadow:0 4px 12px -2px rgba(37,99,235,.5)}
+.logo em{font-style:normal;color:var(--blue)}
+nav.main{display:flex;gap:4px;margin-left:12px}
+nav.main a{color:var(--muted);font-weight:500;font-size:.93rem;padding:8px 12px;border-radius:9px;transition:color .3s ease,background-color .3s ease}
+nav.main a:hover,nav.main a.on{color:var(--blue);background:var(--surface2)}
+.hsp{flex:1}
+.icon-btn{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none;transition:border-color .3s ease,color .3s ease,background-color .3s ease}
+.icon-btn:hover{border-color:var(--blue);color:var(--blue)}
+.icon-btn svg{width:20px;height:20px}
+#menuBtn{display:none}
+.mnav{display:none;border-top:1px solid var(--line);padding:10px 20px 14px}
+.mnav.open{display:block}
+.mnav a{display:block;padding:9px 6px;color:var(--ink);font-weight:500;border-bottom:1px solid var(--line)}
+.mnav a:last-child{border-bottom:0}
+.hero{background:linear-gradient(160deg,var(--surface) 0%,var(--surface2) 55%,color-mix(in srgb,var(--blue2) 14%,var(--surface)) 100%);border-bottom:1px solid var(--line);padding:44px 0 38px;text-align:center}
+.hero h1{font-size:clamp(1.65rem,4.6vw,2.6rem);line-height:1.15;margin:0 0 10px;font-weight:800;letter-spacing:-.01em}
+.hero h1 span{color:var(--blue)}
+.hero p{color:var(--muted);max-width:640px;margin:0 auto 22px;font-size:1.02rem}
+.searchbar{max-width:560px;margin:0 auto;position:relative}
+.searchbar svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--muted)}
+.searchbar input[type="text"]{width:100%;padding:14px 16px 14px 46px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:1rem;font-family:inherit;box-shadow:var(--shadow)}
+.searchbar input[type="text"]:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(37,99,235,.15)}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.badges span{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:5px 12px;border-radius:99px}
+.badges b{color:var(--blue)}
+main{padding:34px 0 10px}
+.cat{margin:0 0 30px}
+.cat h2{font-size:1.3rem;margin:0 0 4px}
+.cat p{color:var(--muted);margin:0 0 16px;font-size:.94rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;cursor:pointer;box-shadow:var(--shadow);transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease;text-align:left;font-family:inherit;color:var(--ink);width:100%}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--blue)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--surface2),color-mix(in srgb,var(--blue2) 16%,var(--surface)));color:var(--blue);display:grid;place-items:center;margin-bottom:13px}
+.card .ic svg{width:24px;height:24px}
+.card h3{margin:0 0 5px;font-size:1.02rem}
+.card p{margin:0;color:var(--muted);font-size:.87rem;line-height:1.5}
+.card .go{margin-top:12px;font-size:.83rem;font-weight:600;color:var(--orange)}
+.nores{display:none;text-align:center;color:var(--muted);padding:28px 0}
+section.seo,section.faq{max-width:820px;margin:14px auto 0}
+section.seo h2,section.faq h2{font-size:1.45rem;margin:0 0 12px}
+section.seo p{color:var(--muted);margin:0 0 13px;font-size:.97rem}
+section.seo p b,section.seo li b{color:var(--ink)}
+section.seo ul{color:var(--muted);margin:0 0 13px;padding-left:20px;font-size:.97rem}
+section.seo li{margin-bottom:6px}
+.faq{padding-bottom:44px}
+details.qa{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;box-shadow:var(--shadow)}
+details.qa summary{cursor:pointer;padding:16px 18px;font-weight:600;font-family:"Plus Jakarta Sans";list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";color:var(--blue);font-size:1.3rem;font-weight:700;line-height:1}
+details.qa[open ] summary::after{content:"–"}
+details.qa p{margin:0;padding:0 18px 16px;color:var(--muted);font-size:.94rem}
+footer.site{background:var(--navy);color:#CBD5E1;margin-top:20px;padding:40px 0 26px}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer.site h4{color:#fff;font-family:"Plus Jakarta Sans";margin:0 0 12px;font-size:.98rem}
+footer.site a{color:#CBD5E1;display:block;padding:3px 0;font-size:.92rem}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.92rem;margin:0;max-width:340px}
+.fbot{border-top:1px solid #1E293B;margin-top:28px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.87rem}
+.fbot b{color:#fff}
+.fbot a{display:inline;color:#CBD5E1;text-decoration:underline;text-underline-offset:3px}
+.fbot a:hover{color:#fff}
+/* ads - single light placements, never over tools or content */
+.ad-wrap{margin:22px auto 0;text-align:center}
+.ad-wrap-native{margin:4px auto 30px;max-width:820px}
+.ad-label{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 7px}
+.ad-slot{overflow:hidden;max-width:728px;margin:0 auto;line-height:0}
+.ad-slot iframe{max-width:100%;border:0}
+/* workspace */
+#ws-view{padding:28px 0 50px}
+.backbtn{display:inline-flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:9px 15px;font-weight:600;cursor:pointer;font-family:inherit;font-size:.92rem}
+.backbtn:hover{border-color:var(--blue);color:var(--blue)}
+.ws-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:24px;margin-top:16px}
+.ws-card h2{margin:0 0 4px;font-size:1.5rem}
+.ws-card .sub{color:var(--muted);margin:0 0 20px;font-size:.95rem}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-weight:600;font-size:.88rem;margin-bottom:6px}
+textarea,input[type=text],input[type=number],select{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:.95rem}
+textarea{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88rem;line-height:1.5;resize:vertical}
+textarea:focus,input:focus,select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.14)}
+.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.btn{border:0;border-radius:11px;padding:11px 18px;font-weight:600;font-size:.92rem;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:7px;transition:transform .3s ease,box-shadow .3s ease,background-color .3s ease,border-color .3s ease,color .3s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;box-shadow:0 6px 16px -6px rgba(37,99,235,.55)}
+.btn.orange{background:var(--orange);color:#fff;box-shadow:0 6px 16px -6px rgba(249,115,22,.55)}
+.btn.ghost{background:var(--surface);border:1.5px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue)}
+.btn.sm{padding:8px 13px;font-size:.85rem}
+.stat{color:var(--muted);font-size:.87rem}
+.err{display:none;background:#FEF2F2;border:1px solid #FECACA;color:#991B1B;border-radius:11px;padding:11px 14px;font-size:.9rem;margin:10px 0;white-space:pre-wrap;word-break:break-word}
+html[data-theme="dark"] .err{background:#2A1215;border-color:#5F1D22;color:#FCA5A5}
+.okmsg{display:none;background:#F0FDF4;border:1px solid #BBF7D0;color:#166534;border-radius:11px;padding:11px 14px;font-size:.9rem;margin:10px 0}
+html[data-theme="dark"] .okmsg{background:#0E2417;border-color:#14532D;color:#86EFAC}
+.note{color:var(--muted);font-size:.86rem;margin:10px 0 0}
+.chk{display:inline-flex;align-items:center;gap:7px;font-size:.92rem;font-weight:500;cursor:pointer;padding:6px 2px}
+.chk input{width:17px;height:17px;accent-color:var(--blue)}
+select.inline{width:auto}
+input[type=range]{accent-color:var(--blue);flex:1;min-width:140px}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:12px;margin:6px 0 14px}
+.statbox{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:14px;text-align:center}
+.statbox b{display:block;font-size:1.45rem;font-family:"Plus Jakarta Sans";color:var(--blue)}
+.statbox span{font-size:.8rem;color:var(--muted);font-weight:500}
+.outbox{background:var(--code);border:1px solid var(--line);border-radius:11px;padding:14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.87rem;white-space:pre-wrap;word-break:break-word;max-height:340px;overflow:auto}
+.outbox mark{background:#FDE68A;color:#92400E;border-radius:3px;padding:0 1px}
+html[data-theme="dark"] .outbox mark{background:#92600A;color:#FDE68A}
+.diff-add{background:#DCFCE7;color:#166534}
+.diff-del{background:#FEE2E2;color:#991B1B}
+html[data-theme="dark"] .diff-add{background:#14532D;color:#BBF7D0}
+html[data-theme="dark"] .diff-del{background:#5F1D22;color:#FECACA}
+.dline{padding:2px 10px;border-radius:4px;font-family:ui-monospace,Menlo,monospace;font-size:.86rem;white-space:pre-wrap;word-break:break-word}
+.swatches{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.swatch{width:86px;text-align:center;cursor:pointer}
+.swatch i{display:block;height:52px;border-radius:11px;border:1px solid var(--line)}
+.swatch span{font-size:.76rem;font-weight:600;display:block;margin-top:5px}
+.swatch small{color:var(--muted);font-size:.7rem}
+img.prev{max-width:100%;border-radius:12px;border:1px solid var(--line);margin-top:8px}
+canvas.pick{max-width:100%;border-radius:12px;border:1px solid var(--line);cursor:crosshair;margin-top:8px}
+.favrow{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
+.fav{text-align:center}
+.fav img{border:1px solid var(--line);border-radius:8px;background:repeating-conic-gradient(#E2E8F0 0 25%,#fff 0 50%) 0 0/12px 12px;image-rendering:pixelated}
+.fav span{display:block;font-size:.78rem;color:var(--muted);margin:5px 0}
+.meter{height:9px;background:var(--code);border-radius:99px;overflow:hidden;margin-top:8px}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--ok));width:0;transition:width .3s}
+#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,80px);background:var(--navy);color:#fff;padding:11px 20px;border-radius:11px;font-size:.9rem;font-weight:500;z-index:99;transition:transform .3s;box-shadow:0 12px 30px rgba(0,0,0,.3);pointer-events:none}
+#toast.show{transform:translate(-50%,0)}
+.drop{border:2px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--muted);cursor:pointer;margin-bottom:14px}
+.drop:hover{border-color:var(--blue);color:var(--blue)}
+/* scroll reveals - hidden states apply ONLY when JS adds .js-anim to <html> */
+html.js-anim [data-reveal]{opacity:0;transform:translateY(56px) scale(.97);transition:opacity .95s cubic-bezier(.22,.61,.36,1),transform .95s cubic-bezier(.22,.61,.36,1)}
+html.js-anim [data-reveal="left"]{transform:translateX(-70px) scale(.97)}
+html.js-anim [data-reveal="right"]{transform:translateX(70px) scale(.97)}
+html.js-anim [data-reveal].revealed{opacity:1;transform:none}
+html.js-anim .card[data-reveal].revealed:hover{transform:translateY(-6px)}
+html.js-anim [data-reveal].rv-done{transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease,background-color .5s ease,color .5s ease}
+@media(prefers-reduced-motion:reduce){html.js-anim [data-reveal]{opacity:1!important;transform:none!important}}
+/* back to top */
+#toTop{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -6px rgba(37,99,235,.55);opacity:.55;transition:opacity .5s ease,transform .5s ease;z-index:90}
+#toTop.show{opacity:1}
+#toTop:hover{transform:translateY(-3px)}
+#toTop svg{width:22px;height:22px}
+@media(max-width:820px){nav.main{display:none}#menuBtn{display:grid}footer.site .cols{grid-template-columns:1fr 1fr}.ws-card{padding:18px}}
+@media(max-width:520px){footer.site .cols{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:11px}.card{padding:15px}.card p{display:none}.hero{padding:32px 0 28px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap hbar">
+    <a class="logo" href="index.html" aria-label="Omni Free home"><span class="mark">O</span><span class="logo-t">Omni&nbsp;<em>Free</em></span></a>
+    <nav class="main" aria-label="Tool categories">
+      <a href="index.html">All Tools</a>
+      <a href="calculators.html">Calculators</a>
+      <a href="image-tools.html">Image Tools</a>
+      <a href="office-tools.html">Office Tools</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <div class="hsp"></div>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark / light theme" title="Dark / light theme">
+      <svg id="icoMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>
+      <svg id="icoSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="display:none"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/></svg>
+    </button>
+    <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile menu">
+    <a href="index.html">All Tools</a>
+    <a href="calculators.html">Calculators</a>
+    <a href="image-tools.html">Image Tools</a>
+    <a href="office-tools.html">Office Tools</a>
+    <a href="dev-tools.html">Developer Tools</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+</header>
+
+<div id="grid-view">
+  <div class="hero">
+    <div class="wrap">
+      <h1 data-reveal="up">Free Developer &amp; Text Tools <span>- 100% Free, No Sign-Up</span></h1>
+      <p data-reveal="up">Format and validate JSON, encode Base64, minify CSS, JS and HTML, test regular expressions, generate passwords, QR codes and UUIDs - every tool runs entirely in your browser. Nothing you paste is ever uploaded.</p>
+      <div class="searchbar" data-reveal="up">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+        <input type="text" id="search" placeholder="Search 21 tools… try &quot;json&quot;, &quot;password&quot;, &quot;base64&quot;" aria-label="Search tools" autocomplete="off">
+      </div>
+      <div class="badges" data-reveal="up"><span><b>21</b> tools</span><span><b>100%</b> free</span><span><b>0</b> sign-up</span><span><b>0</b> files uploaded</span></div>
+    </div>
+  </div>
+  <div class="wrap ad-wrap" aria-label="Advertisement">
+    <p class="ad-label">Advertisement</p>
+    <div class="ad-slot">
+      <script>
+        atOptions = {
+          'key' : '9ee96de8e55041f231cac352b040f41d',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script src="https://www.highrevenueformat.com/9ee96de8e55041f231cac352b040f41d/invoke.js"></script>
+    </div>
+  </div>
+  <main class="wrap">
+    <section class="cat" data-cat="dev">
+      <h2 data-reveal="up">Developer &amp; Code</h2>
+      <p data-reveal="up">Format, validate, minify and convert code and data - JSON, CSS, JavaScript, HTML, Base64, RegEx and images.</p>
+      <div class="grid" id="grid-dev"></div>
+    </section>
+    <section class="cat" data-cat="text">
+      <h2 data-reveal="up">Text Tools</h2>
+      <p data-reveal="up">Count words, convert case, compare texts, clean up duplicate lines and sort lists in one click.</p>
+      <div class="grid" id="grid-text"></div>
+    </section>
+    <section class="cat" data-cat="sec">
+      <h2 data-reveal="up">Security &amp; Generators</h2>
+      <p data-reveal="up">Cryptographically secure passwords, QR codes, UUIDs and file hashes - generated locally, never sent anywhere.</p>
+      <div class="grid" id="grid-sec"></div>
+    </section>
+    <p class="nores" id="nores">No tools match your search. Try “json”, “base64” or “password”.</p>
+
+    <section class="seo" data-reveal="up">
+      <h2>Developer tools that respect your code - and your privacy</h2>
+      <p>Every developer keeps a mental list of small jobs that come up a dozen times a day: a JSON response that needs formatting before it can be read, a token that has to be Base64-decoded, a stylesheet that should be minified before deploy, a regular expression that needs testing against a real string. The <b>Omni Free developer tools</b> on this page handle all of those jobs in one place, completely free, with no account and no install. Open a tool, paste your content, and the result appears instantly - because every calculation happens locally in your browser.</p>
+      <p>That local-first design is the biggest difference from most online tool sites. Nothing you paste into the <b>JSON formatter</b>, the password generator or the hash tools is transmitted to a server; the page simply runs JavaScript on your own device. API keys, config files, draft copy and generated passwords stay exactly where they belong - with you. It also makes the tools fast: there is no upload queue and no waiting for a round trip, even on a slow connection or a phone.</p>
+      <p>The Developer &amp; Code group covers the daily essentials. The JSON formatter beautifies with your choice of indentation and, when the input is broken, reports the precise line and column of the first error so you can fix it in seconds. The JSON, CSS, JavaScript and HTML minifiers strip comments and whitespace at a safe level that never rewrites your logic. Base64 tools work both ways and handle UTF-8 text correctly, the image converter turns any picture into a ready-to-paste data URI, the RegEx tester highlights matches live, and the favicon generator produces a genuine multi-size .ico file from a single image.</p>
+      <ul>
+        <li><b>Text tools</b> for writers and editors: a word and character counter with reading time, a case converter covering camelCase, snake_case, kebab-case and Title Case, a line-by-line diff checker, a duplicate line remover and a flexible list sorter.</li>
+        <li><b>Security &amp; generators</b> built on browser cryptography: passwords from <b>crypto.getRandomValues</b>, SHA-256 hashing through the Web Crypto API, plus QR code and UUID generators for everyday project work.</li>
+      </ul>
+      <p>Bookmark this page and the whole toolkit is one tap away on desktop, tablet or mobile - free today, free tomorrow, with no sign-up wall in between.</p>
+    </section>
+
+    <section class="faq" data-reveal="up">
+      <h2>Frequently asked questions</h2>
+      <details class="qa"><summary>Are these developer tools really free?</summary><p>Yes. Every tool on this page is completely free with no sign-up, no account and no usage limits. Open a tool, paste or upload your content, and get your result instantly.</p></details>
+      <details class="qa"><summary>Is my code or text uploaded to a server?</summary><p>No. All 21 tools run 100% in your browser using JavaScript. Your JSON, passwords, hashes and files never leave your device, which makes these tools safe for sensitive snippets and credentials.</p></details>
+      <details class="qa"><summary>How does the JSON validator pinpoint errors?</summary><p>When your JSON is invalid, the formatter reports the exact line and column of the first problem, along with the parser message, so you can jump straight to the broken character instead of hunting through the whole document.</p></details>
+      <details class="qa"><summary>Are the generated passwords secure?</summary><p>Yes. The password generator uses the Web Crypto API (crypto.getRandomValues), the same cryptographically secure randomness your browser uses for security tasks - never Math.random. You control the length and character sets, and an entropy estimate shows the strength of each password.</p></details>
+      <details class="qa"><summary>Can I use these tools offline or on my phone?</summary><p>The page and its core tools work on any modern phone, tablet or desktop browser. Once loaded, most tools keep working without a connection because everything is computed locally; only the QR and MD5 tools fetch a small library the first time you open them.</p></details>
+    </section>
+
+    <div class="ad-wrap ad-wrap-native" aria-label="Advertisement">
+      <p class="ad-label">Advertisement</p>
+      <script async="async" data-cfasync="false" src="https://pl32197155.profitableratecpmnetwork.com/a34a7875cfad205972fc12fbc1377072/invoke.js"></script>
+      <div id="container-a34a7875cfad205972fc12fbc1377072"></div>
+    </div>
+  </main>
+</div>
+
+<div id="ws-view" hidden>
+  <div class="wrap">
+    <button class="backbtn" id="backBtn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg> All tools</button>
+    <div class="ws-card">
+      <h2 id="ws-title"></h2>
+      <p class="sub" id="ws-sub"></p>
+      <div id="ws-body"></div>
+    </div>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Omni Free</h4>
+        <p>Free online tools for PDFs, images, text and code. Every tool runs in your browser - fast, private and free, with no sign-up.</p>
+      </div>
+      <div>
+        <h4>Tool Categories</h4>
+        <a href="index.html">All Tools (PDF)</a>
+        <a href="calculators.html">Calculators</a>
+        <a href="image-tools.html">Image Tools</a>
+        <a href="office-tools.html">Office Tools</a>
+        <a href="dev-tools.html">Developer Tools</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div>
+        <h4>Popular on this page</h4>
+        <a href="#json-format">JSON Formatter &amp; Validator</a>
+        <a href="#b64-enc">Base64 Encoder</a>
+        <a href="#password">Password Generator</a>
+        <a href="#qr">QR Code Generator</a>
+        <a href="#regex">RegEx Tester</a>
+      </div>
+    </div>
+    <div class="fbot"><span>© 2026 Omni Free. All tools are free to use.</span><span>Created by <b>Yawar Rawi</b></span></div>
+  </div>
+</footer>
+<button id="toTop" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<div id="toast" role="status"></div>
+<script>
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var toastT=null;
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove("show")},2200)}
+function copyTxt(t,msg){if(!t){toast("Nothing to copy yet");return}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast(msg||"Copied to clipboard")},function(){legacyCopy(t,msg)})}else legacyCopy(t,msg)}
+function legacyCopy(t,msg){var ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast(msg||"Copied to clipboard")}catch(e){toast("Copy failed - select and copy manually")}document.body.removeChild(ta)}
+function dl(name,content,mime){var b=content instanceof Blob?content:new Blob([content],{type:mime||"text/plain;charset=utf-8"});var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},400)}
+function dlURL(name,url){var a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove()}
+function loadLib(src,key){if(window[key])return Promise.resolve();
+ return new Promise(function(res,rej){var s=document.createElement("script");s.src=src;s.onload=res;s.onerror=function(){rej(new Error("Could not load library from CDN - check your connection and try again."))};document.head.appendChild(s)})}
+function fmtBytes(n){if(n<1024)return n+" B";if(n<1048576)return (n/1024).toFixed(1)+" KB";return (n/1048576).toFixed(2)+" MB"}
+function showErr(m){var e=$("#terr");if(e){e.textContent=m;e.style.display="block"}var o=$("#tok");if(o)o.style.display="none"}
+function showOk(m){var o=$("#tok");if(o){o.textContent=m;o.style.display="block"}var e=$("#terr");if(e)e.style.display="none"}
+function clearMsg(){var e=$("#terr"),o=$("#tok");if(e)e.style.display="none";if(o)o.style.display="none"}
+var MSG='<div class="err" id="terr"></div><div class="okmsg" id="tok"></div>';
+
+var IC={
+braces:'<path d="M9.5 4H8a2 2 0 0 0-2 2v2.8c0 1.3-1 2.5-2.4 3.2C5 13 6 14 6 15.2V18a2 2 0 0 0 2 2h1.5M14.5 4H16a2 2 0 0 1 2 2v2.8c0 1.3 1 2.5 2.4 3.2C19 13 18 14 18 15.2V18a2 2 0 0 1-2 2h-1.5"/>',
+shrink:'<path d="M9 4v4H5M20 9h-4V5M15 20v-4h4M4 15h4v4"/>',
+code:'<path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5"/>',
+swap:'<path d="M4 7.5h12.5M13 3.8l3.7 3.7L13 11.2M20 16.5H7.5M11 12.8l-3.7 3.7 3.7 3.7"/>',
+img:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 16.5L16 12l-9.5 7"/>',
+regex:'<path d="M12 3.5v17M4.8 8.2l14.4 7.6M19.2 8.2L4.8 15.8"/>',
+star:'<path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17.1l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/>',
+palette:'<path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.4 0 2-.9 2-1.9 0-1.2-1-1.7-1-2.9 0-1 .8-1.7 2-1.7h1.3a4.2 4.2 0 0 0 4.2-4.2c0-3.4-3.8-6.3-8.5-6.3z"/><circle cx="7.6" cy="10.2" r="1.15" fill="currentColor" stroke="none"/><circle cx="11" cy="6.8" r="1.15" fill="currentColor" stroke="none"/><circle cx="15.6" cy="8.6" r="1.15" fill="currentColor" stroke="none"/>',
+text:'<path d="M5 5.5h14M12 5.5V19"/>',
+case:'<path d="M4.5 19L9.5 5l5 14M6.6 14.2h5.8M14.8 19l3.4-6.8L21.6 19M16.2 16h4"/>',
+diff:'<rect x="3.5" y="4" width="7" height="16" rx="1.6"/><rect x="13.5" y="4" width="7" height="16" rx="1.6"/>',
+dupe:'<rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M16 8.5v-2A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16h2"/>',
+sort:'<path d="M7 4v13.5M7 17.5L3.8 14.3M7 17.5l3.2-3.2M17 20V6.5M17 6.5l-3.2 3.2M17 6.5l3.2 3.2"/>',
+lock:'<rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="12" cy="15.2" r="1.4" fill="currentColor" stroke="none"/>',
+qr:'<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><path d="M13.5 13.5h3v3h-3zM20 13.5v.01M13.5 20h.01M17.5 17.5H20V20h-2.5z"/>',
+id:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10.8" r="2"/><path d="M5.6 16.8c.7-1.8 1.9-2.6 3.4-2.6s2.7.8 3.4 2.6M14.5 9.5H19M14.5 13.5H19"/>',
+hash:'<path d="M9.5 3.5L7.5 20.5M16.5 3.5l-2 17M4 8.5h17M3 15.5h17"/>',
+shield:'<path d="M12 3l7 2.8v6.1c0 4.4-2.9 7.4-7 9.1-4.1-1.7-7-4.7-7-9.1V5.8z"/><path d="M9 11.8l2.2 2.2L15.4 9.8"/>'};
+function icon(n){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[n]+"</svg>"}
+
+var TOOLS=[
+{id:"json-format",cat:"dev",icon:"braces",name:"JSON Formatter & Validator",desc:"Beautify JSON with your choice of indentation and validate it - errors pinpointed to the exact line and column."},
+{id:"json-min",cat:"dev",icon:"shrink",name:"JSON Minifier",desc:"Remove every space and newline from JSON to shrink payloads and config files for production."},
+{id:"css-min",cat:"dev",icon:"shrink",name:"CSS Minifier",desc:"Strip comments and unnecessary whitespace from CSS - a safe minify that never changes how styles apply."},
+{id:"js-min",cat:"dev",icon:"code",name:"JavaScript Minifier",desc:"Remove comments and collapse whitespace in JavaScript. String-safe, safe-level minification in one click."},
+{id:"html-min",cat:"dev",icon:"code",name:"HTML Minifier",desc:"Compress HTML by removing comments and inter-tag whitespace for faster page loads."},
+{id:"b64-enc",cat:"dev",icon:"swap",name:"Base64 Encoder",desc:"Encode UTF-8 text or any file to Base64 - correct handling of Unicode, emoji and binary data."},
+{id:"b64-dec",cat:"dev",icon:"swap",name:"Base64 Decoder",desc:"Decode Base64 back to readable text, or download the decoded file when the content is binary."},
+{id:"img-b64",cat:"dev",icon:"img",name:"Image to Base64",desc:"Convert any image into a data URI you can paste straight into HTML or CSS."},
+{id:"regex",cat:"dev",icon:"regex",name:"RegEx Tester",desc:"Test patterns live with flags, highlighted matches, capture groups and a full match list."},
+{id:"favicon",cat:"dev",icon:"star",name:"Favicon Generator",desc:"Turn an image into 16, 32 and 48px PNGs plus a real multi-size .ico file for your website."},
+{id:"color",cat:"dev",icon:"palette",name:"Image Color Picker & Palette",desc:"Click any pixel of an image for its HEX, RGB and HSL values, and extract its dominant colour palette."},
+{id:"counter",cat:"text",icon:"text",name:"Word & Character Counter",desc:"Words, characters, sentences, paragraphs plus reading and speaking time - updated as you type."},
+{id:"case",cat:"text",icon:"case",name:"Text Case Converter",desc:"camelCase, PascalCase, snake_case, kebab-case, Title Case, UPPERCASE, lowercase and more."},
+{id:"diff",cat:"text",icon:"diff",name:"Text Diff Checker",desc:"Compare two texts line by line - added and removed lines highlighted clearly."},
+{id:"dedupe",cat:"text",icon:"dupe",name:"Duplicate Line Remover",desc:"Remove repeated lines from a list, with trimming, empty-line cleanup and optional sorting."},
+{id:"sort",cat:"text",icon:"sort",name:"Alphabetize & Sort List",desc:"Sort lines A-Z, Z-A, by length or natural order - or shuffle them randomly."},
+{id:"password",cat:"sec",icon:"lock",name:"Password Generator",desc:"Cryptographically secure passwords using the Web Crypto API - pick length and character sets."},
+{id:"qr",cat:"sec",icon:"qr",name:"QR Code Generator",desc:"Turn any text or URL into a QR code and download it as a high-resolution PNG."},
+{id:"uuid",cat:"sec",icon:"id",name:"UUID Generator",desc:"Generate single or bulk version-4 UUIDs, ready to copy or download."},
+{id:"sha256",cat:"sec",icon:"shield",name:"SHA-256 Hash Generator",desc:"Hash any text with SHA-256 using the browser's Web Crypto API - nothing leaves your device."},
+{id:"md5",cat:"sec",icon:"hash",name:"MD5 Hash Generator",desc:"Generate MD5 checksums for text - handy for verifying downloads and legacy systems."}];
+var TOOLMAP={};TOOLS.forEach(function(t){TOOLMAP[t.id]=t});
+function renderGrid(){["dev","text","sec"].forEach(function(c){var g=$("#grid-"+c);g.innerHTML=TOOLS.filter(function(t){return t.cat===c}).map(function(t,i){
+ return '<button class="card" data-id="'+t.id+'" data-name="'+esc((t.name+" "+t.desc).toLowerCase())+'"><span class="ic">'+icon(t.icon)+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.desc)+'</p><span class="go">Open tool →</span></button>'}).join("")});
+ $$(".card").forEach(function(card){card.addEventListener("click",function(){openTool(card.getAttribute("data-id"))})})}
+$("#search").addEventListener("input",function(){var q=this.value.trim().toLowerCase();var any=false;
+ $$(".card").forEach(function(c){var show=!q||c.getAttribute("data-name").indexOf(q)>-1;c.style.display=show?"":"none";if(show)any=true});
+ $$(".cat").forEach(function(sec){var vis=$$(".card",sec).some(function(c){return c.style.display!=="none"});sec.style.display=vis?"":"none"});
+ $("#nores").style.display=any?"none":"block"});
+
+/* theme + menu */
+function setTheme(t){document.documentElement.setAttribute("data-theme",t);$("#icoMoon").style.display=t==="dark"?"none":"";$("#icoSun").style.display=t==="dark"?"":"none";try{localStorage.setItem("omni-theme",t)}catch(e){}}
+(function(){var t="light";try{t=localStorage.getItem("omni-theme")||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}setTheme(t)})();
+$("#themeBtn").addEventListener("click",function(){setTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark")});
+$("#menuBtn").addEventListener("click",function(){var m=$("#mnav");var open=m.classList.toggle("open");this.setAttribute("aria-expanded",open)});
+
+/* workspace navigation */
+var BUILDERS={};
+function openTool(id){var t=TOOLMAP[id];if(!t||!BUILDERS[id])return;
+ $("#grid-view").hidden=true;$("#ws-view").hidden=false;
+ $("#ws-title").textContent=t.name;$("#ws-sub").textContent=t.desc;
+ var b=BUILDERS[id]();$("#ws-body").innerHTML=b.html;if(b.bind)b.bind();
+ window.scrollTo({top:0});try{history.replaceState(null,"","#"+id)}catch(e){}}
+function closeTool(){$("#ws-view").hidden=true;$("#grid-view").hidden=false;window.scrollTo({top:0});try{history.replaceState(null," "," ")}catch(e){}}
+$("#backBtn").addEventListener("click",closeTool);
+
+/* ---- shared text-transform engine ---- */
+function textTool(o){return function(){return {html:
+ '<div class="fld"><label for="ti">'+esc(o.inLabel||"Input")+'</label><textarea id="ti" rows="9" placeholder="'+esc(o.ph||"Paste your text here…")+'"></textarea></div>'
+ +(o.extra||"")+MSG
+ +'<div class="row"><button class="btn primary" id="run">'+esc(o.runLabel||"Process")+'</button>'
+ +'<label class="btn ghost" style="cursor:pointer">Upload file<input type="file" id="tif" hidden accept=".txt,.json,.css,.js,.html,.xml,.md,.csv,text/plain"></label>'
+ +(o.sample?'<button class="btn ghost" id="sample">Try sample</button>':"")
+ +'<button class="btn ghost" id="clr">Clear</button></div>'
+ +'<div class="fld"><label for="to">'+esc(o.outLabel||"Output")+'</label><textarea id="to" rows="9" readonly placeholder="Your result will appear here"></textarea></div>'
+ +'<div class="row"><button class="btn orange" id="cp">Copy output</button><button class="btn ghost" id="dn">Download .txt</button><span class="stat" id="tstat"></span></div>'
+ +(o.note?'<p class="note">'+o.note+"</p>":""),
+ bind:function(){
+  var ti=$("#ti"),to=$("#to");
+  function stat(){$("#tstat").textContent=to.value?to.value.length.toLocaleString()+" characters"+(o.statExtra?o.statExtra(ti.value,to.value):""):""}
+  $("#run").addEventListener("click",function(){clearMsg();
+   if(!ti.value){showErr("Paste some input first.");return}
+   try{to.value=o.fn(ti.value,function(id){var el=document.getElementById(id);return el?el.value:""});stat();if(o.onOk)o.onOk(ti.value,to.value)}
+   catch(e){to.value="";stat();showErr(e.message||String(e))}});
+  $("#cp").addEventListener("click",function(){copyTxt(to.value)});
+  $("#dn").addEventListener("click",function(){if(!to.value){toast("Nothing to download yet");return}dl(o.file||"omni-free-output.txt",to.value)});
+  $("#clr").addEventListener("click",function(){ti.value="";to.value="";clearMsg();stat()});
+  var f=$("#tif");f.addEventListener("change",function(){var file=f.files[0];if(!file)return;var r=new FileReader();r.onload=function(){ti.value=String(r.result)};r.readAsText(file)});
+  if(o.sample)$("#sample").addEventListener("click",function(){ti.value=o.sample;clearMsg()});
+  if(o.live){ti.addEventListener("input",function(){$("#run").click()})}
+ }}}}
+function jsonScan(v){var i=0,n=v.length;
+ function ws(){while(i<n&&/\s/.test(v[i]))i++}
+ function str(){i++;while(i<n){var c=v[i];if(c==="\\"){i+=2;continue}if(c==='"'){i++;return true}if(c==="\n")return false;i++}return false}
+ function num(){var m=/^-?(0|[1-9]\d*)(\.\d+)?([eE][+-]?\d+)?/.exec(v.slice(i));if(!m)return false;i+=m[0].length;return true}
+ function lit(w){if(v.substr(i,w.length)===w){i+=w.length;return true}return false}
+ function val(){ws();if(i>=n)return false;var c=v[i];
+  if(c==='"')return str();if(c==="{")return obj();if(c==="[")return arr();
+  if(c==="t")return lit("true");if(c==="f")return lit("false");if(c==="n")return lit("null");
+  return num()}
+ function obj(){i++;ws();if(v[i]==="}"){i++;return true}
+  for(;;){ws();if(v[i]!=='"')return false;if(!str())return false;ws();if(v[i]!==":")return false;i++;if(!val())return false;ws();if(v[i]===","){i++;continue}if(v[i]==="}"){i++;return true}return false}}
+ function arr(){i++;ws();if(v[i]==="]"){i++;return true}
+  for(;;){if(!val())return false;ws();if(v[i]===","){i++;continue}if(v[i]==="]"){i++;return true}return false}}
+ if(!val())return i;ws();return i<n?i:-1}
+function jsonErr(v,e){var m=/position\s+(\d+)/i.exec(e.message);var pos=m?+m[1]:jsonScan(v);var base=e.message.replace(/\s*(in JSON)?\s*at position.*$/i,"");
+ if(pos>=0){var up=v.slice(0,pos);var line=up.split("\n").length;var col=pos-up.lastIndexOf("\n");
+  return "Invalid JSON - line "+line+", column "+col+" (character "+pos+").\n"+base+"\nNear: …"+v.slice(Math.max(0,pos-20),pos+20)+"…"}
+ return "Invalid JSON - "+base}
+function parseJSON(v){try{return JSON.parse(v)}catch(e){throw new Error(jsonErr(v,e))}}
+
+/* ---- Developer & Code: engine-based tools ---- */
+BUILDERS["json-format"]=textTool({inLabel:"JSON input",outLabel:"Formatted JSON",runLabel:"Format & Validate",file:"formatted.json",ph:'Paste JSON here, e.g. {"name":"Omni","free":true}',
+ extra:'<div class="row"><label class="chk">Indent <select class="inline" id="indent"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="tab">Tab</option></select></label></div>',
+ sample:'{"site":"Omni Free","tools":21,"free":true,"tags":["json","base64","qr"]}',
+ fn:function(v,g){var o=parseJSON(v);var ind=g("indent");return JSON.stringify(o,null,ind==="tab"?"\t":+ind)},
+ onOk:function(){showOk("Valid JSON ✓ Formatted successfully.")},
+ note:"Validation uses the strict JSON parser: trailing commas, single quotes and unquoted keys are reported with the exact line and column."});
+BUILDERS["json-min"]=textTool({inLabel:"JSON input",outLabel:"Minified JSON",runLabel:"Minify JSON",file:"minified.json",ph:"Paste JSON here…",
+ sample:'{\n  "site": "Omni Free",\n  "tools": 21,\n  "free": true\n}',
+ fn:function(v){return JSON.stringify(parseJSON(v))},
+ statExtra:function(a,b){return a&&b?" · "+Math.max(0,Math.round((1-b.length/a.length)*100))+"% smaller":""},
+ note:"The JSON is parsed and re-serialised, so invalid input is caught instead of silently minified."});
+BUILDERS["css-min"]=textTool({inLabel:"CSS input",outLabel:"Minified CSS",runLabel:"Minify CSS",file:"style.min.css",ph:"Paste CSS here…",
+ sample:"/* Header styles */\n.header {\n  background: #0F172A;\n  color: #ffffff;\n  padding: 16px 24px;\n}\n\n.header a {\n  color: #0EA5E9;\n  text-decoration: none;\n}",
+ fn:function(v){return v.replace(/\/\*[\s\S]*?\*\//g,"").replace(/\s+/g," ").replace(/\s*([{}:;,])\s*/g,"$1").replace(/;}/g,"}").trim()},
+ statExtra:function(a,b){return a&&b?" · "+Math.max(0,Math.round((1-b.length/a.length)*100))+"% smaller":""},
+ note:"Safe level: comments and whitespace only - selectors, values and calc() expressions are never rewritten."});
+BUILDERS["js-min"]=textTool({inLabel:"JavaScript input",outLabel:"Minified JavaScript",runLabel:"Minify JavaScript",file:"script.min.js",ph:"Paste JavaScript here…",
+ sample:"// Greet the user\nfunction greet(name) {\n  const message = \"Hello, \" + name; // build message\n  return message;\n}\n\nconsole.log(greet(\"World\"));",
+ fn:function(v){var out="",i=0,inS=null;
+  while(i<v.length){var c=v[i];
+   if(inS){out+=c;if(c==="\\"){if(i+1<v.length)out+=v[++i]}else if(c===inS)inS=null;i++;continue}
+   if(c==='"'||c==="'"||c==="`"){inS=c;out+=c;i++;continue}
+   if(c==="/"&&v[i+1]==="/"){while(i<v.length&&v[i]!=="\n")i++;continue}
+   if(c==="/"&&v[i+1]==="*"){i+=2;while(i<v.length&&!(v[i]==="*"&&v[i+1]==="/"))i++;i+=2;out+=" ";continue}
+   out+=c;i++}
+  return out.split("\n").map(function(l){return l.replace(/[ \t]+/g," ").trim()}).filter(function(l){return l}).join("\n")},
+ statExtra:function(a,b){return a&&b?" · "+Math.max(0,Math.round((1-b.length/a.length)*100))+"% smaller":""},
+ note:"Safe level: comments are removed (string-aware, so // inside quotes is preserved) and whitespace is collapsed. Your logic is never rewritten."});
+BUILDERS["html-min"]=textTool({inLabel:"HTML input",outLabel:"Minified HTML",runLabel:"Minify HTML",file:"page.min.html",ph:"Paste HTML here…",
+ sample:"<!-- Page header -->\n<header>\n  \x3ch1>Omni Free</h1>\n  <p>Free tools for everyone.</p>\n</header>",
+ fn:function(v){return v.replace(/<!--[\s\S]*?-->/g,"").replace(/>\s+</g,"><").replace(/[ \t]{2,}/g," ").replace(/\n\s*/g,"\n").split("\n").filter(function(l){return l.trim()}).join("").trim()},
+ statExtra:function(a,b){return a&&b?" · "+Math.max(0,Math.round((1-b.length/a.length)*100))+"% smaller":""},
+ note:"Removes comments and whitespace between tags. Avoid minifying pages whose &lt;pre&gt; or &lt;textarea&gt; content must keep exact spacing."});
+
+/* ---- Base64 ---- */
+function b64FromBytes(bytes){var bin="",CH=32768;for(var i=0;i<bytes.length;i+=CH){bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+CH))}return btoa(bin)}
+function bytesFromB64(b64){var bin=atob(b64);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return bytes}
+BUILDERS["b64-enc"]=function(){return {html:
+ '<div class="fld"><label for="ti">Text to encode (UTF-8)</label><textarea id="ti" rows="6" placeholder="Type or paste text - Unicode and emoji supported…"></textarea></div>'
+ +'<div class="row"><span class="stat">…or encode a file instead:</span><label class="btn ghost" style="cursor:pointer">Choose file<input type="file" id="tif" hidden></label><span class="stat" id="fname"></span></div>'
+ +MSG+'<div class="fld"><label for="to">Base64 output</label><textarea id="to" rows="7" readonly placeholder="Base64 will appear here"></textarea></div>'
+ +'<div class="row"><button class="btn orange" id="cp">Copy Base64</button><button class="btn ghost" id="dn">Download .txt</button><span class="stat" id="tstat"></span></div>',
+ bind:function(){var ti=$("#ti"),to=$("#to");
+  function stat(){$("#tstat").textContent=to.value?to.value.length.toLocaleString()+" Base64 characters":""}
+  ti.addEventListener("input",function(){clearMsg();to.value=b64FromBytes(new TextEncoder().encode(ti.value));stat()});
+  $("#tif").addEventListener("change",function(){var f=this.files[0];if(!f)return;$("#fname").textContent=f.name+" ("+fmtBytes(f.size)+")";
+   f.arrayBuffer().then(function(buf){to.value=b64FromBytes(new Uint8Array(buf));stat();showOk("File encoded - "+fmtBytes(f.size)+" became "+to.value.length.toLocaleString()+" Base64 characters.")})});
+  $("#cp").addEventListener("click",function(){copyTxt(to.value)});
+  $("#dn").addEventListener("click",function(){if(!to.value){toast("Nothing to download yet");return}dl("base64.txt",to.value)})}}};
+BUILDERS["b64-dec"]=function(){var lastBytes=null,lastName="decoded.bin";return {html:
+ '<div class="fld"><label for="ti">Base64 input</label><textarea id="ti" rows="7" placeholder="Paste Base64 here - a data: URI prefix is fine too…"></textarea></div>'
+ +'<div class="row"><button class="btn primary" id="run">Decode</button><label class="btn ghost" style="cursor:pointer">Upload .txt / .b64<input type="file" id="tif" hidden accept=".txt,.b64,text/plain"></label><button class="btn ghost" id="clr">Clear</button></div>'
+ +MSG+'<div class="fld"><label for="to">Decoded text</label><textarea id="to" rows="7" readonly placeholder="Decoded text will appear here"></textarea></div>'
+ +'<div class="row"><button class="btn orange" id="cp">Copy text</button><button class="btn ghost" id="dn">Download decoded file</button><span class="stat" id="tstat"></span></div>'
+ +'<p class="note">If the Base64 holds binary data (an image, PDF, zip…), the text box stays empty and the Download button saves the original file bytes instead.</p>',
+ bind:function(){var ti=$("#ti"),to=$("#to");
+  $("#run").addEventListener("click",function(){clearMsg();lastBytes=null;
+   var raw=ti.value.trim().replace(/^data:[^;,]+;base64,/i,"").replace(/\s+/g,"");
+   if(!raw){showErr("Paste some Base64 first.");return}
+   var bytes;try{bytes=bytesFromB64(raw)}catch(e){showErr("That is not valid Base64 - check for missing or illegal characters.");return}
+   lastBytes=bytes;$("#tstat").textContent="Decoded size: "+fmtBytes(bytes.length);
+   try{to.value=new TextDecoder("utf-8",{fatal:true}).decode(bytes);lastName="decoded.txt";showOk("Decoded as UTF-8 text ✓")}
+   catch(e){to.value="";lastName="decoded.bin";showOk("Decoded successfully - the content is binary, so use Download to save the file ("+fmtBytes(bytes.length)+").")}});
+  $("#cp").addEventListener("click",function(){copyTxt(to.value)});
+  $("#dn").addEventListener("click",function(){if(!lastBytes){toast("Decode something first");return}dl(lastName,new Blob([lastBytes]))});
+  $("#clr").addEventListener("click",function(){ti.value="";to.value="";lastBytes=null;clearMsg();$("#tstat").textContent=""});
+  $("#tif").addEventListener("change",function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){ti.value=String(r.result)};r.readAsText(f)})}}};
+BUILDERS["img-b64"]=function(){var dataUri="";return {html:
+ '<div class="drop" id="drop">Click to choose an image, or drop it here<input type="file" id="tif" hidden accept="image/*"></div>'
+ +MSG+'<img class="prev" id="prev" alt="Uploaded image preview" hidden>'
+ +'<div class="fld" style="margin-top:14px"><label for="to">Data URI</label><textarea id="to" rows="6" readonly placeholder="data:image/png;base64,… will appear here"></textarea></div>'
+ +'<div class="row"><button class="btn orange" id="cp">Copy data URI</button><button class="btn ghost" id="dn">Download .txt</button><span class="stat" id="tstat"></span></div>'
+ +'<p class="note">Paste the result into an &lt;img src="…"&gt; attribute or a CSS url(…) to embed the image directly in your page. Large images make very long data URIs - under ~100 KB works best.</p>',
+ bind:function(){var drop=$("#drop"),f=$("#tif");
+  drop.addEventListener("click",function(){f.click()});
+  drop.addEventListener("dragover",function(e){e.preventDefault()});
+  drop.addEventListener("drop",function(e){e.preventDefault();if(e.dataTransfer.files[0])read(e.dataTransfer.files[0])});
+  f.addEventListener("change",function(){if(f.files[0])read(f.files[0])});
+  function read(file){if(!/^image\//.test(file.type)){showErr("That file is not an image.");return}
+   var r=new FileReader();r.onload=function(){dataUri=String(r.result);$("#to").value=dataUri;var p=$("#prev");p.src=dataUri;p.hidden=false;
+    $("#tstat").textContent=file.name+" · original "+fmtBytes(file.size)+" · data URI "+fmtBytes(dataUri.length);showOk("Converted ✓")};r.readAsDataURL(file)}
+  $("#cp").addEventListener("click",function(){copyTxt(dataUri)});
+  $("#dn").addEventListener("click",function(){if(!dataUri){toast("Choose an image first");return}dl("image-data-uri.txt",dataUri)})}}};
+
+/* ---- RegEx tester ---- */
+BUILDERS["regex"]=function(){return {html:
+ '<div class="row" style="margin-top:0"><div style="flex:2;min-width:200px"><label for="pat" style="font-weight:600;font-size:.88rem">Pattern</label><input type="text" id="pat" placeholder="e.g. \\b\\w+@\\w+\\.\\w+\\b" style="font-family:ui-monospace,Menlo,monospace" value="\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b"></div>'
+ +'<div style="flex:1;min-width:130px"><label style="font-weight:600;font-size:.88rem">Flags</label><div>'
+ +'<label class="chk"><input type="checkbox" class="flg" value="g" checked> g</label><label class="chk"><input type="checkbox" class="flg" value="i"> i</label><label class="chk"><input type="checkbox" class="flg" value="m"> m</label><label class="chk"><input type="checkbox" class="flg" value="s"> s</label></div></div></div>'
+ +'<div class="fld"><label for="ti">Test text</label><textarea id="ti" rows="6">Contact us at hello@omnifree.example or support@gbadventure.vip for help. Orders: sales@shop.example</textarea></div>'
+ +MSG+'<div class="fld"><label>Highlighted matches</label><div class="outbox" id="hl">-</div></div>'
+ +'<div class="fld"><label>Matches <span class="stat" id="mcount"></span></label><div class="outbox" id="mlist">-</div></div>',
+ bind:function(){var pat=$("#pat"),ti=$("#ti");
+  function run(){clearMsg();var flags=$$(".flg").filter(function(c){return c.checked}).map(function(c){return c.value}).join("");
+   var re;try{re=new RegExp(pat.value,flags)}catch(e){showErr("Invalid regular expression: "+e.message);$("#hl").textContent="-";$("#mlist").textContent="-";$("#mcount").textContent="";return}
+   var text=ti.value,matches=[],m,guard=0;
+   if(flags.indexOf("g")>-1){re.lastIndex=0;while((m=re.exec(text))!==null){matches.push(m);if(m[0]==="")re.lastIndex++;if(++guard>5000)break}}
+   else{m=re.exec(text);if(m)matches.push(m)}
+   var hl="",last=0;matches.forEach(function(mm){hl+=esc(text.slice(last,mm.index))+"<mark>"+esc(mm[0])+"</mark>";last=mm.index+mm[0].length});hl+=esc(text.slice(last));
+   $("#hl").innerHTML=text?hl:"-";
+   $("#mcount").textContent=matches.length?"- "+matches.length+" found":"";
+   $("#mlist").textContent=matches.length?matches.map(function(mm,i){var s="#"+(i+1)+"  "+JSON.stringify(mm[0])+"  @ index "+mm.index;for(var g=1;g<mm.length;g++)s+="\n     group "+g+": "+JSON.stringify(mm[g]);return s}).join("\n"):"No matches."}
+  [pat,ti].forEach(function(el){el.addEventListener("input",run)});
+  $$(".flg").forEach(function(c){c.addEventListener("change",run)});run()}}};
+
+/* ---- Favicon generator ---- */
+function icoFromPNGs(imgs){var head=6+16*imgs.length,off=head,parts=[],i,buf=new ArrayBuffer(head),dv=new DataView(buf);
+ dv.setUint16(0,0,true);dv.setUint16(2,1,true);dv.setUint16(4,imgs.length,true);
+ imgs.forEach(function(im,i){var o=6+16*i;dv.setUint8(o,im.size>=256?0:im.size);dv.setUint8(o+1,im.size>=256?0:im.size);dv.setUint8(o+2,0);dv.setUint8(o+3,0);dv.setUint16(o+4,1,true);dv.setUint16(o+6,32,true);dv.setUint32(o+8,im.bytes.length,true);dv.setUint32(o+12,off,true);off+=im.bytes.length});
+ parts.push(new Blob([buf]));imgs.forEach(function(im){parts.push(new Blob([im.bytes]))});
+ return new Blob(parts,{type:"image/x-icon"})}
+BUILDERS["favicon"]=function(){var pngs=[];return {html:
+ '<div class="drop" id="drop">Click to choose a square image (PNG or JPG, 512×512 works best)<input type="file" id="tif" hidden accept="image/*"></div>'
+ +MSG+'<div class="favrow" id="favrow"></div>'
+ +'<div class="row"><button class="btn orange" id="ico" disabled>Download favicon.ico (16+32+48)</button></div>'
+ +'<p class="note">Upload the .ico to your site root and add &lt;link rel="icon" href="/favicon.ico"&gt; to your HTML head. Individual PNGs download separately for use as apple-touch-icon or PWA icons.</p>',
+ bind:function(){var drop=$("#drop"),f=$("#tif");
+  drop.addEventListener("click",function(){f.click()});
+  f.addEventListener("change",function(){if(f.files[0])read(f.files[0])});
+  function read(file){var url=URL.createObjectURL(file);var img=new Image();
+   img.onload=function(){pngs=[];var row=$("#favrow");row.innerHTML="";
+    [16,32,48].forEach(function(size){var c=document.createElement("canvas");c.width=size;c.height=size;var x=c.getContext("2d");x.imageSmoothingEnabled=true;
+     var s=Math.min(img.naturalWidth,img.naturalHeight);x.drawImage(img,(img.naturalWidth-s)/2,(img.naturalHeight-s)/2,s,s,0,0,size,size);
+     var durl=c.toDataURL("image/png");var bytes=bytesFromB64(durl.split(",")[1]);pngs.push({size:size,bytes:bytes});
+     var d=document.createElement("div");d.className="fav";d.innerHTML='<img src="'+durl+'" width="'+Math.max(size,32)+'" height="'+Math.max(size,32)+'" alt="Favicon '+size+' pixels"><span>'+size+"×"+size+'</span>';
+     var b=document.createElement("button");b.className="btn ghost sm";b.textContent="Download PNG";b.addEventListener("click",function(){dlURL("favicon-"+size+"x"+size+".png",durl)});d.appendChild(b);row.appendChild(d)});
+    $("#ico").disabled=false;showOk("Favicons generated from "+file.name+" ✓");URL.revokeObjectURL(url)};
+   img.onerror=function(){showErr("Could not read that image file.")};img.src=url}
+  $("#ico").addEventListener("click",function(){if(pngs.length)dl("favicon.ico",icoFromPNGs(pngs))})}}};
+
+/* ---- Color picker & palette ---- */
+function rgbToHsl(r,g,b){r/=255;g/=255;b/=255;var mx=Math.max(r,g,b),mn=Math.min(r,g,b),h=0,s=0,l=(mx+mn)/2;
+ if(mx!==mn){var d=mx-mn;s=l>0.5?d/(2-mx-mn):d/(mx+mn);if(mx===r)h=(g-b)/d+(g<b?6:0);else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60}
+ return [Math.round(h),Math.round(s*100),Math.round(l*100)]}
+function hex2(r,g,b){function p(n){return ("0"+n.toString(16)).slice(-2)}return ("#"+p(r)+p(g)+p(b)).toUpperCase()}
+BUILDERS["color"]=function(){return {html:
+ '<div class="drop" id="drop">Click to choose an image, then click any pixel of it<input type="file" id="tif" hidden accept="image/*"></div>'
+ +MSG+'<canvas class="pick" id="cv" hidden></canvas>'
+ +'<div id="picked"></div>'
+ +'<div class="fld" style="margin-top:14px"><label>Dominant palette <span class="stat">(click a swatch to copy)</span></label><div class="swatches" id="pal"><span class="stat">Upload an image to extract its palette.</span></div></div>',
+ bind:function(){var drop=$("#drop"),f=$("#tif"),cv=$("#cv"),ctx=cv.getContext("2d",{willReadFrequently:true});
+  drop.addEventListener("click",function(){f.click()});
+  f.addEventListener("change",function(){if(f.files[0])read(f.files[0])});
+  function read(file){var url=URL.createObjectURL(file);var img=new Image();
+   img.onload=function(){cv.width=img.naturalWidth;cv.height=img.naturalHeight;ctx.drawImage(img,0,0);cv.hidden=false;palette();showOk("Image loaded - click any pixel to pick its colour.");URL.revokeObjectURL(url)};
+   img.onerror=function(){showErr("Could not read that image file.")};img.src=url}
+  function palette(){var w=cv.width,h=cv.height;var step=Math.max(1,Math.round(Math.sqrt(w*h)/120));
+   var data=ctx.getImageData(0,0,w,h).data,counts={},i,r,g,b,k;
+   for(i=0;i<data.length;i+=4*step){if(data[i+3]<200)continue;r=data[i]>>5;g=data[i+1]>>5;b=data[i+2]>>5;k=r+","+g+","+b;
+    if(!counts[k])counts[k]={n:0,r:0,g:0,b:0};counts[k].n++;counts[k].r+=data[i];counts[k].g+=data[i+1];counts[k].b+=data[i+2]}
+   var top=Object.keys(counts).map(function(k2){return counts[k2]}).sort(function(a,b){return b.n-a.n}).slice(0,8);
+   var total=top.reduce(function(s,c){return s+c.n},0);
+   $("#pal").innerHTML=top.map(function(c){var R=Math.round(c.r/c.n),G=Math.round(c.g/c.n),B=Math.round(c.b/c.n);var hx=hex2(R,G,B);
+    return '<div class="swatch" data-hex="'+hx+'"><i style="background:'+hx+'"></i><span>'+hx+'</span><small>'+Math.round(c.n/total*100)+'%</small></div>'}).join("");
+   $$("#pal .swatch").forEach(function(sw){sw.addEventListener("click",function(){copyTxt(sw.getAttribute("data-hex"),"Colour copied: "+sw.getAttribute("data-hex"))})})}
+  cv.addEventListener("click",function(e){var rect=cv.getBoundingClientRect();var x=Math.floor((e.clientX-rect.left)*cv.width/rect.width);var y=Math.floor((e.clientY-rect.top)*cv.height/rect.height);
+   var d=ctx.getImageData(x,y,1,1).data,r=d[0],g=d[1],b=d[2];var hx=hex2(r,g,b);var hsl=rgbToHsl(r,g,b);
+   $("#picked").innerHTML='<div class="swatches" style="align-items:center"><div class="swatch"><i style="background:'+hx+'"></i><span>'+hx+'</span></div>'
+   +'<div><div><b>HEX</b> '+hx+' <button class="btn ghost sm" data-c="'+hx+'">Copy</button></div>'
+   +'<div style="margin-top:5px"><b>RGB</b> rgb('+r+", "+g+", "+b+') <button class="btn ghost sm" data-c="rgb('+r+", "+g+", "+b+')">Copy</button></div>'
+   +'<div style="margin-top:5px"><b>HSL</b> hsl('+hsl[0]+", "+hsl[1]+"%, "+hsl[2]+'%) <button class="btn ghost sm" data-c="hsl('+hsl[0]+", "+hsl[1]+"%, "+hsl[2]+'%)">Copy</button></div></div></div>';
+   $$("#picked [data-c]").forEach(function(btn){btn.addEventListener("click",function(){copyTxt(btn.getAttribute("data-c"))})})})}}};
+
+/* ---- Text tools ---- */
+BUILDERS["counter"]=function(){return {html:
+ '<div class="statgrid" id="stats"></div>'
+ +'<div class="fld"><label for="ti">Your text</label><textarea id="ti" rows="10" placeholder="Start typing or paste your text - stats update live…"></textarea></div>'
+ +'<div class="row"><label class="btn ghost" style="cursor:pointer">Upload file<input type="file" id="tif" hidden accept=".txt,.md,text/plain"></label><button class="btn ghost" id="clr">Clear</button></div>',
+ bind:function(){var ti=$("#ti");
+  function upd(){var v=ti.value;var words=v.trim()?v.trim().split(/\s+/).length:0;
+   var sents=v.trim()?(v.match(/[.!?…]+(\s|$)/g)||[]).length+( /[.!?…]\s*$/.test(v.trim())||!v.trim()?0:0):0;
+   if(v.trim()&&!/[.!?…]$/.test(v.trim()))sents=(v.match(/[.!?…]+/g)||[]).length+1;
+   var paras=v.trim()?v.split(/\n\s*\n/).filter(function(p){return p.trim()}).length:0;
+   var mins=words/200,spk=words/130;
+   function fmt(m){return m<1?Math.max(1,Math.round(m*60))+" sec":(Math.round(m*10)/10)+" min"}
+   var rows=[["Words",words],["Characters",v.length],["No spaces",v.replace(/\s/g,"").length],["Sentences",sents],["Paragraphs",paras],["Lines",v?v.split("\n").length:0],["Reading time",words?fmt(mins):"0 sec"],["Speaking time",words?fmt(spk):"0 sec"]];
+   $("#stats").innerHTML=rows.map(function(r){return '<div class="statbox"><b>'+r[1]+"</b><span>"+r[0]+"</span></div>"}).join("")}
+  ti.addEventListener("input",upd);upd();
+  $("#clr").addEventListener("click",function(){ti.value="";upd()});
+  $("#tif").addEventListener("change",function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){ti.value=String(r.result);upd()};r.readAsText(f)})}}};
+BUILDERS["case"]=function(){var mode="title";return {html:
+ '<div class="fld"><label for="ti">Your text</label><textarea id="ti" rows="6" placeholder="Type or paste text…">the quick brown fox jumps over the lazy dog</textarea></div>'
+ +'<div class="row" id="modes"></div>'+MSG
+ +'<div class="fld"><label for="to">Converted text</label><textarea id="to" rows="6" readonly></textarea></div>'
+ +'<div class="row"><button class="btn orange" id="cp">Copy output</button><button class="btn ghost" id="dn">Download .txt</button></div>',
+ bind:function(){var ti=$("#ti"),to=$("#to");
+  var MODES=[["upper","UPPERCASE"],["lower","lowercase"],["title","Title Case"],["sentence","Sentence case"],["camel","camelCase"],["pascal","PascalCase"],["snake","snake_case"],["kebab","kebab-case"],["constant","CONSTANT_CASE"],["alt","aLtErNaTiNg"],["reverse","esreveR"]];
+  $("#modes").innerHTML=MODES.map(function(m){return '<button class="btn '+(m[0]===mode?"primary":"ghost")+' sm" data-m="'+m[0]+'">'+m[1]+"</button>"}).join("");
+  function words(v){return v.replace(/([a-z0-9])([A-Z])/g,"$1 $2").split(/[^A-Za-z0-9]+/).filter(Boolean).map(function(w){return w.toLowerCase()})}
+  function cap(w){return w.charAt(0).toUpperCase()+w.slice(1)}
+  function conv(v){var ws=words(v);switch(mode){
+   case "upper":return v.toUpperCase();case "lower":return v.toLowerCase();
+   case "title":return v.toLowerCase().replace(/(^|[^\p{L}])(\p{L})/gu,function(m,p,c){return p+c.toUpperCase()});
+   case "sentence":var s=v.toLowerCase();return s.replace(/(^\s*\p{L})|([.!?]\s+\p{L})/gu,function(m){return m.toUpperCase()});
+   case "camel":return ws.map(function(w,i){return i?cap(w):w}).join("");
+   case "pascal":return ws.map(cap).join("");
+   case "snake":return ws.join("_");case "kebab":return ws.join("-");case "constant":return ws.join("_").toUpperCase();
+   case "alt":var up=true;return v.split("").map(function(c){if(/[a-zA-Z]/.test(c)){var r=up?c.toUpperCase():c.toLowerCase();up=!up;return r}return c}).join("");
+   case "reverse":return v.split("").reverse().join("")}return v}
+  function run(){to.value=conv(ti.value)}
+  $$("#modes [data-m]").forEach(function(b){b.addEventListener("click",function(){mode=b.getAttribute("data-m");
+   $$("#modes [data-m]").forEach(function(x){x.className="btn ghost sm"});b.className="btn primary sm";run()})});
+  ti.addEventListener("input",run);run();
+  $("#cp").addEventListener("click",function(){copyTxt(to.value)});
+  $("#dn").addEventListener("click",function(){if(to.value)dl("converted-text.txt",to.value)})}}};
+BUILDERS["diff"]=function(){return {html:
+ '<div class="row" style="align-items:flex-start;margin-top:0"><div style="flex:1;min-width:230px"><label for="ta" style="font-weight:600;font-size:.88rem">Original text</label><textarea id="ta" rows="8">The quick brown fox\njumps over the lazy dog\nand runs away.</textarea></div>'
+ +'<div style="flex:1;min-width:230px"><label for="tb" style="font-weight:600;font-size:.88rem">Changed text</label><textarea id="tb" rows="8">The quick red fox\njumps over the lazy dog\nand hides in the forest.</textarea></div></div>'
+ +'<div class="row"><button class="btn primary" id="run">Compare</button><span class="stat" id="dstat"></span></div>'
+ +'<div class="outbox" id="dout" style="padding:8px">Press Compare to see line-by-line differences.</div>'
+ +'<p class="note"><span class="diff-add" style="padding:1px 7px;border-radius:4px">+ added</span> &nbsp;<span class="diff-del" style="padding:1px 7px;border-radius:4px">− removed</span> &nbsp;Unchanged lines are shown plain.</p>',
+ bind:function(){$("#run").addEventListener("click",function(){
+   var a=$("#ta").value.split("\n"),b=$("#tb").value.split("\n");
+   var n=a.length,m=b.length,i,j;var dp=[];for(i=0;i<=n;i++){dp.push(new Array(m+1).fill(0))}
+   for(i=n-1;i>=0;i--)for(j=m-1;j>=0;j--)dp[i][j]=a[i]===b[j]?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+   var out=[],add=0,del=0;i=0;j=0;
+   while(i<n&&j<m){if(a[i]===b[j]){out.push('<div class="dline"> '+esc(a[i])+"</div>");i++;j++}
+    else if(dp[i+1][j]>=dp[i][j+1]){out.push('<div class="dline diff-del">− '+esc(a[i])+"</div>");i++;del++}
+    else{out.push('<div class="dline diff-add">+ '+esc(b[j])+"</div>");j++;add++}}
+   while(i<n){out.push('<div class="dline diff-del">− '+esc(a[i])+"</div>");i++;del++}
+   while(j<m){out.push('<div class="dline diff-add">+ '+esc(b[j])+"</div>");j++;add++}
+   $("#dout").innerHTML=out.join("")||'<div class="dline">Both texts are empty.</div>';
+   $("#dstat").textContent=add+del===0?"No differences - the texts are identical line by line.":add+" line(s) added · "+del+" line(s) removed"})}}};
+BUILDERS["dedupe"]=textTool({inLabel:"List with duplicates",outLabel:"Cleaned list",runLabel:"Remove duplicates",file:"deduped.txt",
+ ph:"One item per line…",
+ sample:"apple\nbanana\napple\ncherry\nbanana\n\ndate\ncherry",
+ extra:'<div class="row"><label class="chk"><input type="checkbox" id="trim" checked> Trim each line</label><label class="chk"><input type="checkbox" id="noempty" checked> Remove empty lines</label><label class="chk"><input type="checkbox" id="ci"> Case-insensitive match</label><label class="chk"><input type="checkbox" id="sortaz"> Sort A-Z after</label></div>',
+ fn:function(v,g){var trim=$("#trim").checked,ne=$("#noempty").checked,ci=$("#ci").checked,sz=$("#sortaz").checked;
+  var seen={},out=[];
+  v.split("\n").forEach(function(l){if(trim)l=l.trim();if(ne&&!l)return;var k=ci?l.toLowerCase():l;if(seen[k])return;seen[k]=1;out.push(l)});
+  if(sz)out.sort(function(a,b){return a.localeCompare(b)});return out.join("\n")},
+ statExtra:function(a,b){var la=a.split("\n").length,lb=b?b.split("\n").length:0;return " · "+(la-lb)+" duplicate/empty line(s) removed"},
+ note:"The first occurrence of each line is kept, in original order (unless you sort)."});
+BUILDERS["sort"]=textTool({inLabel:"List to sort",outLabel:"Sorted list",runLabel:"Sort list",file:"sorted.txt",
+ ph:"One item per line…",
+ sample:"banana\nApple\ncherry\nitem 10\nitem 2\nfig",
+ extra:'<div class="row"><label class="chk">Order <select class="inline" id="smode"><option value="az">A – Z</option><option value="za">Z – A</option><option value="lenasc">Shortest first</option><option value="lendesc">Longest first</option><option value="natural">Natural (item 2 before 10)</option><option value="reverse">Reverse order</option><option value="shuffle">Shuffle (random)</option></select></label></div>',
+ fn:function(v,g){var lines=v.split("\n").filter(function(l){return l.trim()});var mode=g("smode");
+  if(mode==="az")lines.sort(function(a,b){return a.localeCompare(b)});
+  else if(mode==="za")lines.sort(function(a,b){return b.localeCompare(a)});
+  else if(mode==="lenasc")lines.sort(function(a,b){return a.length-b.length||a.localeCompare(b)});
+  else if(mode==="lendesc")lines.sort(function(a,b){return b.length-a.length||a.localeCompare(b)});
+  else if(mode==="natural")lines.sort(function(a,b){return a.localeCompare(b,undefined,{numeric:true})});
+  else if(mode==="reverse")lines.reverse();
+  else if(mode==="shuffle"){for(var i=lines.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=lines[i];lines[i]=lines[j];lines[j]=t}}
+  return lines.join("\n")},
+ note:"Empty lines are dropped before sorting. Natural order understands numbers inside text."});
+
+/* ---- Security & Generators ---- */
+BUILDERS["password"]=function(){return {html:
+ '<div class="fld"><label for="pw">Your password</label><input type="text" id="pw" readonly style="font-family:ui-monospace,Menlo,monospace;font-size:1.05rem"></div>'
+ +'<div class="row"><label style="font-weight:600;font-size:.9rem">Length: <span id="lenv">16</span></label><input type="range" id="len" min="4" max="64" value="16"></div>'
+ +'<div class="row"><label class="chk"><input type="checkbox" id="up" checked> Uppercase A-Z</label><label class="chk"><input type="checkbox" id="low" checked> Lowercase a-z</label><label class="chk"><input type="checkbox" id="dig" checked> Digits 0-9</label><label class="chk"><input type="checkbox" id="sym" checked> Symbols !@#$…</label></div>'
+ +MSG+'<div class="meter"><i id="bar"></i></div><p class="stat" id="strength" style="margin-top:7px"></p>'
+ +'<div class="row"><button class="btn primary" id="gen">Generate new password</button><button class="btn orange" id="cp">Copy password</button></div>'
+ +'<p class="note">Generated with crypto.getRandomValues (Web Crypto API) - cryptographically secure, and created entirely on your device. Nothing is stored or sent anywhere.</p>',
+ bind:function(){var pw=$("#pw");
+  function gen(){var sets="";if($("#up").checked)sets+="ABCDEFGHIJKLMNOPQRSTUVWXYZ";if($("#low").checked)sets+="abcdefghijklmnopqrstuvwxyz";if($("#dig").checked)sets+="0123456789";if($("#sym").checked)sets+="!@#$%^&*()-_=+[]{}<>?";
+   clearMsg();if(!sets){pw.value="";showErr("Select at least one character set.");$("#strength").textContent="";$("#bar").style.width="0";return}
+   var len=+$("#len").value;$("#lenv").textContent=len;
+   var arr=new Uint32Array(len);crypto.getRandomValues(arr);var out="";
+   for(var i=0;i<len;i++)out+=sets[arr[i]%sets.length];
+   pw.value=out;var bits=Math.round(len*Math.log2(sets.length));
+   var label=bits<40?"Weak":bits<65?"Fair":bits<100?"Strong":"Excellent";
+   $("#strength").textContent="Strength: "+label+" · about "+bits+" bits of entropy ("+sets.length+" possible characters per position)";
+   $("#bar").style.width=Math.min(100,bits/1.28)+"%"}
+  ["up","low","dig","sym"].forEach(function(id){$("#"+id).addEventListener("change",gen)});
+  $("#len").addEventListener("input",gen);
+  $("#gen").addEventListener("click",gen);
+  $("#cp").addEventListener("click",function(){copyTxt(pw.value,"Password copied")});gen()}}};
+BUILDERS["qr"]=function(){return {html:
+ '<div class="fld"><label for="ti">Text or URL</label><input type="text" id="ti" value="https://sigmapack4-design.github.io/omni-free/" placeholder="Type any text or paste a URL…"></div>'
+ +'<div class="row"><label class="chk">Size <select class="inline" id="size"><option value="256">256 px</option><option value="512" selected>512 px</option><option value="1024">1024 px</option></select></label><button class="btn primary" id="gen">Generate QR code</button></div>'
+ +MSG+'<div id="qrbox" style="margin:14px 0"></div>'
+ +'<div class="row"><button class="btn orange" id="dn" disabled>Download PNG</button></div>'
+ +'<p class="note">The small QR library loads from a CDN the first time you open this tool; generation itself happens on your device.</p>',
+ bind:function(){var box=$("#qrbox");
+  function gen(){clearMsg();var txt=$("#ti").value.trim();if(!txt){showErr("Enter some text or a URL first.");return}
+   loadLib("https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js","QRCode").then(function(){
+    box.innerHTML="";var size=+$("#size").value;
+    new QRCode(box,{text:txt,width:size,height:size,colorDark:"#0F172A",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});
+    setTimeout(function(){var img=$("img",box);if(img)img.style.cssText="max-width:260px;width:100%;height:auto;border:1px solid var(--line);border-radius:12px";$("#dn").disabled=false;showOk("QR code generated ✓")},80);
+   }).catch(function(e){showErr(e.message)})}
+  $("#gen").addEventListener("click",gen);
+  $("#ti").addEventListener("input",function(){$("#dn").disabled=true});
+  $("#dn").addEventListener("click",function(){var c=$("canvas",box);if(c)dlURL("qr-code.png",c.toDataURL("image/png"));else toast("Generate the QR code first")});
+  gen()}}};
+BUILDERS["uuid"]=function(){return {html:
+ '<div class="row" style="margin-top:0"><label class="chk">How many <input type="number" id="count" value="5" min="1" max="500" style="width:90px"></label><button class="btn primary" id="gen">Generate UUIDs</button></div>'
+ +'<div class="fld"><label for="to">Version 4 UUIDs</label><textarea id="to" rows="9" readonly></textarea></div>'
+ +'<div class="row"><button class="btn orange" id="cp">Copy all</button><button class="btn ghost" id="dn">Download .txt</button></div>'
+ +'<p class="note">UUIDs are generated with crypto.randomUUID / crypto.getRandomValues - properly random version-4 identifiers, created locally.</p>',
+ bind:function(){var to=$("#to");
+  function one(){if(crypto.randomUUID)return crypto.randomUUID();
+   var b=new Uint8Array(16);crypto.getRandomValues(b);b[6]=(b[6]&15)|64;b[8]=(b[8]&63)|128;
+   var h=Array.prototype.map.call(b,function(x){return ("0"+x.toString(16)).slice(-2)}).join("");
+   return h.slice(0,8)+"-"+h.slice(8,12)+"-"+h.slice(12,16)+"-"+h.slice(16,20)+"-"+h.slice(20)}
+  function gen(){var n=Math.min(500,Math.max(1,+$("#count").value||1));var out=[];for(var i=0;i<n;i++)out.push(one());to.value=out.join("\n")}
+  $("#gen").addEventListener("click",gen);
+  $("#cp").addEventListener("click",function(){copyTxt(to.value)});
+  $("#dn").addEventListener("click",function(){if(to.value)dl("uuids.txt",to.value)});gen()}}};
+BUILDERS["sha256"]=function(){return {html:
+ '<div class="fld"><label for="ti">Text to hash</label><textarea id="ti" rows="6" placeholder="Type or paste text - the hash updates as you type…">Omni Free</textarea></div>'
+ +MSG+'<div class="fld"><label for="to">SHA-256 hash (hex)</label><textarea id="to" rows="3" readonly style="word-break:break-all"></textarea></div>'
+ +'<div class="row"><button class="btn orange" id="cp">Copy hash</button><span class="stat">Computed with the Web Crypto API (crypto.subtle).</span></div>',
+ bind:function(){var ti=$("#ti"),to=$("#to");
+  function run(){if(!window.crypto||!crypto.subtle){showErr("Web Crypto is not available in this browser/context.");return}
+   crypto.subtle.digest("SHA-256",new TextEncoder().encode(ti.value)).then(function(buf){
+    to.value=Array.prototype.map.call(new Uint8Array(buf),function(b){return ("0"+b.toString(16)).slice(-2)}).join("")})}
+  ti.addEventListener("input",run);run();
+  $("#cp").addEventListener("click",function(){copyTxt(to.value,"SHA-256 hash copied")})}}};
+BUILDERS["md5"]=function(){return {html:
+ '<div class="fld"><label for="ti">Text to hash</label><textarea id="ti" rows="6" placeholder="Type or paste text…">Omni Free</textarea></div>'
+ +MSG+'<div class="fld"><label for="to">MD5 hash (hex)</label><textarea id="to" rows="2" readonly></textarea></div>'
+ +'<div class="row"><button class="btn primary" id="run">Generate MD5</button><button class="btn orange" id="cp">Copy hash</button></div>'
+ +'<p class="note">A small MD5 library (SparkMD5) loads from a CDN the first time you open this tool. MD5 is fine for checksums and legacy systems, but it is not secure for passwords - use SHA-256 or stronger there.</p>',
+ bind:function(){var ti=$("#ti"),to=$("#to");
+  function run(){clearMsg();loadLib("https://cdnjs.cloudflare.com/ajax/libs/spark-md5/3.0.2/spark-md5.min.js","SparkMD5").then(function(){to.value=SparkMD5.hash(ti.value)}).catch(function(e){showErr(e.message)})}
+  $("#run").addEventListener("click",run);run();
+  $("#cp").addEventListener("click",function(){copyTxt(to.value,"MD5 hash copied")})}}};
+
+/* init */
+renderGrid();
+window.addEventListener("hashchange",function(){var h=(location.hash||"").replace("#","");if(h&&BUILDERS[h])openTool(h)});
+(function(){var h=(location.hash||"").replace("#","");if(h&&BUILDERS[h])openTool(h)})();
+
+/* ---- scroll reveals: IntersectionObserver + position-aware scroll checker (no timed global reveal-all) ---- */
+(function(){
+ var els=$$("[data-reveal]");if(!els.length)return;
+ /* Tool cards carry no data-reveal: they must stay visible and tappable at every scroll position, so only headings and sections use the scroll reveal. */
+ function reveal(el){if(el.classList.contains("revealed"))return;el.classList.add("revealed");
+  var d=parseFloat(el.style.transitionDelay)||0;
+  setTimeout(function(){el.classList.add("rv-done");el.style.transitionDelay=""},Math.round((d+1)*1000))}
+ /* No js-anim means reduced-motion (or no matchMedia): elements are not hidden by CSS, so nothing to reveal - they show instantly. */
+ if(!document.documentElement.classList.contains("js-anim"))return;
+ var io=null;
+ if("IntersectionObserver" in window){io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){reveal(en.target);io.unobserve(en.target)}})},{threshold:0.05});
+  els.forEach(function(el){io.observe(el)})}
+ var ticking=false;
+ /* Position-aware check: tool cards are revealed at first check so every tool stays visible and tappable even before it is scrolled to; other elements reveal when their top is within 1.6x viewport height, so headings and sections still animate in on scroll. */
+ function check(){ticking=false;var lim=window.innerHeight*1.6;
+  els.forEach(function(el){if(el.classList.contains("revealed"))return;
+   if(el.classList.contains("card")||el.getBoundingClientRect().top<lim)reveal(el)})}
+ function queue(){if(!ticking){ticking=true;requestAnimationFrame(check)}}
+ window.addEventListener("scroll",queue,{passive:true});
+ window.addEventListener("resize",queue);
+ window.addEventListener("load",queue);
+ check();
+})();
+
+/* ---- back to top ---- */
+(function(){var b=$("#toTop");if(!b)return;
+ window.addEventListener("scroll",function(){b.classList.toggle("show",window.scrollY>600)},{passive:true});
+ b.addEventListener("click",function(){var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({top:0,behavior:rm?"auto":"smooth"})});
+})();
+</script>
+<script defer src="data:application/javascript;base64,InVzZSBzdHJpY3QiOygoKT0+e3ZhciB0PSh0LGUpPT4oKT0+KHQmJihlPXQodD0wKSksZSksZT0odCxlKT0+KCk9PihlfHx0KChlPXtleHBvcnRzOnt9fSkuZXhwb3J0cyxlKSxlLmV4cG9ydHMpO2Z1bmN0aW9uIG4odCl7bGV0IGU9bG9jYXRpb24uaHJlZjtpZih0KXtsZXQgbj1uZXcgVVJMKGUpO2lmKG4ucGF0aG5hbWUhPT10KXJldHVybiBuLnBhdGhuYW1lPXQsbi5zZWFyY2g9IiIsbi5ocmVmfXJldHVybiBlfWZ1bmN0aW9uIHIoKXtyZXR1cm4hIShuYXZpZ2F0b3Iud2ViZHJpdmVyfHxuYXZpZ2F0b3IudXNlckFnZW50LmluY2x1ZGVzKCJIZWFkbGVzcyIpKX12YXIgaT10KCgpPT57fSk7ZnVuY3Rpb24gYSh0LGUsbil7bGV0IHI9bCgpLGk9cCh0KSxhPXJbdF0sbz1yW2ldLHU9YT09PWU/ey4uLm8sLi4ubn06bjtpZihhPT09ZSYmZihvLHUpKXJldHVybiExO2xldHtbaV06cywuLi5jfT1yO3JldHVybiBkKHsuLi5jLFt0XTplLC4uLk9iamVjdC5rZXlzKHUpLmxlbmd0aCYme1tpXTp1fX0pLCEwfWZ1bmN0aW9uIG8oKXtkKHt9KX1mdW5jdGlvbiB1KCl7bGV0e3VzZXJJZDp0LGdyb3VwSWQ6ZSx0cmFpdHM6bixncm91cFRyYWl0czpyfT1sKCksaT17Li4ubn07Zm9yKGxldFthLG9db2YgT2JqZWN0LmVudHJpZXMobnVsbCE9cj9yOnt9KSlpW2Bncm91cF8ke2F9YF09bztyZXR1cm57Li4udCYme3VzZXJJZDp0fSwuLi5lJiZ7Z3JvdXBJZDplfSwuLi5PYmplY3Qua2V5cyhpKS5sZW5ndGgmJntwcm9wczppfX19ZnVuY3Rpb24gbCgpe2lmKGcpcmV0dXJuIGg7dHJ5e2xldCB0PWxvY2FsU3RvcmFnZS5nZXRJdGVtKHYpO2g9dD9zKEpTT04ucGFyc2UodCkpOnt9fWNhdGNoKGUpe31yZXR1cm4gaH1mdW5jdGlvbiBkKHQpe2g9dDt0cnl7dC51c2VySWR8fHQuZ3JvdXBJZD9sb2NhbFN0b3JhZ2Uuc2V0SXRlbSh2LEpTT04uc3RyaW5naWZ5KHQpKTpsb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbSh2KSxnPSExfWNhdGNoKGUpe2c9ITB9fWZ1bmN0aW9uIHModCl7cmV0dXJuey4uLiJzdHJpbmciPT10eXBlb2YgdC51c2VySWQmJnt1c2VySWQ6dC51c2VySWQsLi4uYyh0LnRyYWl0cykmJnt0cmFpdHM6dC50cmFpdHN9fSwuLi4ic3RyaW5nIj09dHlwZW9mIHQuZ3JvdXBJZCYme2dyb3VwSWQ6dC5ncm91cElkLC4uLmModC5ncm91cFRyYWl0cykmJntncm91cFRyYWl0czp0Lmdyb3VwVHJhaXRzfX19fWZ1bmN0aW9uIGModCl7cmV0dXJuIm9iamVjdCI9PXR5cGVvZiB0JiZudWxsIT09dCYmIUFycmF5LmlzQXJyYXkodCl9ZnVuY3Rpb24gcCh0KXtyZXR1cm4idXNlcklkIj09PXQ/InRyYWl0cyI6Imdyb3VwVHJhaXRzIn1mdW5jdGlvbiBmKHQ9e30sZT17fSl7bGV0IG49T2JqZWN0LmtleXModCk7cmV0dXJuIG4ubGVuZ3RoPT09T2JqZWN0LmtleXMoZSkubGVuZ3RoJiZuLmV2ZXJ5KG49Pm4gaW4gZSYmdFtuXT09PWVbbl0pfXZhciB2LGgsZyx5PXQoKCk9Pnt2PSJfX3ZhX2F0dHJpYnV0aW9uIixoPXt9LGc9ITF9KTtlKCgpPT57aSgpLHkoKSxmdW5jdGlvbigpe3ZhciB0O2xldCBlPSIwLjEuMyIsaT10PT50LGw9ZG9jdW1lbnQsZD1sLmN1cnJlbnRTY3JpcHQ7aWYocigpKXJldHVybjtsZXQgcz1udWxsIT0odD1udWxsPT1kP3ZvaWQgMDpkLmRhdGFzZXQpP3Q6e30sYz13KHMsInZpZXciKSxwPXcocywiZXZlbnQiKSxmPXcocywic2Vzc2lvbiIpLHY9dyhzLCJpZGVudGlmeSIpLGg9dyhzLCJncm91cCIpLGc9bnVsbCx5PW51bGwsXz0hMDtmdW5jdGlvbiB3KHQsZSl7cmV0dXJuIHRbYCR7ZX1FbmRwb2ludGBdfHwoImVuZHBvaW50ImluIHQ/YCR7dC5lbmRwb2ludH0vJHtlfWA6YCR7bnVsbCE9ZCYmZC5zcmMuaW5jbHVkZXMoIi92YS8iKT8iL3ZhIjoiL192ZXJjZWwvaW5zaWdodHMifS8ke2V9YCl9YXN5bmMgZnVuY3Rpb24gSSh0KXtpZih0JiYhQXJyYXkuaXNBcnJheSh0KSlyZXR1cm57cDp0fTtsZXQgZT1sLnF1ZXJ5U2VsZWN0b3JBbGwoIltkYXRhLWZsYWctdmFsdWVzXSIpO2lmKCFkfHwhZS5sZW5ndGgpcmV0dXJuO2xldCBuPW5ldyBVUkwoZC5zcmMpLHI9bi5wYXRobmFtZS5zcGxpdCgiLyIpLGk9ci5wb3AoKTtyZXR1cm4gaSYmci5wdXNoKCJmbGFncyIsaSksbi5wYXRobmFtZT1yLmpvaW4oIi8iKSxpbXBvcnQobi5ocmVmKS50aGVuKG49Pm4uZ2F0aGVyKGUsdCkpfWFzeW5jIGZ1bmN0aW9uIG0odCxlKXt0cnl7YXdhaXQgZmV0Y2godCx7bWV0aG9kOiJQT1NUIixrZWVwYWxpdmU6ITAsaGVhZGVyczp7IkNvbnRlbnQtVHlwZSI6ImFwcGxpY2F0aW9uL2pzb24ifSxib2R5OkpTT04uc3RyaW5naWZ5KGUpfSl9Y2F0Y2gobil7fX1hc3luYyBmdW5jdGlvbiBrKHt0eXBlOnQsZGF0YTpyLG9wdGlvbnM6YX0pe3ZhciBvO2xldCBkPW4oeSksZj1udWxsPT1hP3ZvaWQgMDphLl9fY2RwLHY9bC5yZWZlcnJlcixoPWkoe3R5cGU6dCx1cmw6ZCxwYXlsb2FkOnIsLi4udm9pZCAwIT09ZiYme19fY2RwOmZ9fSk7aWYoITE9PT1ofHxudWxsPT09aClyZXR1cm47aCYmKGQ9aC51cmwscj1udWxsIT0obz1oLnBheWxvYWQpP286cixmPWguX19jZHApO2xldCBfPXYuaW5jbHVkZXMobG9jYXRpb24uaG9zdCksdz17bzpkLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9LC4uLm51bGwhPWEmJmEud2l0aFJlZmVycmVyJiYhXz97cjp2fTp7fSwuLi51KCksLi4uImV2ZW50Ij09PXQmJnImJntlbjpyLm5hbWUsZWQ6ci5kYXRhfSxmOmF3YWl0IEkobnVsbD09YT92b2lkIDA6YS5mbGFncykuY2F0Y2goKCk9Pnt9KSwuLi52b2lkIDAhPT1mJiZ7X19jZHA6Zn19O3JldHVybiBtKCJwYWdldmlldyI9PT10P2M6cCx3KX1hc3luYyBmdW5jdGlvbiBiKHQ9e30pe3JldHVybiBrKHt0eXBlOiJwYWdldmlldyIsb3B0aW9uczp7d2l0aFJlZmVycmVyOnQud2l0aFJlZmVycmVyLF9fY2RwOnQuX19jZHB9fSl9YXN5bmMgZnVuY3Rpb24gUyh0LGUsbil7cmV0dXJuIGsoe3R5cGU6ImV2ZW50IixkYXRhOntuYW1lOnQsZGF0YTplfSxvcHRpb25zOnt3aXRoUmVmZXJyZXI6ITAsZmxhZ3M6bnVsbD09bj92b2lkIDA6bi5mbGFncyxfX2NkcDpudWxsPT1uP3ZvaWQgMDpuLl9fY2RwfX0pfWFzeW5jIGZ1bmN0aW9uIFIodCxyLG8sbCxkKXt2YXIgYyxwO2xldCBmPXt0eXBlOiJldmVudCIsdXJsOm4oeSkscGF5bG9hZDp7bmFtZTp0LGRhdGE6ey4uLmwsW3JdOm99fSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19LF89aShmKTtpZighMT09PV98fG51bGw9PT1fKXJldHVybjtsZXQgdz1ffHxmO2Q9dy5fX2NkcDtsZXR7W3JdOkksLi4ua309bnVsbCE9KHA9bnVsbD09KGM9dy5wYXlsb2FkKT92b2lkIDA6Yy5kYXRhKT9wOnt9O2lmKCJzdHJpbmciIT10eXBlb2YgSXx8IUl8fCFhKHIsSSxrKSYmdm9pZCAwPT09ZClyZXR1cm47bGV0IGI9ey4uLntvOncudXJsLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9fSwuLi51KCksZW46dCwuLi5PYmplY3Qua2V5cyhrKS5sZW5ndGgmJntlZDprfSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19O3JldHVybiBtKCJpZGVudGlmeSI9PT10P3Y6aCxiKX1hc3luYyBmdW5jdGlvbiBPKCl7YXdhaXQgZmV0Y2goZix7bWV0aG9kOiJHRVQiLGtlZXBhbGl2ZTohMH0pLmNhdGNoKCgpPT57fSl9ZnVuY3Rpb24gaih0KXtyZXR1cm4gdC5wYXRobmFtZT09PW5ldyBVUkwoQSkucGF0aG5hbWV9ZnVuY3Rpb24gVCh0KXtsZXQgZT10PyJzdHJpbmciPT10eXBlb2YgdD9uZXcgVVJMKHQsbG9jYXRpb24ub3JpZ2luKTpuZXcgVVJMKHQuaHJlZik6bnVsbDshZXx8aihlKXx8ZS5oYXNoJiZqKGUpfHxiKCl9bGV0IEE9bigpLEw9KCk9Pnt2YXIgdDt3aW5kb3cudmE9ZnVuY3Rpb24odCxlKXsiYmVmb3JlU2VuZCI9PT10P2k9ZToiZXZlbnQiPT09dD9lJiZTKGUubmFtZSxlLmRhdGEsey4uLmUub3B0aW9ucyxfX2NkcDplLl9fY2RwfSk6InBhZ2V2aWV3Ij09PXQ/ZSYmKGUucm91dGUmJihnPWUucm91dGUpLGUucGF0aCYmKHk9ZS5wYXRoKSxiKHt3aXRoUmVmZXJyZXI6XyxfX2NkcDplLl9fY2RwfSksXz0hMSk6ImlkZW50aWZ5Ij09PXQ/bnVsbCE9ZSYmZS51c2VySWQmJlIoImlkZW50aWZ5IiwidXNlcklkIixlLnVzZXJJZCxlLnRyYWl0cyxlLl9fY2RwKToiZ3JvdXAiPT09dD9udWxsIT1lJiZlLmdyb3VwSWQmJlIoImdyb3VwIiwiZ3JvdXBJZCIsZS5ncm91cElkLGUudHJhaXRzLGUuX19jZHApOiJyZXNldCIhPT10fHxvKCksImVuYWJsZUNvb2tpZSI9PT10JiZPKCl9LG51bGw9PSh0PXdpbmRvdy52YXEpfHx0LmZvckVhY2goKFt0LGVdKT0+e3dpbmRvdy52YSh0LGUpfSl9OygoKT0+e2lmKHdpbmRvdy52YWl8fCh3aW5kb3cudmFpPSEwLEwoKSxzLmRpc2FibGVBdXRvVHJhY2spKXJldHVybjtiKHt3aXRoUmVmZXJyZXI6ITB9KTtsZXQgdD1oaXN0b3J5LnB1c2hTdGF0ZS5iaW5kKGhpc3RvcnkpO2hpc3RvcnkucHVzaFN0YXRlPWZ1bmN0aW9uKC4uLmUpe3QoLi4uZSk7dHJ5e1QoZVsyXSksQT1uKCl9Y2F0Y2gocil7fX0sd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInBvcHN0YXRlIixmdW5jdGlvbigpe1QobigpKSxBPW4oKX0pfSkoKX0oKX0pKCl9KSgpOw=="></script>
+</body>
+</html>

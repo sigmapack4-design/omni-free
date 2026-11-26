@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js-anim');</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Free Online Calculators - GPA, Attendance, Mortgage &amp; More | Omni Free</title>
+<meta name="description" content="Free online calculators and study tools: GPA calculator, attendance calculator, final grade calculator, age calculator, mortgage calculator, compound interest, percentage calculator, unit converter and more. 100% free, no sign-up, everything runs instantly in your browser.">
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/calculators.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Omni Free">
+<meta property="og:title" content="Free Online Calculators - GPA, Attendance, Mortgage & More | Omni Free">
+<meta property="og:description" content="15 free calculators and study tools - GPA, attendance, final grade, mortgage, compound interest, unit converter and more. No sign-up, no uploads, instant results.">
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/calculators.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Online Calculators - GPA, Attendance, Mortgage & More | Omni Free">
+<meta name="twitter:description" content="15 free calculators and study tools. 100% free, no sign-up, works instantly in your browser.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"Omni Free","url":"https://sigmapack4-design.github.io/omni-free/","potentialAction":{"@type":"SearchAction","target":"https://sigmapack4-design.github.io/omni-free/calculators.html?q={query}","query-input":"required name=query"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are these calculators really free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every calculator and study tool on this page is completely free, with no sign-up, no account and no usage limits. Open a tool, enter your numbers and get your result instantly."}},
+{"@type":"Question","name":"Is my data stored or sent to a server?","acceptedAnswer":{"@type":"Answer","text":"No. All calculations run 100% in your browser using JavaScript. Your grades, dates, lists and financial figures never leave your device, and nothing is uploaded, stored or tracked."}},
+{"@type":"Question","name":"How does the GPA calculator work?","acceptedAnswer":{"@type":"Answer","text":"Add each course with its credit hours and grade. The weighted GPA multiplies each grade point by its credits, which is how most colleges calculate GPA, while the unweighted GPA is the simple average of grade points. Both use the standard 4.0 scale."}},
+{"@type":"Question","name":"Can I use the mortgage and loan calculators for any currency?","acceptedAnswer":{"@type":"Answer","text":"Yes. The math does not depend on a currency, so you can enter amounts in dollars, rupees, pounds or any other currency. Results are shown with a $ symbol by convention, but the numbers apply to whatever currency you entered."}},
+{"@type":"Question","name":"Do these tools work on mobile phones?","acceptedAnswer":{"@type":"Answer","text":"Yes. The page and every tool are fully responsive and work on phones, tablets and computers. Only the Printable Paper Generator needs an internet connection when it runs, because it loads a small PDF library on demand."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+--navy:#0F172A;--blue:#2563EB;--blue2:#0EA5E9;--orange:#F97316;--orange2:#EA580C;
+--bg:#F8FAFC;--card:#FFFFFF;--ink:#0F172A;--mut:#5B6B82;--line:#E2E8F0;--soft:#EFF6FF;
+--field:#FFFFFF;--resbg:#F0F7FF;--shadow:0 1px 2px rgba(15,23,42,.05),0 10px 30px -14px rgba(15,23,42,.18);
+--hbg:rgba(248,250,252,.85);
+}
+[data-theme="dark"]{
+--bg:#0B1220;--card:#111C30;--ink:#E6EDF7;--mut:#93A4BC;--line:#1E293B;
+--soft:#152540;--field:#0D1830;--resbg:#0D1B33;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 30px -14px rgba(0,0,0,.6);
+--hbg:rgba(11,18,32,.85);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.2;margin:0}
+a{color:var(--blue);text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+/* header */
+header{position:sticky;top:0;z-index:60;background:var(--hbg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:18px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Plus Jakarta Sans";font-weight:800;font-size:21px;color:var(--ink)}
+.logo .mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--blue2));display:flex;align-items:center;justify-content:center;color:#fff;flex:none}
+.logo b{color:var(--blue)}
+nav.main{display:flex;gap:4px;margin-left:12px}
+nav.main a{color:var(--mut);font-weight:500;font-size:15px;padding:8px 13px;border-radius:9px;transition:color .3s ease,background .3s ease}
+nav.main a:hover{color:var(--ink);background:var(--soft)}
+nav.main a.on{color:var(--blue);background:var(--soft);font-weight:600}
+.hright{margin-left:auto;display:flex;align-items:center;gap:8px}
+.iconbtn{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:flex;align-items:center;justify-content:center;transition:border-color .3s ease,color .3s ease,background .3s ease}
+.iconbtn:hover{border-color:var(--blue)}
+#menuBtn{display:none}
+.sun{display:none}[data-theme="dark"] .sun{display:block}[data-theme="dark"] .moon{display:none}
+.mnav{display:none;border-top:1px solid var(--line);padding:10px 20px 14px}
+.mnav.open{display:block}
+.mnav a{display:block;padding:10px 6px;color:var(--ink);font-weight:500;border-bottom:1px solid var(--line)}
+.mnav a:last-child{border-bottom:0}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#EAF3FE 0%,var(--bg) 100%)}
+[data-theme="dark"] .hero{background:linear-gradient(180deg,#0E1B33 0%,var(--bg) 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 260px at 85% -40px,rgba(37,99,235,.20),transparent 65%),radial-gradient(500px 240px at 8% -30px,rgba(14,165,233,.16),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;padding:52px 20px 40px;text-align:center}
+.hero h1{font-size:clamp(28px,4.6vw,44px);font-weight:800;letter-spacing:-.5px;max-width:820px;margin:0 auto}
+.hero h1 .hl{color:var(--blue)}
+.hero p{color:var(--mut);font-size:17px;max-width:640px;margin:16px auto 0}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.chip{font-size:13px;font-weight:600;color:var(--blue);background:var(--soft);border:1px solid var(--line);padding:6px 13px;border-radius:999px}
+.searchbar{max-width:560px;margin:26px auto 4px;position:relative}
+.searchbar svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--mut)}
+.searchbar input{width:100%;padding:15px 18px 15px 46px;font-size:16px;font-family:inherit;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);box-shadow:var(--shadow);outline:none}
+.searchbar input:focus{border-color:var(--blue)}
+/* grid */
+section.tools{padding:34px 0 6px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin:22px 0 16px}
+.sec-head h2{font-size:24px;font-weight:800}
+.sec-head span{color:var(--mut);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:18px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;text-align:left;width:100%;color:var(--ink);box-shadow:0 1px 2px rgba(15,23,42,.04);transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease;display:flex;flex-direction:column;gap:0}
+.tcard:hover,.tcard:active{transform:translateY(-6px);box-shadow:0 18px 34px -14px rgba(15,23,42,.28);border-color:var(--blue)}
+.tcard .ic{width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,var(--soft),#DBEAFE);color:var(--blue);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+[data-theme="dark"] .tcard .ic{background:linear-gradient(135deg,#152540,#1E3A5F)}
+.tcard h3{font-size:17px;font-weight:700;margin-bottom:6px}
+.tcard p{color:var(--mut);font-size:14px;margin:0;flex:1}
+.tcard .go{margin-top:14px;font-weight:600;font-size:14px;color:var(--orange)}
+.noresults{display:none;text-align:center;color:var(--mut);padding:26px 0 8px}
+/* scroll reveals - hidden states apply only when JS runs (html.js-anim) */
+html.js-anim [data-reveal]{opacity:0;transform:translateY(56px) scale(.97);transition:opacity .95s cubic-bezier(.22,.61,.36,1),transform .95s cubic-bezier(.22,.61,.36,1)}
+html.js-anim [data-reveal="left"]{transform:translateX(-70px) scale(.97)}
+html.js-anim [data-reveal="right"]{transform:translateX(70px) scale(.97)}
+html.js-anim [data-reveal="up"]{transform:translateY(56px) scale(.97)}
+html.js-anim [data-reveal].in{opacity:1;transform:none}
+/* back to top */
+#toTop{position:fixed;right:20px;bottom:20px;z-index:70;width:48px;height:48px;border-radius:50%;border:0;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px -10px rgba(37,99,235,.55);transition:background .3s ease}
+#toTop:hover{background:#1D4ED8}
+/* seo + faq */
+.seo{padding:44px 0 8px}
+.seo .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
+.seo h2{font-size:24px;font-weight:800;margin-bottom:14px}
+.seo p{color:var(--mut);margin:0 0 13px;font-size:15.5px}
+.seo p strong{color:var(--ink)}
+.faq{padding:26px 0 54px}
+.faq h2{font-size:24px;font-weight:800;margin-bottom:16px;text-align:center}
+.faq .item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.faq button.q{width:100%;background:none;border:0;text-align:left;padding:17px 20px;font-size:16px;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq .chev{transition:transform .3s;color:var(--blue);flex:none}
+.faq .item.open .chev{transform:rotate(180deg)}
+.faq .a{display:none;padding:0 20px 18px;color:var(--mut);font-size:15px}
+.faq .item.open .a{display:block}
+/* workspace */
+#workspace{display:none;padding:30px 0 60px}
+#workspace.show{display:block}
+.backbtn{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:14.5px;padding:9px 16px;border-radius:11px;margin-bottom:18px;transition:border-color .3s ease,color .3s ease}
+.backbtn:hover{border-color:var(--blue);color:var(--blue)}
+.wscard{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:28px}
+.wscard h2{font-size:25px;font-weight:800}
+.wscard .wdesc{color:var(--mut);margin:8px 0 22px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld.full{grid-column:1/-1}
+.fld label{font-size:13.5px;font-weight:600;color:var(--ink)}
+.fld input,.fld select,.fld textarea{padding:11px 13px;font-size:15px;font-family:inherit;border:1.5px solid var(--line);border-radius:11px;background:var(--field);color:var(--ink);outline:none;width:100%}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--blue)}
+.fld textarea{resize:vertical;min-height:110px}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{border:0;border-radius:12px;padding:13px 24px;font-size:15.5px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--orange),var(--orange2));box-shadow:0 8px 20px -8px rgba(249,115,22,.55);transition:transform .3s ease,box-shadow .3s ease,background .3s ease,border-color .3s ease,color .3s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -8px rgba(249,115,22,.6)}
+.btn.blue{background:linear-gradient(135deg,var(--blue),#1D4ED8);box-shadow:0 8px 20px -8px rgba(37,99,235,.55)}
+.btn.ghost{background:var(--card);color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue)}
+.btn.small{padding:9px 16px;font-size:14px}
+.result{margin-top:22px;background:var(--resbg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.result h4{margin:0 0 12px;font-family:"Plus Jakarta Sans";font-size:15px;color:var(--blue)}
+.rline{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.rline:last-child{border-bottom:0}
+.rline span{color:var(--mut)}
+.rline strong{font-weight:700;text-align:right}
+.rline.big strong{font-size:20px;color:var(--blue)}
+.note{font-size:13.5px;color:var(--mut);margin-top:12px}
+.err{color:#DC2626;font-weight:600;margin:0}
+.cite{margin-bottom:16px}
+.cite:last-child{margin-bottom:0}
+.cite .ct{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.cite .ct b{font-size:14px;color:var(--blue)}
+.cite pre{white-space:pre-wrap;word-break:break-word;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:Inter,sans-serif;font-size:14.5px;margin:0}
+.copybtn{background:var(--soft);border:1px solid var(--line);color:var(--blue);font-weight:600;font-size:12.5px;padding:5px 11px;border-radius:8px;transition:border-color .3s ease,color .3s ease,background .3s ease}
+.tblwrap{overflow-x:auto;max-height:420px;overflow-y:auto;border:1px solid var(--line);border-radius:12px;margin-top:6px}
+table.data{border-collapse:collapse;width:100%;font-size:13.5px}
+table.data th{position:sticky;top:0;background:var(--blue);color:#fff;text-align:right;padding:9px 11px;font-weight:600;white-space:nowrap}
+table.data th:first-child{text-align:left}
+table.data td{padding:7px 11px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+table.data td:first-child{text-align:left}
+table.tt{border-collapse:collapse;width:100%;font-size:13.5px}
+table.tt th{background:var(--blue);color:#fff;padding:9px 6px;font-size:13px}
+table.tt td{border:1px solid var(--line);padding:4px;min-width:74px;background:var(--field)}
+table.tt td[contenteditable]{outline:none;min-height:32px}
+table.tt td[contenteditable]:focus{background:var(--soft)}
+table.tt td.time{font-weight:600;text-align:center;background:var(--soft);min-width:64px}
+.ttwrap{overflow-x:auto}
+.rows .crow{display:grid;grid-template-columns:1fr 110px 130px 38px;gap:9px;margin-bottom:9px}
+.rows .crow input,.rows .crow select{padding:10px 11px;font-size:14.5px;border:1.5px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink);width:100%;font-family:inherit;outline:none}
+.rows .crow input:focus,.rows .crow select:focus{border-color:var(--blue)}
+.delbtn{border:1.5px solid var(--line);background:var(--card);color:#DC2626;border-radius:10px;font-size:16px;line-height:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:11px;margin-top:16px}
+.stat{background:var(--resbg);border:1px solid var(--line);border-radius:12px;padding:13px;text-align:center}
+.stat b{display:block;font-size:21px;font-family:"Plus Jakarta Sans";color:var(--blue)}
+.stat span{font-size:12.5px;color:var(--mut)}
+.fcstage{perspective:1100px;margin-top:6px}
+.fcard{position:relative;height:210px;cursor:pointer;transform-style:preserve-3d;transition:transform .55s}
+.fcard.flip{transform:rotateY(180deg)}
+.fcface{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px;text-align:center;border:1.5px solid var(--line)}
+.fcface.front{background:linear-gradient(135deg,var(--blue),#1D4ED8);color:#fff}
+.fcface.back{background:var(--card);color:var(--ink);transform:rotateY(180deg)}
+.fcface .tag{font-size:11.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;opacity:.75;margin-bottom:8px}
+.fcface .txt{font-size:20px;font-weight:600;font-family:"Plus Jakarta Sans";overflow:auto;max-height:130px}
+.fcnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;flex-wrap:wrap}
+.teambox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:11px}
+.teambox b{color:var(--blue);font-family:"Plus Jakarta Sans"}
+.teambox p{margin:5px 0 0;color:var(--mut);font-size:14.5px}
+/* ad slots - quiet, fixed-position placements only */
+.ad-slot{max-width:728px;margin:26px auto 0;text-align:center}
+.ad-slot .adlabel{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:7px}
+.ad-slot .adframe{width:100%;overflow:hidden;display:flex;justify-content:center}
+.ad-slot.native{max-width:760px;margin:0 auto;padding:0 20px 34px}
+/* footer */
+footer{background:var(--navy);color:#CBD5E1;margin-top:10px}
+[data-theme="dark"] footer{background:#070D18}
+footer .wrap{padding:44px 20px 30px}
+.fgrid2{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-family:"Plus Jakarta Sans";font-size:16px;margin:0 0 13px}
+footer a{color:#CBD5E1;display:block;padding:4px 0;font-size:14.5px;transition:color .3s ease}
+footer a:hover{color:#fff}
+footer .about{font-size:14.5px;max-width:340px}
+.fbottom{border-top:1px solid #1E293B;margin-top:32px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px}
+@media(max-width:860px){nav.main{display:none}#menuBtn{display:flex}}
+@media(max-width:640px){
+.fgrid{grid-template-columns:1fr}
+.fgrid2{grid-template-columns:1fr}
+.wscard{padding:20px}
+.rows .crow{grid-template-columns:1fr 84px 108px 34px}
+.hero .wrap{padding:40px 20px 30px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}html.js-anim [data-reveal]{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="index.html" aria-label="Omni Free home">
+      <span class="mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="12" x2="8.01" y2="12"/><line x1="12" y1="12" x2="12.01" y2="12"/><line x1="16" y1="12" x2="16.01" y2="12"/><line x1="8" y1="16" x2="8.01" y2="16"/><line x1="12" y1="16" x2="12.01" y2="16"/><line x1="16" y1="16" x2="16.01" y2="16"/></svg></span>
+      <span>Omni&nbsp;<b>Free</b></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html">All Tools</a>
+      <a href="image-tools.html">Image Tools</a>
+      <a href="dev-tools.html">Dev Tools</a>
+      <a href="office-tools.html">Office Tools</a>
+      <a href="calculators.html" class="on">Calculators</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <div class="hright">
+      <button class="iconbtn" id="themeBtn" aria-label="Toggle dark or light theme">
+        <svg class="moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="iconbtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile">
+    <a href="index.html">All Tools</a>
+    <a href="image-tools.html">Image Tools</a>
+    <a href="dev-tools.html">Dev Tools</a>
+    <a href="office-tools.html">Office Tools</a>
+    <a href="calculators.html">Calculators</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <div class="wrap">
+      <h1 data-reveal="up">Free Online Calculators &amp; Study Tools - <span class="hl">100% Free, No Sign-Up</span></h1>
+      <p data-reveal="up">GPA, attendance, final grades, mortgages, compound interest and more - 15 calculators that run instantly in your browser. Nothing is uploaded, nothing is stored.</p>
+      <div class="chips" data-reveal="up"><span class="chip">15 free tools</span><span class="chip">No sign-up</span><span class="chip">100% private - runs in your browser</span><span class="chip">Works on any device</span></div>
+      <div class="searchbar" data-reveal="up">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="search" id="search" placeholder="Search calculators… try GPA, attendance, mortgage" aria-label="Search calculators">
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="ad-slot">
+      <span class="adlabel">Advertisement</span>
+      <div class="adframe">
+        <script>
+          atOptions = {
+            'key' : '9ee96de8e55041f231cac352b040f41d',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script src="https://www.highrevenueformat.com/9ee96de8e55041f231cac352b040f41d/invoke.js"></script>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="tools" id="sec-edu">
+      <div class="sec-head" data-reveal="up"><h2>Education &amp; Study</h2><span>10 tools for students and teachers</span></div>
+      <div class="grid" id="grid-edu"></div>
+    </section>
+    <section class="tools" id="sec-fin">
+      <div class="sec-head" data-reveal="up"><h2>Finance</h2><span>5 tools for money decisions</span></div>
+      <div class="grid" id="grid-fin"></div>
+    </section>
+    <p class="noresults" id="noresults">No calculator matches your search. Try “GPA”, “loan”, “age” or “percent”.</p>
+  </div>
+
+  <section class="seo">
+    <div class="wrap">
+      <div class="box" data-reveal="up">
+        <h2>Free Calculators for Students, Teachers and Everyday Money Decisions</h2>
+        <p>Omni Free calculators are built for the questions people actually ask during a school term or a big purchase. The <strong>GPA Calculator</strong> works the way colleges do: add every course with its credit hours and grade, and it returns both the credit-weighted GPA and the simple unweighted average on the standard 4.0 scale, so you can see exactly how one heavy course moves your result. The <strong>Final Grade Calculator</strong> answers the end-of-semester question - given your current grade, the grade you want and how much the final exam is worth, it tells you the exact score you need, including when the target is already secured or mathematically out of reach. The <strong>Attendance Calculator</strong> is just as practical: enter classes held and attended to see your current percentage, how many classes in a row you must attend to reach 75% or 80%, and how many you can still afford to miss before dropping below those common thresholds.</p>
+        <p>Study tools go beyond numbers. The <strong>Essay Word Counter</strong> tracks words, characters, sentences and paragraphs as you type and estimates reading and speaking time, with a read-aloud button that uses your device's speech synthesis so you can hear your draft. The <strong>Citation Generator</strong> formats website, book and journal references in APA, MLA and Chicago styles. Teachers and class reps can use the <strong>Random Name Picker &amp; Team Maker</strong> for fair cold-calling and balanced groups, the <strong>Flashcard Maker</strong> for quick revision decks, the <strong>Weekly Timetable Maker</strong> for an editable schedule you can download, and the <strong>Printable Paper Generator</strong> for clean A4 graph, lined and dot-grid PDF pages. The <strong>Age Calculator</strong> rounds out the set with an exact years-months-days breakdown and total days lived.</p>
+        <p>On the finance side, the <strong>Mortgage Calculator</strong> breaks a home loan into monthly principal and interest, property tax, insurance, total payment and total interest over the full term. The <strong>Loan Amortization Schedule</strong> shows every single month of any loan - payment, principal, interest and remaining balance - and exports the whole table as a CSV file. The <strong>Compound Interest Calculator</strong> shows how savings grow with different compounding frequencies and monthly contributions, the <strong>Percentage Calculator</strong> handles percentages of numbers, increases, decreases and discounts, and the <strong>Unit Converter</strong> covers length, mass, temperature, data storage, speed and area. Every tool on this page runs entirely in your browser: no accounts, no uploads and no waiting.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2 data-reveal="up">Frequently Asked Questions</h2>
+      <div id="faqList"></div>
+    </div>
+  </section>
+</main>
+
+<section id="workspace">
+  <div class="wrap">
+    <button class="backbtn" id="backBtn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Back to all calculators</button>
+    <div class="wscard">
+      <h2 id="wsTitle"></h2>
+      <p class="wdesc" id="wsDesc"></p>
+      <div id="toolUI"></div>
+      <div class="result" id="wsResult" hidden></div>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot native">
+  <span class="adlabel">Advertisement</span>
+  <script async="async" data-cfasync="false" src="https://pl32197155.profitableratecpmnetwork.com/a34a7875cfad205972fc12fbc1377072/invoke.js"></script>
+  <div id="container-a34a7875cfad205972fc12fbc1377072"></div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid2">
+      <div>
+        <h4>Omni Free</h4>
+        <p class="about">Free online tools that run entirely in your browser - PDF tools, image tools, developer tools, office tools and calculators. No sign-up, no uploads, no cost.</p>
+      </div>
+      <div>
+        <h4>Tool Suites</h4>
+        <a href="index.html">All Tools</a>
+        <a href="image-tools.html">Image Tools</a>
+        <a href="dev-tools.html">Dev Tools</a>
+        <a href="office-tools.html">Office Tools</a>
+        <a href="calculators.html">Calculators</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div>
+        <h4>Popular Calculators</h4>
+        <a href="calculators.html" data-open="gpa">GPA Calculator</a>
+        <a href="calculators.html" data-open="attendance">Attendance Calculator</a>
+        <a href="calculators.html" data-open="mortgage">Mortgage Calculator</a>
+        <a href="calculators.html" data-open="compound">Compound Interest</a>
+        <a href="calculators.html" data-open="converter">Unit Converter</a>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 Omni Free. All tools are free to use.</span>
+      <span>Created by Yawar Rawi</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top" title="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+"use strict";
+/* ---------- shared helpers ---------- */
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function num(id){var v=parseFloat($(id).value);return isNaN(v)?null:v}
+function req(v,msg){if(v===null||v===""||(typeof v==="number"&&isNaN(v)))throw new Error(msg||"Please fill in all fields with valid numbers.");return v}
+function fmt(x,d){if(d===undefined)d=2;return Number(x).toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d})}
+function fmt0(x){return Number(x).toLocaleString("en-US",{maximumFractionDigits:0})}
+function fn(x){return Number(Number(x).toFixed(2)).toLocaleString("en-US")}
+function money(x){return "$"+fmt(x,2)}
+function lines(rows,note){var h="<h4>Result</h4>";rows.forEach(function(r){if(r[0]==="__note"){h+='<p class="note">'+esc(r[1])+"</p>";return}h+='<div class="rline'+(r[2]?" big":"")+'"><span>'+esc(r[0])+'</span><strong>'+esc(r[1])+'</strong></div>'});if(note)h+='<p class="note">'+esc(note)+"</p>";return h}
+function showRes(html){var b=$("wsResult");b.hidden=false;b.innerHTML=html}
+function showErr(e){showRes('<p class="err">'+esc(e.message||e)+"</p>")}
+function F(id,label,inner,full){return '<div class="fld'+(full?" full":"")+'"><label for="'+id+'">'+label+"</label>"+inner+"</div>"}
+function IN(id,type,val,extra){return '<input id="'+id+'" type="'+(type||"number")+'" '+(val!==undefined&&val!==""?'value="'+esc(val)+'" ':"")+(extra||"")+">"}
+function SEL(id,opts,sel){var h='<select id="'+id+'">';opts.forEach(function(o){h+='<option value="'+esc(o[0])+'"'+(String(o[0])===String(sel)?" selected":"")+">"+esc(o[1])+"</option>"});return h+"</select>"}
+function TA(id,val,ph){return '<textarea id="'+id+'" placeholder="'+esc(ph||"")+'">'+esc(val||"")+"</textarea>"}
+function download(name,content,type){var b=new Blob([content],{type:type||"text/plain"});var u=URL.createObjectURL(b);var a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},800)}
+
+/* ---------- generic engine: labelled inputs + compute + result lines ---------- */
+function runGeneric(tool){
+  var h='<div class="fgrid">';
+  tool.fields.forEach(function(f){
+    var inner;
+    if(f.type==="select")inner=SEL("in-"+f.id,f.options,f.def);
+    else if(f.type==="textarea")inner=TA("in-"+f.id,f.def,f.ph);
+    else inner=IN("in-"+f.id,f.type||"number",f.def,f.extra||'step="any"');
+    h+=F("in-"+f.id,f.label,inner,f.full);
+  });
+  h+='</div><div class="btnrow"><button class="btn" id="calcBtn">Calculate</button></div>';
+  $("toolUI").innerHTML=h;
+  $("calcBtn").onclick=function(){
+    try{
+      var v={};
+      tool.fields.forEach(function(f){var el=$("in-"+f.id);v[f.id]=(f.type==="number"||!f.type)?parseFloat(el.value):el.value;if(f.type==="number"&&isNaN(v[f.id]))v[f.id]=null});
+      showRes(lines(tool.run(v),tool.note));
+    }catch(e){showErr(e)}
+  };
+}
+
+/* ---------- tool metadata ---------- */
+var IC={
+gpa:'<path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11.4V16c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.6"/><path d="M22 9v5"/>',
+final:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
+attendance:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M9 16l2 2 4-4"/>',
+age:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/><circle cx="8.5" cy="15" r="1" fill="currentColor"/><circle cx="12" cy="15" r="1" fill="currentColor"/><circle cx="15.5" cy="15" r="1" fill="currentColor"/>',
+words:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>',
+citation:'<path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/>',
+picker:'<path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>',
+paper:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/>',
+timetable:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M3 15.5h18M9.5 10v11M15 10v11"/>',
+flashcards:'<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>',
+mortgage:'<path d="M3 11l9-8 9 8"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/>',
+amort:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9.5 4v16"/>',
+compound:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+percent:'<path d="M19 5L5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/>',
+converter:'<path d="M17 3l4 4-4 4"/><path d="M21 7H8a5 5 0 0 0-5 5"/><path d="M7 21l-4-4 4-4"/><path d="M3 17h13a5 5 0 0 0 5-5"/>'};
+function icon(name){return '<svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+IC[name]+"</svg>"}
+
+var TOOLS=[
+{id:"gpa",cat:"edu",title:"GPA Calculator",desc:"Add your courses with credits and grades to get weighted and unweighted GPA on a 4.0 scale.",kw:"gpa grade point average college semester credits"},
+{id:"final",cat:"edu",title:"Final Grade Calculator",desc:"Find out exactly what score you need on your final exam to reach your target grade.",kw:"final exam grade needed score target"},
+{id:"attendance",cat:"edu",title:"Attendance Calculator",desc:"Check your attendance percentage, classes needed to reach 75% or 80%, and classes you can miss.",kw:"attendance bunk classes percentage 75 80"},
+{id:"age",cat:"edu",title:"Age Calculator",desc:"Your exact age in years, months and days, plus total days lived, from your date of birth.",kw:"age birthday date of birth years months days"},
+{id:"words",cat:"edu",title:"Essay Word Counter",desc:"Count words, characters, sentences and paragraphs with reading and speaking time - plus read-aloud.",kw:"word counter essay characters reading time text"},
+{id:"citation",cat:"edu",title:"Citation Generator",desc:"Create APA, MLA and Chicago citations for websites, books and journal articles in seconds.",kw:"citation apa mla chicago reference bibliography"},
+{id:"picker",cat:"edu",title:"Random Name Picker & Team Maker",desc:"Pick random names from a list or split a class or group into balanced random teams.",kw:"random name picker team maker group generator shuffle"},
+{id:"paper",cat:"edu",title:"Printable Paper Generator",desc:"Download printable A4 graph paper (5mm), lined paper and dot-grid paper as a clean PDF.",kw:"graph paper lined dot grid printable pdf a4"},
+{id:"timetable",cat:"edu",title:"Weekly Timetable Maker",desc:"Build your weekly class or study timetable in an editable grid and download it as a file.",kw:"timetable schedule weekly planner class routine"},
+{id:"flashcards",cat:"edu",title:"Flashcard Maker",desc:"Create front-and-back flashcards, flip through them on screen and revise anywhere.",kw:"flashcards study revision cards memorize"},
+{id:"mortgage",cat:"fin",title:"Mortgage Calculator",desc:"Monthly principal & interest, tax, insurance, total payment and total interest for any home loan.",kw:"mortgage home loan house emi monthly payment"},
+{id:"amort",cat:"fin",title:"Loan Amortization Schedule",desc:"See the full month-by-month payoff table for any loan and download it as a CSV file.",kw:"amortization loan schedule emi table csv payoff"},
+{id:"compound",cat:"fin",title:"Compound Interest Calculator",desc:"See how savings grow with compound interest, compounding frequency and monthly contributions.",kw:"compound interest savings growth investment returns"},
+{id:"percent",cat:"fin",title:"Percentage Calculator",desc:"Percentage of a number, percentage increase or decrease, and discounted prices in one place.",kw:"percentage percent discount increase decrease of number"},
+{id:"converter",cat:"fin",title:"Unit Converter",desc:"Convert length, mass, temperature, data storage, speed and area units instantly.",kw:"unit converter length kg temperature mb speed area convert"}
+];
+var BYID={};TOOLS.forEach(function(t){BYID[t.id]=t});
+
+/* ---------- generic tools ---------- */
+var GENERIC={
+final:{fields:[
+ {id:"cur",label:"Current grade (%)",def:"85"},
+ {id:"tgt",label:"Target grade (%)",def:"90"},
+ {id:"wgt",label:"Final exam weight (%)",def:"40"}],
+ run:function(v){var cur=req(v.cur),tgt=req(v.tgt),w=req(v.wgt);if(w<=0||w>100)throw new Error("Final exam weight must be between 1 and 100.");
+  var need=(tgt-cur*(1-w/100))/(w/100);var rows=[["Score needed on the final",fmt(Math.max(need,0),1)+"%",1]];
+  var note;if(need>100)note="That target is not reachable even with a perfect final - the maximum course grade possible is "+fmt(cur*(1-w/100)+100*(w/100),1)+"%.";
+  else if(need<=0)note="Good news: your target is already secured. You would keep it even with a 0 on the final.";
+  else note="Formula used: (target - current x (1 - weight)) / weight.";
+  return rows.concat([["__note",note]])}},
+attendance:{fields:[
+ {id:"held",label:"Total classes held so far",def:"40"},
+ {id:"att",label:"Classes you attended",def:"28"}],
+ run:function(v){var h=req(v.held),a=req(v.att);if(h<=0)throw new Error("Classes held must be at least 1.");if(a<0||a>h)throw new Error("Classes attended cannot be more than classes held.");
+  function need(t){if(a/h>=t)return 0;return Math.ceil((t*h-a)/(1-t)-1e-9)}
+  function miss(t){return Math.max(0,Math.floor(a/t-h+1e-9))}
+  return [["Current attendance",fmt(a/h*100,2)+"%",1],
+   ["Classes to attend in a row for 75%",fmt0(need(0.75))],
+   ["Classes to attend in a row for 80%",fmt0(need(0.80))],
+   ["Classes you can still miss (stay at 75%)",fmt0(miss(0.75))],
+   ["Classes you can still miss (stay at 80%)",fmt0(miss(0.80))]]}},
+age:{fields:[
+ {id:"dob",label:"Date of birth",type:"date",def:"2000-01-15"},
+ {id:"asof",label:"Age at date (defaults to today)",type:"date",def:""}],
+ run:function(v){if(!v.dob)throw new Error("Please pick your date of birth.");
+  var dob=new Date(v.dob+"T00:00:00");var asof=v.asof?new Date(v.asof+"T00:00:00"):new Date();asof.setHours(0,0,0,0);
+  if(dob>asof)throw new Error("Date of birth cannot be in the future.");
+  var y=asof.getFullYear()-dob.getFullYear(),m=asof.getMonth()-dob.getMonth(),d=asof.getDate()-dob.getDate();
+  if(d<0){m--;d+=new Date(asof.getFullYear(),asof.getMonth(),0).getDate()}
+  if(m<0){y--;m+=12}
+  var totalDays=Math.round((asof-dob)/86400000);
+  var nb=new Date(asof.getFullYear(),dob.getMonth(),dob.getDate());if(nb<asof)nb.setFullYear(nb.getFullYear()+1);
+  var until=Math.round((nb-asof)/86400000);
+  return [["Your age",y+" years, "+m+" months, "+d+" days",1],
+   ["Total days lived",fmt0(totalDays)],
+   ["Total weeks lived",fmt0(Math.floor(totalDays/7))],
+   ["Total months (approx.)",fmt0(y*12+m)],
+   ["Next birthday","In "+fmt0(until)+" day"+(until===1?"":"s")+" ("+nb.toDateString()+")"]]}},
+citation:{fields:[
+ {id:"type",label:"Source type",type:"select",options:[["website","Website"],["book","Book"],["journal","Journal article"]],def:"website"},
+ {id:"author",label:"Author (e.g. Smith, John)",type:"text",def:""},
+ {id:"title",label:"Title of page / book / article",type:"text",def:""},
+ {id:"source",label:"Website name / Publisher / Journal name",type:"text",def:""},
+ {id:"year",label:"Year published",type:"text",def:""},
+ {id:"vol",label:"Volume / issue (journal, optional)",type:"text",def:""},
+ {id:"pages",label:"Pages (journal, optional)",type:"text",def:""},
+ {id:"url",label:"URL or DOI (optional)",type:"text",def:"",full:true}],
+ run:function(v){var a=(v.author||"").trim(),t=(v.title||"").trim(),s=(v.source||"").trim(),y=(v.year||"n.d.").trim(),u=(v.url||"").trim();
+  if(!a||!t)throw new Error("Author and title are required to build a citation.");
+  var apa,mla,chi;
+  if(v.type==="book"){apa=a+". ("+y+"). "+t+". "+s+".";mla=a+". "+t+". "+s+", "+y+".";chi=a+". "+t+". "+s+", "+y+"."}
+  else if(v.type==="journal"){apa=a+". ("+y+"). "+t+". "+s+(v.vol?", "+v.vol:"")+(v.pages?", "+v.pages:"")+"."+(u?" "+u:"");mla=a+". \""+t+".\" "+s+(v.vol?", "+v.vol:"")+", "+y+(v.pages?", pp. "+v.pages:"")+".";chi=a+". \""+t+".\" "+s+" ("+y+")"+(v.pages?": "+v.pages:"")+"."+(u?" "+u:"")}
+  else{apa=a+". ("+y+"). "+t+". "+s+"."+(u?" "+u:"");mla=a+". \""+t+".\" "+s+", "+y+(u?", "+u:"")+".";chi=a+". \""+t+".\" "+s+". "+y+"."+(u?" "+u:"")}
+  return '<h4>Your citations</h4>'+[["APA 7th",apa],["MLA 9th",mla],["Chicago 17th",chi]].map(function(c){return '<div class="cite"><div class="ct"><b>'+c[0]+'</b><button class="copybtn" data-copy="'+esc(c[1])+'">Copy</button></div><pre>'+esc(c[1])+"</pre></div>"}).join("")}},
+mortgage:{fields:[
+ {id:"price",label:"Home price",def:"300000"},
+ {id:"down",label:"Down payment",def:"60000"},
+ {id:"rate",label:"Annual interest rate (%)",def:"6"},
+ {id:"term",label:"Loan term (years)",def:"30"},
+ {id:"tax",label:"Yearly property tax",def:"3600"},
+ {id:"ins",label:"Yearly home insurance",def:"1200"}],
+ run:function(v){var price=req(v.price),down=req(v.down),rate=req(v.rate),term=req(v.term),tax=v.tax||0,ins=v.ins||0;
+  var P=price-down;if(P<=0)throw new Error("Down payment must be less than the home price.");if(term<=0)throw new Error("Term must be at least 1 year.");
+  var r=rate/100/12,n=term*12;var pi=r>0?P*r/(1-Math.pow(1+r,-n)):P/n;
+  return [["Loan amount",money(P)],
+   ["Monthly principal & interest",money(pi),1],
+   ["Monthly property tax",money(tax/12)],
+   ["Monthly insurance",money(ins/12)],
+   ["Total monthly payment",money(pi+tax/12+ins/12),1],
+   ["Total interest over the loan",money(pi*n-P)],
+   ["Total cost of the loan",money(pi*n+down+tax*term+ins*term)]]}},
+compound:{fields:[
+ {id:"p",label:"Starting principal",def:"10000"},
+ {id:"rate",label:"Annual interest rate (%)",def:"7"},
+ {id:"yrs",label:"Years",def:"10"},
+ {id:"freq",label:"Compounded",type:"select",options:[[1,"Yearly"],[2,"Half-yearly"],[4,"Quarterly"],[12,"Monthly"],[365,"Daily"]],def:"12"},
+ {id:"pm",label:"Monthly contribution",def:"200"}],
+ run:function(v){var P=req(v.p),r=req(v.rate)/100,yrs=req(v.yrs),n=parseInt(v.freq,10),c=v.pm||0;
+  if(yrs<=0)throw new Error("Years must be at least 1.");
+  var mr=Math.pow(1+r/n,n/12)-1,bal=P,contrib=0,months=Math.round(yrs*12);
+  for(var i=0;i<months;i++){bal=bal*(1+mr)+c;contrib+=c}
+  var plain=P*Math.pow(1+r/n,n*yrs);
+  return [["Final balance",money(bal),1],
+   ["Interest earned",money(bal-P-contrib)],
+   ["Total contributions",money(contrib)],
+   ["Balance without monthly contributions",money(plain)]]}}
+};
+
+/* ---------- custom tools ---------- */
+var GRADES=[["4","A (4.0)"],["3.7","A- (3.7)"],["3.3","B+ (3.3)"],["3","B (3.0)"],["2.7","B- (2.7)"],["2.3","C+ (2.3)"],["2","C (2.0)"],["1.7","C- (1.7)"],["1.3","D+ (1.3)"],["1","D (1.0)"],["0","F (0.0)"]];
+var CUSTOM={
+gpa:function(){
+  var h='<div class="rows" id="crows"></div><div class="btnrow"><button class="btn ghost small" id="addRow">+ Add course</button><button class="btn" id="gpaCalc">Calculate GPA</button></div>';
+  $("toolUI").innerHTML=h;
+  function row(name,cr,gp){var d=document.createElement("div");d.className="crow";
+    d.innerHTML='<input type="text" placeholder="Course name (optional)" value="'+esc(name||"")+'"><input type="number" class="cr" placeholder="Credits" value="'+(cr||"")+'" min="0" step="any"><select class="gp">'+GRADES.map(function(g){return '<option value="'+g[0]+'"'+(String(g[0])===String(gp)?" selected":"")+">"+g[1]+"</option>"}).join("")+'</select><button class="delbtn" title="Remove course">&times;</button>';
+    d.querySelector(".delbtn").onclick=function(){d.remove()};$("crows").appendChild(d)}
+  row("Mathematics",3,"4");row("English",3,"3");row("Physics",4,"3.3");
+  $("addRow").onclick=function(){row("",3,"3")};
+  $("gpaCalc").onclick=function(){try{
+    var tc=0,tp=0,pts=[],n=0;
+    document.querySelectorAll("#crows .crow").forEach(function(d){var cr=parseFloat(d.querySelector(".cr").value),gp=parseFloat(d.querySelector(".gp").value);if(!isNaN(cr)&&cr>0){tc+=cr;tp+=cr*gp;pts.push(gp);n++}});
+    if(!n)throw new Error("Add at least one course with credits above 0.");
+    var w=tp/tc,u=pts.reduce(function(a,b){return a+b},0)/pts.length;
+    showRes(lines([["Weighted GPA (by credits)",fmt(w,2)+" / 4.00",1],["Unweighted GPA",fmt(u,2)+" / 4.00"],["Total credits counted",fmt0(tc)],["Courses counted",fmt0(n)]],"Weighted GPA counts heavier courses more - it is the figure most colleges use."));
+  }catch(e){showErr(e)}};
+},
+words:function(){
+  $("toolUI").innerHTML=F("wtext","Paste or type your essay / text",TA("wtext","","Start typing or paste your text here…"),true)+'<div class="stats" id="wstats"></div><div class="btnrow"><button class="btn" id="speakBtn">Read aloud</button><button class="btn ghost" id="stopBtn">Stop</button></div><p class="note">Reading time is estimated at 200 words per minute, speaking time at 130 words per minute. Read-aloud uses your device\u2019s built-in voice.</p>';
+  var stats=$("wstats");
+  function upd(){var t=$("wtext").value;
+    var words=t.trim()?t.trim().split(/\s+/).length:0;
+    var chars=t.length,charsNS=t.replace(/\s/g,"").length;
+    var sents=(t.match(/[.!?]+(\s|$)/g)||[]).length;if(t.trim()&&words&&!sents)sents=1;
+    var paras=t.trim()?t.split(/\n\s*\n/).filter(function(p){return p.trim()}).length:0;
+    var read=words/200,speak=words/130;
+    function time(m){if(!words)return "0 min";if(m<1)return Math.max(1,Math.round(m*60))+" sec";return fmt(m,1)+" min"}
+    stats.innerHTML=[["Words",fmt0(words)],["Characters",fmt0(chars)],["Characters (no spaces)",fmt0(charsNS)],["Sentences",fmt0(sents)],["Paragraphs",fmt0(paras)],["Reading time",time(read)],["Speaking time",time(speak)]].map(function(s){return '<div class="stat"><b>'+s[1]+"</b><span>"+s[0]+"</span></div>"}).join("")}
+  $("wtext").addEventListener("input",upd);upd();
+  $("speakBtn").onclick=function(){var t=$("wtext").value.trim();if(!t){showErr("Type or paste some text first.");return}try{window.speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.rate=1;window.speechSynthesis.speak(u);showRes('<p style="margin:0">Reading your text aloud. Press Stop any time.</p>')}catch(e){showErr("Speech synthesis is not available in this browser.")}};
+  $("stopBtn").onclick=function(){if(window.speechSynthesis)window.speechSynthesis.cancel()};
+},
+picker:function(){
+  $("toolUI").innerHTML=F("names","Names (one per line)",TA("names","Ali\nAyesha\nBilal\nFatima\nHassan\nMaryam\nOmar\nZainab","One name per line…"),true)+'<div class="fgrid">'+F("pickn","How many names to pick",IN("pickn","number",1,'min="1"'))+F("teamn","Number of teams",IN("teamn","number",2,'min="1"'))+'</div><div class="btnrow"><button class="btn" id="pickBtn">Pick random names</button><button class="btn blue" id="teamBtn">Make teams</button></div>';
+  function getNames(){var list=$("names").value.split(/\n+/).map(function(s){return s.trim()}).filter(Boolean);if(list.length<2)throw new Error("Enter at least 2 names, one per line.");return list}
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  $("pickBtn").onclick=function(){try{var list=getNames(),n=req(num("pickn"));if(n<1||n>list.length)throw new Error("Pick count must be between 1 and "+list.length+".");
+    var picked=shuffle(list.slice()).slice(0,n);
+    showRes('<h4>Randomly picked</h4>'+picked.map(function(p,i){return '<div class="rline"><span>#'+(i+1)+"</span><strong>"+esc(p)+"</strong></div>"}).join(""))}catch(e){showErr(e)}};
+  $("teamBtn").onclick=function(){try{var list=getNames(),k=req(num("teamn"));if(k<1||k>list.length)throw new Error("Number of teams must be between 1 and "+list.length+".");
+    var shuffled=shuffle(list.slice()),teams=[];for(var i=0;i<k;i++)teams.push([]);
+    shuffled.forEach(function(p,i){teams[i%k].push(p)});
+    showRes('<h4>'+k+" balanced teams</h4>"+teams.map(function(t,i){return '<div class="teambox"><b>Team '+(i+1)+"</b> ("+t.length+' members)<p>'+esc(t.join(", "))+"</p></div>"}).join(""))}catch(e){showErr(e)}};
+},
+paper:function(){
+  $("toolUI").innerHTML='<div class="fgrid">'+F("ptype","Paper type",SEL("ptype",[["graph","Graph paper - 5mm squares"],["lined","Lined paper"],["dots","Dot grid"]],"graph"))+F("ppages","Pages",IN("ppages","number",1,'min="1" max="20"'))+'</div><div class="btnrow"><button class="btn" id="pdfBtn">Generate &amp; download PDF</button></div><p class="note">Creates a print-ready A4 PDF (210 x 297mm). The small PDF library loads only when you press the button.</p>';
+  $("pdfBtn").onclick=async function(){try{
+    showRes('<p style="margin:0">Preparing your PDF…</p>');
+    if(!window.PDFLib){await new Promise(function(res,rej){var s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js";s.onload=res;s.onerror=function(){rej(new Error("Could not load the PDF library. Check your connection and try again."))};document.head.appendChild(s)})}
+    var type=$("ptype").value,pages=Math.min(20,Math.max(1,parseInt($("ppages").value,10)||1));
+    var doc=await window.PDFLib.PDFDocument.create();var rgb=window.PDFLib.rgb;
+    var W=595.28,H=841.89,M=36,step=14.173,light=rgb(0.78,0.84,0.90),dark=rgb(0.62,0.70,0.80),dot=rgb(0.58,0.65,0.74);
+    for(var p=0;p<pages;p++){var pg=doc.addPage([W,H]);var x,y,i;
+      if(type==="graph"){for(x=M,i=0;x<=W-M+0.5;x+=step,i++)pg.drawLine({start:{x:x,y:M},end:{x:x,y:H-M},thickness:i%5===0?0.7:0.4,color:i%5===0?dark:light});
+        for(y=M,i=0;y<=H-M+0.5;y+=step,i++)pg.drawLine({start:{x:M,y:y},end:{x:W-M,y:y},thickness:i%5===0?0.7:0.4,color:i%5===0?dark:light});}
+      else if(type==="lined"){for(y=H-84;y>=M;y-=28)pg.drawLine({start:{x:M,y:y},end:{x:W-M,y:y},thickness:0.7,color:dark});
+        pg.drawLine({start:{x:64,y:M},end:{x:64,y:H-M},thickness:0.8,color:rgb(0.94,0.55,0.55)});}
+      else{for(x=M;x<=W-M+0.5;x+=step)for(y=M;y<=H-M+0.5;y+=step)pg.drawCircle({x:x,y:y,size:1.1,color:dot});}}
+    var bytes=await doc.save();
+    download("omni-free-"+type+"-paper.pdf",bytes,"application/pdf");
+    showRes(lines([["PDF created",pages+" page"+(pages>1?"s":"")+" - A4 "+type,1]],"Your download should start automatically. Print at 100% scale for true 5mm squares."));
+  }catch(e){showErr(e)}};
+},
+timetable:function(){
+  var days=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  var h='<div class="ttwrap"><table class="tt" id="tt"><thead><tr><th>Time</th>'+days.map(function(d){return "<th>"+d+"</th>"}).join("")+"</tr></thead><tbody>";
+  for(var r=0;r<8;r++){h+='<tr><td class="time" contenteditable="true">'+(8+r)+':00</td>'+days.map(function(){return '<td contenteditable="true"></td>'}).join("")+"</tr>"}
+  h+='</tbody></table></div><div class="btnrow"><button class="btn ghost small" id="ttAdd">+ Add row</button><button class="btn ghost small" id="ttDel">Remove last row</button><button class="btn" id="ttDl">Download timetable</button></div><p class="note">Tap any cell and type your subject or activity. The download is a printable HTML file - open it in any browser and print or save it.</p>';
+  $("toolUI").innerHTML=h;
+  $("ttAdd").onclick=function(){var tb=$("tt").querySelector("tbody");var tr=document.createElement("tr");tr.innerHTML='<td class="time" contenteditable="true">16:00</td>'+days.map(function(){return '<td contenteditable="true"></td>'}).join("");tb.appendChild(tr)};
+  $("ttDel").onclick=function(){var tb=$("tt").querySelector("tbody");if(tb.rows.length>1)tb.deleteRow(-1)};
+  $("ttDl").onclick=function(){
+    var rows="";$("tt").querySelectorAll("tr").forEach(function(tr){rows+="<tr>"+Array.prototype.map.call(tr.cells,function(c){var tag=tr.parentNode.tagName==="THEAD"?"th":"td";return "<"+tag+">"+esc(c.textContent.trim())+"</"+tag+">"}).join("")+"</tr>"});
+    var doc='<!doctype html><html><head><meta charset="utf-8"><title>Weekly Timetable - Omni Free</title><style>body{font-family:Arial,sans-serif;margin:32px;color:#0F172A}.tt{font-size:22px;font-weight:bold;margin-bottom:14px}table{border-collapse:collapse;width:100%}th{background:#2563EB;color:#fff;padding:9px}td,th{border:1px solid #94A3B8;padding:9px;min-width:80px}td:first-child{font-weight:bold;background:#EFF6FF;text-align:center}</style></head><body><div class="tt">Weekly Timetable</div><table>'+rows+"</table><p style='color:#64748B;font-size:12px'>Made with Omni Free - omni-free calculators</p></body></html>";
+    download("weekly-timetable.html",doc,"text/html");
+    showRes('<p style="margin:0">Your timetable file has been downloaded. Open it in a browser to view or print it.</p>')};
+},
+flashcards:function(){
+  var cards=[],idx=0;
+  var h='<div class="fgrid">'+F("fcf","Front (question / term)",IN("fcf","text","","placeholder=\"e.g. Capital of France\""))+F("fcb","Back (answer)",IN("fcb","text","","placeholder=\"e.g. Paris\""))+'</div><div class="btnrow"><button class="btn blue small" id="fcAdd">Add card</button><button class="btn ghost small" id="fcShuffle">Shuffle deck</button></div><div class="fcstage"><div class="fcard" id="fcard"><div class="fcface front"><div class="tag">Question - tap to flip</div><div class="txt" id="fcFront"></div></div><div class="fcface back"><div class="tag">Answer - tap to flip back</div><div class="txt" id="fcBack"></div></div></div></div><div class="fcnav"><button class="btn ghost small" id="fcPrev">&larr; Previous</button><span id="fcCount" style="font-weight:600;color:var(--mut)"></span><button class="btn ghost small" id="fcDel">Delete card</button><button class="btn ghost small" id="fcNext">Next &rarr;</button></div>';
+  $("toolUI").innerHTML=h;
+  cards=[{f:"What is the capital of France?",b:"Paris"},{f:"What is 12 x 8?",b:"96"},{f:"Chemical symbol for gold?",b:"Au"}];
+  function render(){$("fcFront").textContent=cards.length?cards[idx].f:"No cards yet - add one above.";$("fcBack").textContent=cards.length?cards[idx].b:"";$("fcCount").textContent=cards.length?("Card "+(idx+1)+" of "+cards.length):"0 cards";$("fcard").classList.remove("flip")}
+  $("fcard").onclick=function(){if(cards.length)$("fcard").classList.toggle("flip")};
+  $("fcAdd").onclick=function(){var f=$("fcf").value.trim(),b=$("fcb").value.trim();if(!f||!b){showErr("Fill in both the front and the back of the card.");return}cards.push({f:f,b:b});idx=cards.length-1;$("fcf").value="";$("fcb").value="";render();showRes('<p style="margin:0">Card added. Your deck now has '+cards.length+" cards.</p>")};
+  $("fcPrev").onclick=function(){if(cards.length){idx=(idx-1+cards.length)%cards.length;render()}};
+  $("fcNext").onclick=function(){if(cards.length){idx=(idx+1)%cards.length;render()}};
+  $("fcDel").onclick=function(){if(!cards.length)return;cards.splice(idx,1);if(idx>=cards.length)idx=Math.max(0,cards.length-1);render()};
+  $("fcShuffle").onclick=function(){for(var i=cards.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=cards[i];cards[i]=cards[j];cards[j]=t}idx=0;render()};
+  render();
+},
+amort:function(){
+  $("toolUI").innerHTML='<div class="fgrid">'+F("ap","Loan amount",IN("ap","number",200000,'step="any"'))+F("ar","Annual interest rate (%)",IN("ar","number",6.5,'step="any"'))+F("ay","Term (years)",IN("ay","number",20,'step="any"'))+'</div><div class="btnrow"><button class="btn" id="amortBtn">Build schedule</button></div><div id="amortOut"></div>';
+  $("amortBtn").onclick=function(){try{var P=req(num("ap"),"Enter a loan amount."),rate=req(num("ar"),"Enter an interest rate."),yrs=req(num("ay"),"Enter the term in years.");
+    if(P<=0||yrs<=0)throw new Error("Amount and term must be above 0.");
+    var r=rate/100/12,n=Math.round(yrs*12),pay=r>0?P*r/(1-Math.pow(1+r,-n)):P/n;
+    var bal=P,csv="Month,Payment,Principal,Interest,Remaining Balance\n",rows="",totInt=0;
+    for(var i=1;i<=n;i++){var interest=bal*r,prin=pay-interest;if(i===n){prin=bal;pay=prin+interest}bal=Math.max(0,bal-prin);totInt+=interest;
+      rows+="<tr><td>"+i+"</td><td>"+fmt(pay)+"</td><td>"+fmt(prin)+"</td><td>"+fmt(interest)+"</td><td>"+fmt(bal)+"</td></tr>";
+      csv+=i+","+pay.toFixed(2)+","+prin.toFixed(2)+","+interest.toFixed(2)+","+bal.toFixed(2)+"\n"}
+    $("amortOut").innerHTML="";
+    showRes(lines([["Monthly payment",money(pay),1],["Total interest",money(totInt)],["Total repaid",money(P+totInt)],["Payments",fmt0(n)]])
+      +'<div class="btnrow"><button class="btn blue small" id="csvBtn">Download CSV</button></div><div class="tblwrap"><table class="data"><thead><tr><th>Month</th><th>Payment</th><th>Principal</th><th>Interest</th><th>Balance</th></tr></thead><tbody>'+rows+"</tbody></table></div>");
+    $("csvBtn").onclick=function(){download("amortization-schedule.csv",csv,"text/csv")};
+  }catch(e){showErr(e)}};
+},
+percent:function(){
+  $("toolUI").innerHTML=F("pmode","What do you want to calculate?",SEL("pmode",[["of","Percentage of a number"],["change","Percentage increase / decrease"],["discount","Discount price"]],"of"))
+   +'<div class="fgrid" id="pfields" style="margin-top:15px"></div><div class="btnrow"><button class="btn" id="pCalc">Calculate</button></div>';
+  var sets={of:[["pa","Percentage (%)","20"],["pb","Of number","150"]],
+    change:[["pa","From value","80"],["pb","To value","100"]],
+    discount:[["pa","Original price","200"],["pb","Discount (%)","25"]]};
+  function build(){var m=$("pmode").value;$("pfields").innerHTML=sets[m].map(function(f){return F(f[0],f[1],IN(f[0],"number",f[2],'step="any"'))}).join("")}
+  $("pmode").onchange=build;build();
+  $("pCalc").onclick=function(){try{var m=$("pmode").value,a=req(num("pa"),"Fill in both numbers."),b=req(num("pb"),"Fill in both numbers.");var rows;
+    if(m==="of"){rows=[["Result",fn(a/100*b),1],["In words",a+"% of "+fn(b)+" is "+fn(a/100*b)]]}
+    else if(m==="change"){if(a===0)throw new Error("The 'from' value cannot be 0.");var ch=(b-a)/Math.abs(a)*100;rows=[["Percentage change",(ch>=0?"+":"")+fmt(ch,2)+"%",1],["Change amount",fn(b-a)],["Direction",ch>0?"Increase":ch<0?"Decrease":"No change"]]}
+    else{if(b<0||b>100)throw new Error("Discount must be between 0 and 100.");rows=[["Price after discount",fn(a*(1-b/100)),1],["You save",fn(a*b/100)],["Original price",fn(a)]]}
+    showRes(lines(rows))}catch(e){showErr(e)}};
+},
+converter:function(){
+  var U={
+   length:{base:"meters",u:[["Millimetre",0.001],["Centimetre",0.01],["Metre",1],["Kilometre",1000],["Inch",0.0254],["Foot",0.3048],["Yard",0.9144],["Mile",1609.344]]},
+   mass:{base:"kilograms",u:[["Gram",0.001],["Kilogram",1],["Tonne",1000],["Ounce",0.0283495],["Pound",0.453592]]},
+   temperature:{base:"celsius",u:[["Celsius",null],["Fahrenheit",null],["Kelvin",null]]},
+   data:{base:"bytes",u:[["Byte",1],["Kilobyte (KB)",1000],["Megabyte (MB)",1e6],["Gigabyte (GB)",1e9],["Terabyte (TB)",1e12],["Kibibyte (KiB)",1024],["Mebibyte (MiB)",1048576],["Gibibyte (GiB)",1073741824]]},
+   speed:{base:"m/s",u:[["Metres per second",1],["Kilometres per hour",0.277778],["Miles per hour",0.44704],["Feet per second",0.3048],["Knot",0.514444]]},
+   area:{base:"square metres",u:[["Square centimetre",0.0001],["Square metre",1],["Hectare",10000],["Square kilometre",1e6],["Square foot",0.092903],["Acre",4046.856],["Square mile",2589988.11]]}};
+  $("toolUI").innerHTML=F("ucat","Category",SEL("ucat",[["length","Length"],["mass","Mass / weight"],["temperature","Temperature"],["data","Data storage"],["speed","Speed"],["area","Area"]],"length"))
+   +'<div class="fgrid" style="margin-top:15px">'+F("uval","Value",IN("uval","number",1,'step="any"'))+F("ufrom","From",'<select id="ufrom"></select>')+F("uto","To",'<select id="uto"></select>')+'</div><div class="btnrow"><button class="btn ghost small" id="uswap">Swap units</button><button class="btn" id="uCalc">Convert</button></div>';
+  function fillUnits(){var cat=U[$("ucat").value];var opts=cat.u.map(function(u){return[u[0],u[0]]});
+    $("ufrom").outerHTML=SEL("ufrom",opts,opts[0][0]);$("uto").outerHTML=SEL("uto",opts,opts[1]?opts[1][0]:opts[0][0])}
+  $("ucat").onchange=fillUnits;fillUnits();
+  $("uswap").onclick=function(){var a=$("ufrom").value;$("ufrom").value=$("uto").value;$("uto").value=a};
+  $("uCalc").onclick=function(){try{var v=req(num("uval"),"Enter a value to convert.");var cat=$("ucat").value,f=$("ufrom").value,t=$("uto").value;var res;
+    if(cat==="temperature"){var c=f==="Celsius"?v:f==="Fahrenheit"?(v-32)*5/9:v-273.15;res=t==="Celsius"?c:t==="Fahrenheit"?c*9/5+32:c+273.15}
+    else{var fu=U[cat].u.filter(function(u){return u[0]===f})[0][1],tu=U[cat].u.filter(function(u){return u[0]===t})[0][1];res=v*fu/tu}
+    showRes(lines([["Result",fmt(res,6)+" "+t,1],["Conversion",fmt(v)+" "+f+" = "+fmt(res,6)+" "+t]]))}catch(e){showErr(e)}};
+}
+};
+
+/* ---------- page wiring ---------- */
+function renderCards(){
+  TOOLS.forEach(function(t){
+    var b=document.createElement("button");b.className="tcard";b.dataset.search=(t.title+" "+t.desc+" "+t.kw).toLowerCase();
+    b.innerHTML='<span class="ic">'+icon(t.id)+"</span><h3>"+esc(t.title)+"</h3><p>"+esc(t.desc)+'</p><span class="go">Open tool &rarr;</span>';
+    b.onclick=function(){openTool(t.id)};
+    $("grid-"+t.cat).appendChild(b);
+  });
+}
+var FAQ=[["Are these calculators really free to use?","Yes. Every calculator and study tool on this page is completely free, with no sign-up, no account and no usage limits. Open a tool, enter your numbers and get your result instantly."],
+["Is my data stored or sent to a server?","No. All calculations run 100% in your browser using JavaScript. Your grades, dates, lists and financial figures never leave your device, and nothing is uploaded, stored or tracked."],
+["How does the GPA calculator work?","Add each course with its credit hours and grade. The weighted GPA multiplies each grade point by its credits - which is how most colleges calculate GPA - while the unweighted GPA is the simple average of grade points. Both use the standard 4.0 scale."],
+["Can I use the mortgage and loan calculators for any currency?","Yes. The math does not depend on a currency, so you can enter amounts in dollars, rupees, pounds or any other currency. Results are shown with a $ symbol by convention, but the numbers apply to whatever currency you entered."],
+["Do these tools work on mobile phones?","Yes. The page and every tool are fully responsive and work on phones, tablets and computers. Only the Printable Paper Generator needs an internet connection when it runs, because it loads a small PDF library on demand."]];
+function renderFaq(){
+  FAQ.forEach(function(f){
+    var d=document.createElement("div");d.className="item";
+    d.innerHTML='<button class="q" aria-expanded="false">'+esc(f[0])+'<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button><div class="a">'+esc(f[1])+"</div>";
+    d.querySelector(".q").onclick=function(){var open=d.classList.toggle("open");d.querySelector(".q").setAttribute("aria-expanded",open)};
+    $("faqList").appendChild(d);
+  });
+}
+function openTool(id){
+  var t=BYID[id];if(!t)return;
+  if(window.speechSynthesis)window.speechSynthesis.cancel();
+  $("home").style.display="none";$("workspace").classList.add("show");
+  $("wsTitle").textContent=t.title;$("wsDesc").textContent=t.desc;
+  $("toolUI").innerHTML="";var r=$("wsResult");r.hidden=true;r.innerHTML="";
+  if(GENERIC[id])runGeneric(Object.assign({fields:GENERIC[id].fields,run:GENERIC[id].run,note:GENERIC[id].note},t));
+  else CUSTOM[id]();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function closeTool(){
+  if(window.speechSynthesis)window.speechSynthesis.cancel();
+  $("workspace").classList.remove("show");$("home").style.display="";window.scrollTo({top:0});
+}
+$("backBtn").onclick=closeTool;
+document.querySelectorAll("[data-open]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();openTool(a.dataset.open)})});
+document.addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest(".copybtn"):null;if(!b)return;
+  var txt=b.getAttribute("data-copy");
+  function done(){var old=b.textContent;b.textContent="Copied!";setTimeout(function(){b.textContent=old},1400)}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(done,done);else done();
+});
+$("search").addEventListener("input",function(){
+  var q=this.value.trim().toLowerCase(),any=false;
+  document.querySelectorAll(".tcard").forEach(function(c){var hit=!q||c.dataset.search.indexOf(q)>-1;c.style.display=hit?"":"none";if(hit)any=true});
+  ["edu","fin"].forEach(function(cat){var vis=false;document.querySelectorAll("#grid-"+cat+" .tcard").forEach(function(c){if(c.style.display!=="none")vis=true});$("sec-"+cat).style.display=vis?"":"none"});
+  $("noresults").style.display=any?"none":"block";
+});
+$("themeBtn").onclick=function(){
+  var html=document.documentElement;
+  html.setAttribute("data-theme",html.getAttribute("data-theme")==="dark"?"light":"dark");
+};
+$("menuBtn").onclick=function(){var m=$("mnav");var open=m.classList.toggle("open");this.setAttribute("aria-expanded",open)};
+(function init(){
+  if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");
+  renderCards();renderFaq();
+  var q=new URLSearchParams(window.location.search).get("tool");if(q&&BYID[q])openTool(q);
+})();
+/* ---------- scroll reveals + back to top ---------- */
+(function(){
+  var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var els=Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
+  var toTop=$("toTop");
+  function reveal(el){
+    if(el.classList.contains("in"))return;
+    el.classList.add("in");
+    var d=parseFloat(el.style.transitionDelay)||0;
+    setTimeout(function(){el.removeAttribute("data-reveal");el.style.transitionDelay=""},1150+d*1000);
+  }
+  var ticking=false;
+  function check(){
+    ticking=false;
+    if(toTop)toTop.classList.toggle("show",window.scrollY>600);
+    if(reduced)return;
+    var limit=window.innerHeight*0.95;
+    els.forEach(function(el){
+      if(el.classList.contains("in"))return;
+      var r=el.getBoundingClientRect();
+      if(r.height&&r.top<limit)reveal(el);
+    });
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(check)}}
+  window.addEventListener("scroll",onScroll,{passive:true});
+  window.addEventListener("resize",onScroll);
+  if(reduced){els.forEach(function(el){el.removeAttribute("data-reveal")})}
+  else{
+    if("IntersectionObserver" in window){
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(en){if(en.isIntersecting){reveal(en.target);io.unobserve(en.target)}});
+      },{threshold:0.05});
+      els.forEach(function(el){io.observe(el)});
+    }
+    /* Position-aware safety net, anchored to DOM-ready rather than window load
+       so a slow or blocked webfont can never postpone it: sweep-check for 3s
+       and re-check on load. Every pass goes through check(), which reveals an
+       element ONLY when its bounding-rect top is above 95% of the viewport
+       height — below-fold elements stay hidden until they scroll into view. */
+    var sweeps=0;
+    var iv=setInterval(function(){check();if(++sweeps>=12||!document.querySelector("[data-reveal]:not(.in)"))clearInterval(iv)},250);
+    window.addEventListener("load",check);
+  }
+  check();
+  if(toTop)toTop.addEventListener("click",function(){window.scrollTo({top:0,behavior:reduced?"auto":"smooth"})});
+})();
+</script>
+
+<!--
+  Remaining ad units from the same network, loaded live as supplied.
+  They sit at the very end of the page so all content and tools load and
+  render first, and nothing is injected above or over the tools.
+-->
+<script defer src="data:application/javascript;base64,InVzZSBzdHJpY3QiOygoKT0+e3ZhciB0PSh0LGUpPT4oKT0+KHQmJihlPXQodD0wKSksZSksZT0odCxlKT0+KCk9PihlfHx0KChlPXtleHBvcnRzOnt9fSkuZXhwb3J0cyxlKSxlLmV4cG9ydHMpO2Z1bmN0aW9uIG4odCl7bGV0IGU9bG9jYXRpb24uaHJlZjtpZih0KXtsZXQgbj1uZXcgVVJMKGUpO2lmKG4ucGF0aG5hbWUhPT10KXJldHVybiBuLnBhdGhuYW1lPXQsbi5zZWFyY2g9IiIsbi5ocmVmfXJldHVybiBlfWZ1bmN0aW9uIHIoKXtyZXR1cm4hIShuYXZpZ2F0b3Iud2ViZHJpdmVyfHxuYXZpZ2F0b3IudXNlckFnZW50LmluY2x1ZGVzKCJIZWFkbGVzcyIpKX12YXIgaT10KCgpPT57fSk7ZnVuY3Rpb24gYSh0LGUsbil7bGV0IHI9bCgpLGk9cCh0KSxhPXJbdF0sbz1yW2ldLHU9YT09PWU/ey4uLm8sLi4ubn06bjtpZihhPT09ZSYmZihvLHUpKXJldHVybiExO2xldHtbaV06cywuLi5jfT1yO3JldHVybiBkKHsuLi5jLFt0XTplLC4uLk9iamVjdC5rZXlzKHUpLmxlbmd0aCYme1tpXTp1fX0pLCEwfWZ1bmN0aW9uIG8oKXtkKHt9KX1mdW5jdGlvbiB1KCl7bGV0e3VzZXJJZDp0LGdyb3VwSWQ6ZSx0cmFpdHM6bixncm91cFRyYWl0czpyfT1sKCksaT17Li4ubn07Zm9yKGxldFthLG9db2YgT2JqZWN0LmVudHJpZXMobnVsbCE9cj9yOnt9KSlpW2Bncm91cF8ke2F9YF09bztyZXR1cm57Li4udCYme3VzZXJJZDp0fSwuLi5lJiZ7Z3JvdXBJZDplfSwuLi5PYmplY3Qua2V5cyhpKS5sZW5ndGgmJntwcm9wczppfX19ZnVuY3Rpb24gbCgpe2lmKGcpcmV0dXJuIGg7dHJ5e2xldCB0PWxvY2FsU3RvcmFnZS5nZXRJdGVtKHYpO2g9dD9zKEpTT04ucGFyc2UodCkpOnt9fWNhdGNoKGUpe31yZXR1cm4gaH1mdW5jdGlvbiBkKHQpe2g9dDt0cnl7dC51c2VySWR8fHQuZ3JvdXBJZD9sb2NhbFN0b3JhZ2Uuc2V0SXRlbSh2LEpTT04uc3RyaW5naWZ5KHQpKTpsb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbSh2KSxnPSExfWNhdGNoKGUpe2c9ITB9fWZ1bmN0aW9uIHModCl7cmV0dXJuey4uLiJzdHJpbmciPT10eXBlb2YgdC51c2VySWQmJnt1c2VySWQ6dC51c2VySWQsLi4uYyh0LnRyYWl0cykmJnt0cmFpdHM6dC50cmFpdHN9fSwuLi4ic3RyaW5nIj09dHlwZW9mIHQuZ3JvdXBJZCYme2dyb3VwSWQ6dC5ncm91cElkLC4uLmModC5ncm91cFRyYWl0cykmJntncm91cFRyYWl0czp0Lmdyb3VwVHJhaXRzfX19fWZ1bmN0aW9uIGModCl7cmV0dXJuIm9iamVjdCI9PXR5cGVvZiB0JiZudWxsIT09dCYmIUFycmF5LmlzQXJyYXkodCl9ZnVuY3Rpb24gcCh0KXtyZXR1cm4idXNlcklkIj09PXQ/InRyYWl0cyI6Imdyb3VwVHJhaXRzIn1mdW5jdGlvbiBmKHQ9e30sZT17fSl7bGV0IG49T2JqZWN0LmtleXModCk7cmV0dXJuIG4ubGVuZ3RoPT09T2JqZWN0LmtleXMoZSkubGVuZ3RoJiZuLmV2ZXJ5KG49Pm4gaW4gZSYmdFtuXT09PWVbbl0pfXZhciB2LGgsZyx5PXQoKCk9Pnt2PSJfX3ZhX2F0dHJpYnV0aW9uIixoPXt9LGc9ITF9KTtlKCgpPT57aSgpLHkoKSxmdW5jdGlvbigpe3ZhciB0O2xldCBlPSIwLjEuMyIsaT10PT50LGw9ZG9jdW1lbnQsZD1sLmN1cnJlbnRTY3JpcHQ7aWYocigpKXJldHVybjtsZXQgcz1udWxsIT0odD1udWxsPT1kP3ZvaWQgMDpkLmRhdGFzZXQpP3Q6e30sYz13KHMsInZpZXciKSxwPXcocywiZXZlbnQiKSxmPXcocywic2Vzc2lvbiIpLHY9dyhzLCJpZGVudGlmeSIpLGg9dyhzLCJncm91cCIpLGc9bnVsbCx5PW51bGwsXz0hMDtmdW5jdGlvbiB3KHQsZSl7cmV0dXJuIHRbYCR7ZX1FbmRwb2ludGBdfHwoImVuZHBvaW50ImluIHQ/YCR7dC5lbmRwb2ludH0vJHtlfWA6YCR7bnVsbCE9ZCYmZC5zcmMuaW5jbHVkZXMoIi92YS8iKT8iL3ZhIjoiL192ZXJjZWwvaW5zaWdodHMifS8ke2V9YCl9YXN5bmMgZnVuY3Rpb24gSSh0KXtpZih0JiYhQXJyYXkuaXNBcnJheSh0KSlyZXR1cm57cDp0fTtsZXQgZT1sLnF1ZXJ5U2VsZWN0b3JBbGwoIltkYXRhLWZsYWctdmFsdWVzXSIpO2lmKCFkfHwhZS5sZW5ndGgpcmV0dXJuO2xldCBuPW5ldyBVUkwoZC5zcmMpLHI9bi5wYXRobmFtZS5zcGxpdCgiLyIpLGk9ci5wb3AoKTtyZXR1cm4gaSYmci5wdXNoKCJmbGFncyIsaSksbi5wYXRobmFtZT1yLmpvaW4oIi8iKSxpbXBvcnQobi5ocmVmKS50aGVuKG49Pm4uZ2F0aGVyKGUsdCkpfWFzeW5jIGZ1bmN0aW9uIG0odCxlKXt0cnl7YXdhaXQgZmV0Y2godCx7bWV0aG9kOiJQT1NUIixrZWVwYWxpdmU6ITAsaGVhZGVyczp7IkNvbnRlbnQtVHlwZSI6ImFwcGxpY2F0aW9uL2pzb24ifSxib2R5OkpTT04uc3RyaW5naWZ5KGUpfSl9Y2F0Y2gobil7fX1hc3luYyBmdW5jdGlvbiBrKHt0eXBlOnQsZGF0YTpyLG9wdGlvbnM6YX0pe3ZhciBvO2xldCBkPW4oeSksZj1udWxsPT1hP3ZvaWQgMDphLl9fY2RwLHY9bC5yZWZlcnJlcixoPWkoe3R5cGU6dCx1cmw6ZCxwYXlsb2FkOnIsLi4udm9pZCAwIT09ZiYme19fY2RwOmZ9fSk7aWYoITE9PT1ofHxudWxsPT09aClyZXR1cm47aCYmKGQ9aC51cmwscj1udWxsIT0obz1oLnBheWxvYWQpP286cixmPWguX19jZHApO2xldCBfPXYuaW5jbHVkZXMobG9jYXRpb24uaG9zdCksdz17bzpkLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9LC4uLm51bGwhPWEmJmEud2l0aFJlZmVycmVyJiYhXz97cjp2fTp7fSwuLi51KCksLi4uImV2ZW50Ij09PXQmJnImJntlbjpyLm5hbWUsZWQ6ci5kYXRhfSxmOmF3YWl0IEkobnVsbD09YT92b2lkIDA6YS5mbGFncykuY2F0Y2goKCk9Pnt9KSwuLi52b2lkIDAhPT1mJiZ7X19jZHA6Zn19O3JldHVybiBtKCJwYWdldmlldyI9PT10P2M6cCx3KX1hc3luYyBmdW5jdGlvbiBiKHQ9e30pe3JldHVybiBrKHt0eXBlOiJwYWdldmlldyIsb3B0aW9uczp7d2l0aFJlZmVycmVyOnQud2l0aFJlZmVycmVyLF9fY2RwOnQuX19jZHB9fSl9YXN5bmMgZnVuY3Rpb24gUyh0LGUsbil7cmV0dXJuIGsoe3R5cGU6ImV2ZW50IixkYXRhOntuYW1lOnQsZGF0YTplfSxvcHRpb25zOnt3aXRoUmVmZXJyZXI6ITAsZmxhZ3M6bnVsbD09bj92b2lkIDA6bi5mbGFncyxfX2NkcDpudWxsPT1uP3ZvaWQgMDpuLl9fY2RwfX0pfWFzeW5jIGZ1bmN0aW9uIFIodCxyLG8sbCxkKXt2YXIgYyxwO2xldCBmPXt0eXBlOiJldmVudCIsdXJsOm4oeSkscGF5bG9hZDp7bmFtZTp0LGRhdGE6ey4uLmwsW3JdOm99fSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19LF89aShmKTtpZighMT09PV98fG51bGw9PT1fKXJldHVybjtsZXQgdz1ffHxmO2Q9dy5fX2NkcDtsZXR7W3JdOkksLi4ua309bnVsbCE9KHA9bnVsbD09KGM9dy5wYXlsb2FkKT92b2lkIDA6Yy5kYXRhKT9wOnt9O2lmKCJzdHJpbmciIT10eXBlb2YgSXx8IUl8fCFhKHIsSSxrKSYmdm9pZCAwPT09ZClyZXR1cm47bGV0IGI9ey4uLntvOncudXJsLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9fSwuLi51KCksZW46dCwuLi5PYmplY3Qua2V5cyhrKS5sZW5ndGgmJntlZDprfSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19O3JldHVybiBtKCJpZGVudGlmeSI9PT10P3Y6aCxiKX1hc3luYyBmdW5jdGlvbiBPKCl7YXdhaXQgZmV0Y2goZix7bWV0aG9kOiJHRVQiLGtlZXBhbGl2ZTohMH0pLmNhdGNoKCgpPT57fSl9ZnVuY3Rpb24gaih0KXtyZXR1cm4gdC5wYXRobmFtZT09PW5ldyBVUkwoQSkucGF0aG5hbWV9ZnVuY3Rpb24gVCh0KXtsZXQgZT10PyJzdHJpbmciPT10eXBlb2YgdD9uZXcgVVJMKHQsbG9jYXRpb24ub3JpZ2luKTpuZXcgVVJMKHQuaHJlZik6bnVsbDshZXx8aihlKXx8ZS5oYXNoJiZqKGUpfHxiKCl9bGV0IEE9bigpLEw9KCk9Pnt2YXIgdDt3aW5kb3cudmE9ZnVuY3Rpb24odCxlKXsiYmVmb3JlU2VuZCI9PT10P2k9ZToiZXZlbnQiPT09dD9lJiZTKGUubmFtZSxlLmRhdGEsey4uLmUub3B0aW9ucyxfX2NkcDplLl9fY2RwfSk6InBhZ2V2aWV3Ij09PXQ/ZSYmKGUucm91dGUmJihnPWUucm91dGUpLGUucGF0aCYmKHk9ZS5wYXRoKSxiKHt3aXRoUmVmZXJyZXI6XyxfX2NkcDplLl9fY2RwfSksXz0hMSk6ImlkZW50aWZ5Ij09PXQ/bnVsbCE9ZSYmZS51c2VySWQmJlIoImlkZW50aWZ5IiwidXNlcklkIixlLnVzZXJJZCxlLnRyYWl0cyxlLl9fY2RwKToiZ3JvdXAiPT09dD9udWxsIT1lJiZlLmdyb3VwSWQmJlIoImdyb3VwIiwiZ3JvdXBJZCIsZS5ncm91cElkLGUudHJhaXRzLGUuX19jZHApOiJyZXNldCIhPT10fHxvKCksImVuYWJsZUNvb2tpZSI9PT10JiZPKCl9LG51bGw9PSh0PXdpbmRvdy52YXEpfHx0LmZvckVhY2goKFt0LGVdKT0+e3dpbmRvdy52YSh0LGUpfSl9OygoKT0+e2lmKHdpbmRvdy52YWl8fCh3aW5kb3cudmFpPSEwLEwoKSxzLmRpc2FibGVBdXRvVHJhY2spKXJldHVybjtiKHt3aXRoUmVmZXJyZXI6ITB9KTtsZXQgdD1oaXN0b3J5LnB1c2hTdGF0ZS5iaW5kKGhpc3RvcnkpO2hpc3RvcnkucHVzaFN0YXRlPWZ1bmN0aW9uKC4uLmUpe3QoLi4uZSk7dHJ5e1QoZVsyXSksQT1uKCl9Y2F0Y2gocil7fX0sd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInBvcHN0YXRlIixmdW5jdGlvbigpe1QobigpKSxBPW4oKX0pfSkoKX0oKX0pKCl9KSgpOw=="></script>
+</body>
+</html>

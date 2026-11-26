@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js-anim")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Free Office Tools - Invoice Generator, Excel to CSV, Passport Photo | Omni Free</title>
+<meta name="description" content="18 free office & spreadsheet tools that run 100% in your browser: invoice generator, timesheet & overtime calculator, salary converter, signature maker, passport photo maker, barcode generator, Excel to CSV, CSV to JSON and more. No sign-up, no uploads.">
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/office-tools.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Omni Free">
+<meta property="og:title" content="Free Office Tools - Invoice Generator, Excel to CSV, Passport Photo | Omni Free">
+<meta property="og:description" content="18 free office & spreadsheet tools, 100% client-side. Invoices, timesheets, barcodes, passport photos and spreadsheet converters. No sign-up.">
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/office-tools.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Omni Free","url":"https://sigmapack4-design.github.io/omni-free/","potentialAction":{"@type":"SearchAction","target":"https://sigmapack4-design.github.io/omni-free/office-tools.html?q={query}","query-input":"required name=query"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are these office tools really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every tool on this page is free to use with no sign-up, no account and no usage limits."}},
+{"@type":"Question","name":"Are my files uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. All tools run 100% in your browser using JavaScript. Your spreadsheets, invoices and photos never leave your device."}},
+{"@type":"Question","name":"How do I convert an Excel file to CSV?","acceptedAnswer":{"@type":"Answer","text":"Open the Excel to CSV tool, choose your .xlsx or .xls file, pick a sheet if the workbook has more than one, and download the CSV instantly."}},
+{"@type":"Question","name":"Can I make a passport photo at home with this tool?","acceptedAnswer":{"@type":"Answer","text":"Yes. Upload a photo, choose 2x2 inch or 35x45mm, position your face in the frame, and download a printable 4x6 inch sheet with multiple copies."}},
+{"@type":"Question","name":"How is overtime calculated in the timesheet tool?","acceptedAnswer":{"@type":"Answer","text":"Hours up to 40 per week are paid at your regular hourly rate. Any hours above 40 are overtime and are paid at 1.5 times the regular rate."}}]}
+</script>
+<style>
+:root{--navy:#0F172A;--blue:#2563EB;--sky:#38BDF8;--org:#F97316;--bg:#F8FAFC;--card:#fff;--ink:#0F172A;--mut:#5B6B82;--line:#E2E8F0;--hd:rgba(255,255,255,.86);--inbg:#fff;--soft:#EFF6FF}
+[data-theme="dark"]{--bg:#0B1220;--card:#101B31;--ink:#E6EDF7;--mut:#94A3B8;--line:#1E293B;--hd:rgba(11,18,32,.88);--inbg:#0F1A2E;--soft:#13233F}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.pj{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.hd{position:sticky;top:0;z-index:60;background:var(--hd);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd-in{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Plus Jakarta Sans";font-weight:800;font-size:21px;color:var(--ink)}
+.logo b{color:var(--blue);font-weight:800}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#2563EB,#38BDF8);display:grid;place-items:center;flex:none}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{color:var(--ink);font-weight:500;font-size:15px;padding:8px 13px;border-radius:9px;transition:background .3s ease,color .3s ease}
+.nav a:hover{background:var(--soft)}
+.nav a.on{color:var(--blue);background:var(--soft)}
+.tgl{margin-left:8px;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center;flex:none}
+.burger{display:none;margin-left:8px;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;place-items:center;flex:none}
+.mnav{display:none;border-top:1px solid var(--line);padding:10px 20px 14px}
+.mnav a{display:block;padding:10px 6px;color:var(--ink);font-weight:500;border-bottom:1px solid var(--line)}
+.mnav a:last-child{border-bottom:0}
+.mnav.open{display:block}
+.hero{background:linear-gradient(135deg,#0F172A 0%,#1E3A8A 55%,#2563EB 100%);color:#fff;padding:52px 0 46px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.5),transparent 65%)}
+.hero h1{font-size:clamp(27px,4.4vw,42px);line-height:1.15;margin:0 0 12px;font-weight:800;max-width:760px;position:relative;z-index:1}
+.hero p{margin:0 0 22px;color:#C7D6F5;font-size:17px;max-width:640px;position:relative;z-index:1}
+.pills{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
+.pill{font-size:13px;font-weight:600;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px}
+.searchbar{max-width:640px;margin:26px auto 4px;position:relative}
+.searchbar input{width:100%;padding:15px 18px 15px 48px;font-size:16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:0 6px 24px rgba(15,23,42,.07);outline:none;font-family:Inter}
+.searchbar input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.18)}
+.searchbar svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--mut)}
+.nores{display:none;text-align:center;color:var(--mut);padding:26px 0 6px;font-size:16px}
+.sec{padding:34px 0 6px}
+.sec h2{font-size:24px;margin:0 0 4px;font-weight:800}
+.sec .sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:left;cursor:pointer;font-family:Inter;color:var(--ink);transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease;width:100%}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(15,23,42,.14);border-color:var(--sky)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#2563EB,#38BDF8);display:grid;place-items:center;margin-bottom:13px}
+.card h3{margin:0 0 5px;font-size:16.5px;font-weight:700}
+.card p{margin:0;color:var(--mut);font-size:13.5px;line-height:1.5}
+.seo{padding:44px 0 8px}
+.seo h2{font-size:23px;font-weight:800;margin:26px 0 8px}
+.seo h2:first-child{margin-top:0}
+.seo p{color:var(--mut);font-size:15.5px;margin:0 0 12px;max-width:860px}
+.faq{padding:30px 0 50px}
+.faq h2{font-size:24px;font-weight:800;margin:0 0 18px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0 18px}
+summary{cursor:pointer;font-weight:600;padding:16px 0;font-family:"Plus Jakarta Sans";list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:22px;color:var(--blue);font-weight:400}
+details[open ] summary:after{content:"–"}
+details p{margin:0;padding:0 0 16px;color:var(--mut);font-size:15px}
+footer{background:var(--navy);color:#CBD5E1;padding:42px 0 30px;margin-top:10px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}
+footer h4{color:#fff;font-family:"Plus Jakarta Sans";margin:0 0 12px;font-size:16px}
+footer a{color:#CBD5E1;display:block;padding:4px 0;font-size:14.5px}
+footer a:hover{color:#fff}
+footer p{font-size:14.5px;margin:0;max-width:380px}
+.fbot{border-top:1px solid #1E293B;margin-top:28px;padding-top:18px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-size:14px}
+.ovl{position:fixed;inset:0;background:rgba(8,13,26,.6);backdrop-filter:blur(3px);z-index:100;display:none;overflow-y:auto;padding:22px 14px}
+.ovl.open{display:block}
+.ws{background:var(--bg);max-width:860px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.ws-hd{background:linear-gradient(135deg,#0F172A,#2563EB);color:#fff;padding:18px 22px;display:flex;align-items:center;gap:12px}
+.ws-hd h2{margin:0;font-size:20px;font-weight:800;flex:1}
+.ws-x{background:rgba(255,255,255,.15);border:0;color:#fff;width:36px;height:36px;border-radius:10px;font-size:19px;cursor:pointer;flex:none}
+.ws-bd{padding:22px}
+label.lb{display:block;font-size:13px;font-weight:600;margin:0 0 5px;color:var(--mut)}
+.in,select.in,textarea.in{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--inbg);color:var(--ink);font-size:15px;font-family:Inter;outline:none}
+.in:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
+textarea.in{resize:vertical;min-height:74px}
+.f{margin-bottom:13px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.r3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:13px}
+.r4{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#2563EB,#1D4ED8);color:#fff;border:0;padding:11px 20px;border-radius:11px;font-weight:600;font-size:15px;cursor:pointer;font-family:Inter;transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(37,99,235,.35)}
+.btn.cta{background:linear-gradient(135deg,#F97316,#EA580C)}
+.btn.cta:hover{box-shadow:0 10px 22px rgba(249,115,22,.4)}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn.sm{padding:7px 13px;font-size:13.5px;border-radius:9px}
+.btn:disabled{opacity:.55;cursor:wait;transform:none}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.st{font-size:14px;color:var(--mut);margin:10px 0 0}
+.st.ok{color:#16A34A}.st.err{color:#DC2626}
+.tot{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:14px}
+.tot .row{display:flex;justify-content:space-between;padding:4px 0;font-size:15px}
+.tot .row.grand{font-size:19px;font-weight:800;font-family:"Plus Jakarta Sans";border-top:1px solid var(--line);margin-top:8px;padding-top:10px;color:var(--blue)}
+table.tb{width:100%;border-collapse:collapse;font-size:14px}
+table.tb th,table.tb td{border:1px solid var(--line);padding:7px 9px;text-align:left}
+table.tb th{background:var(--soft);font-family:"Plus Jakarta Sans";font-size:13px}
+table.tb td input{width:100%;border:0;background:transparent;color:var(--ink);font-size:14px;font-family:Inter;outline:none;padding:2px}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+canvas.sig{width:100%;height:230px;border:1.5px dashed var(--line);border-radius:12px;background:#fff;touch-action:none;cursor:crosshair}
+.chk{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:14.5px}
+.drop{border:1.5px dashed var(--line);border-radius:12px;padding:20px;text-align:center;color:var(--mut);background:var(--card);font-size:14.5px}
+.kbd-note{font-size:13px;color:var(--mut)}
+html.js-anim [data-reveal]{opacity:0;transform:translateY(56px) scale(.97);transition:opacity .95s cubic-bezier(.22,.61,.36,1),transform .95s cubic-bezier(.22,.61,.36,1)}
+html.js-anim [data-reveal="left"]{transform:translateX(-70px) scale(.97)}
+html.js-anim [data-reveal="right"]{transform:translateX(70px) scale(.97)}
+html.js-anim [data-reveal].inview{opacity:1;transform:none}
+#toTop{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;border:0;background:linear-gradient(135deg,#2563EB,#38BDF8);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 10px 24px rgba(15,23,42,.28);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .4s ease,transform .4s ease,visibility .4s ease;z-index:90}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:hover{box-shadow:0 14px 30px rgba(37,99,235,.4)}
+@media (prefers-reduced-motion: reduce){html.js-anim [data-reveal]{opacity:1;transform:none;transition:none}.card,.btn,.nav a,#toTop{transition:none}}
+@media(max-width:820px){.nav{display:none}.burger{display:grid}.r3,.r4{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr}}
+.ad-slot{max-width:1180px;margin:0 auto;padding:18px 20px 2px;text-align:center}
+.ad-slot .ad-label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.ad-box{display:flex;justify-content:center;align-items:flex-start;overflow:hidden;max-width:100%;min-height:90px}
+.ad-box iframe{max-width:100%}
+.ad-slot.native{padding-top:6px;padding-bottom:22px}
+.ad-slot.native .ad-box{min-height:120px;display:block;text-align:center}
+@media(max-width:820px){html.js-anim [data-reveal]{opacity:1;transform:none;transition:none}#toTop{opacity:1;visibility:visible;transform:none}}
+.sponsored{font-size:13px;color:#94A3B8}
+.sponsored a{color:#94A3B8;text-decoration:underline;display:inline;padding:0}
+.sponsored a:hover{color:#fff}
+@media(max-width:520px){.r2{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:12px}.card{padding:15px}.card p{display:none}.ad-box{min-height:60px}}
+</style>
+</head>
+<body>
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="index.html"><span class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 17V7l8 6 8-6v10"/></svg></span>Omni&nbsp;<b>Free</b></a>
+    <nav class="nav">
+      <a href="index.html">All Tools</a>
+      <a href="calculators.html">Calculators</a>
+      <a href="image-tools.html">Image Tools</a>
+      <a href="dev-tools.html">Dev Tools</a>
+      <a href="office-tools.html" class="on">Office Tools</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <button class="tgl" id="themeBtn" aria-label="Toggle dark / light theme"><svg id="themeIco" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></button>
+    <button class="burger" id="menuBtn" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="mnav" id="mnav">
+    <a href="index.html">All Tools</a>
+    <a href="calculators.html">Calculators</a>
+    <a href="image-tools.html">Image Tools</a>
+    <a href="dev-tools.html">Dev Tools</a>
+    <a href="office-tools.html">Office Tools</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1 data-reveal="up">Free Office &amp; Spreadsheet Tools - 100% Free, No Sign-Up</h1>
+    <p data-reveal="up">Create invoices, track timesheets, build passport photos and convert spreadsheets right in your browser. Nothing is uploaded - every tool runs privately on your device.</p>
+    <div class="pills" data-reveal="up"><span class="pill">18 tools</span><span class="pill">100% free</span><span class="pill">No sign-up</span><span class="pill">Files never leave your device</span></div>
+  </div>
+</section>
+
+<div class="ad-slot" aria-label="Advertisement">
+  <span class="ad-label">Advertisement</span>
+  <div class="ad-box">
+    <script>
+      atOptions = {
+        'key' : '9ee96de8e55041f231cac352b040f41d',
+        'format' : 'iframe',
+        'height' : 90,
+        'width' : 728,
+        'params' : {}
+      };
+    </script>
+    <script src="https://www.highrevenueformat.com/9ee96de8e55041f231cac352b040f41d/invoke.js"></script>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="searchbar" data-reveal="up">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="search" type="search" placeholder="Search tools - try &quot;invoice&quot;, &quot;csv&quot;, &quot;barcode&quot;..." aria-label="Search tools">
+  </div>
+  <p class="nores" id="nores">No tools match that search. Try another word.</p>
+
+  <section class="sec" id="grp-office">
+    <h2 data-reveal="up">Office &amp; Business</h2>
+    <p class="sub" data-reveal="up">Everyday paperwork, done in minutes - invoices, timesheets, signatures, photos and more.</p>
+    <div class="grid">
+      <button class="card" data-reveal="left" data-tool="invoice" data-k="invoice bill pdf generator receipt"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6"/></svg></span><h3>Invoice Generator</h3><p>Build a professional invoice with line items, tax and totals, then download it as a clean PDF.</p></button>
+      <button class="card" data-reveal="right" data-tool="timesheet" data-k="timesheet overtime hours pay weekly work"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><h3>Timesheet &amp; Overtime</h3><p>Log daily in/out hours and split regular vs overtime pay past 40 hours a week. Export as CSV.</p></button>
+      <button class="card" data-reveal="left" data-tool="salary" data-k="salary hourly converter wage pay annual monthly"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v12M15 8.5c-.6-1-1.7-1.5-3-1.5-1.8 0-3 1-3 2.4 0 3.3 6 1.7 6 4.7 0 1.4-1.3 2.4-3 2.4-1.3 0-2.5-.6-3.1-1.6"/></svg></span><h3>Salary to Hourly</h3><p>Convert an annual salary into hourly, daily, weekly and monthly pay with clear assumptions.</p></button>
+      <button class="card" data-reveal="right" data-tool="signature" data-k="signature sign draw maker png autograph"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M3 20c4-1 14-2 18-1M5 16c1-5 3-9 5-9 1.5 0 .8 4-1 6 2-1 5-4 7-4 1.2 0 .5 3-2 5"/></svg></span><h3>Signature Maker</h3><p>Draw your signature with mouse or touch, pick pen colour and thickness, download a transparent PNG.</p></button>
+      <button class="card" data-reveal="left" data-tool="passport" data-k="passport photo id visa 2x2 35x45 print"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M6 19c1-3 3-4 6-4s5 1 6 4"/></svg></span><h3>Passport Photo Maker</h3><p>Crop to 2x2 inch or 35x45mm and download a printable 4x6 sheet with multiple copies.</p></button>
+      <button class="card" data-reveal="right" data-tool="barcode" data-k="barcode code 128 generator label product"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 5v14M8 5v14M11 5v14M15 5v14M17 5v14M21 5v14"/></svg></span><h3>Barcode Generator</h3><p>Turn any text or number into a Code 128 barcode and download it as a PNG image.</p></button>
+      <button class="card" data-reveal="left" data-tool="workday" data-k="workday business days working calculator calendar exclude weekends"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Workday Calculator</h3><p>Count working days between two dates, or add and subtract business days from any date.</p></button>
+      <button class="card" data-reveal="right" data-tool="minutes" data-k="meeting minutes notes agenda decisions action items document"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M5 3h14v18H5z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><h3>Meeting Minutes</h3><p>Fill in the agenda, decisions and action items and download neatly formatted minutes.</p></button>
+    </div>
+  </section>
+
+  <section class="sec" id="grp-sheet">
+    <h2 data-reveal="up">Spreadsheets &amp; Data</h2>
+    <p class="sub" data-reveal="up">Convert and clean spreadsheet data between Excel, CSV, TSV and JSON - all locally in your browser.</p>
+    <div class="grid">
+      <button class="card" data-reveal="left" data-tool="x2c" data-k="excel to csv xlsx convert spreadsheet"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 17l6-6M15 17l-6-6"/></svg></span><h3>Excel to CSV</h3><p>Convert any sheet of an .xlsx or .xls workbook into a clean CSV file.</p></button>
+      <button class="card" data-reveal="right" data-tool="c2x" data-k="csv to excel xlsx convert spreadsheet"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span><h3>CSV to Excel</h3><p>Turn a CSV file into a real Excel .xlsx workbook you can open anywhere.</p></button>
+      <button class="card" data-reveal="left" data-tool="c2j" data-k="csv to json convert data"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M8 4c-2 0-3 1-3 3v3c0 1-.5 2-2 2 1.5 0 2 1 2 2v3c0 2 1 3 3 3M16 4c2 0 3 1 3 3v3c0 1 .5 2 2 2-1.5 0-2 1-2 2v3c0 2-1 3-3 3"/></svg></span><h3>CSV to JSON</h3><p>Convert CSV rows into a JSON array using the first row as keys.</p></button>
+      <button class="card" data-reveal="right" data-tool="j2c" data-k="json to csv convert data"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16"/></svg></span><h3>JSON to CSV</h3><p>Paste a JSON array of objects and download it as a tidy CSV table.</p></button>
+      <button class="card" data-reveal="left" data-tool="x2j" data-k="excel to json xlsx convert data"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M8 4c-2 0-3 1-3 3v3c0 1-.5 2-2 2 1.5 0 2 1 2 2v3c0 2 1 3 3 3M16 4c2 0 3 1 3 3v3c0 1 .5 2 2 2-1.5 0-2 1-2 2v3c0 2-1 3-3 3"/></svg></span><h3>Excel to JSON</h3><p>Export any Excel sheet as a JSON array, ready for apps and APIs.</p></button>
+      <button class="card" data-reveal="right" data-tool="j2x" data-k="json to excel xlsx convert data"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span><h3>JSON to Excel</h3><p>Convert a JSON array into a formatted Excel .xlsx workbook.</p></button>
+      <button class="card" data-reveal="left" data-tool="ctsv" data-k="csv tsv tab converter delimiter"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span><h3>CSV &harr; TSV</h3><p>Switch between comma-separated and tab-separated data in both directions.</p></button>
+      <button class="card" data-reveal="right" data-tool="editor" data-k="csv table viewer editor edit rows online"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16M12 12h.01"/></svg></span><h3>CSV Table Editor</h3><p>Open a CSV as an editable table, add or remove rows, then download the result.</p></button>
+      <button class="card" data-reveal="left" data-tool="columns" data-k="excel column extractor pick select columns sheet"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M9 4v16M15 4v16M4 9h5M4 15h5"/></svg></span><h3>Column Extractor</h3><p>Pick only the columns you need from an Excel sheet and download them as CSV.</p></button>
+      <button class="card" data-reveal="right" data-tool="merge" data-k="merge csv files combine join multiple"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M7 4v6a5 5 0 0 0 5 5 5 5 0 0 0 5-5V4M7 4L5 7M7 4l2 3M17 4l-2 3M17 4l2 3M12 15v5"/></svg></span><h3>Merge CSV Files</h3><p>Combine several CSV files with the same headers into a single file.</p></button>
+    </div>
+  </section>
+
+  <section class="seo">
+    <h2 data-reveal="up">Free office tools that respect your privacy</h2>
+    <p data-reveal="up">Most online office tools ask you to upload your files to a stranger's server, create an account, and wait in a queue behind a paywall. Omni Free works the opposite way: every tool on this page runs entirely inside your web browser. Your invoices, payroll numbers, spreadsheets and ID photos are processed on your own device and never travel across the internet, which makes these tools safe for client data, salary figures and personal documents alike. There is nothing to install, nothing to sign up for, and no watermark on anything you download.</p>
+    <h2 data-reveal="up">Paperwork essentials, from invoices to passport photos</h2>
+    <p data-reveal="up">The Office &amp; Business collection covers the paperwork small teams and freelancers handle every week. The Invoice Generator produces a clean PDF bill with your business details, itemised lines, tax and totals in your chosen currency. The Timesheet &amp; Overtime Calculator turns daily clock-in and clock-out times into regular hours, overtime hours past forty per week, and gross pay, with a CSV export for your records. The Salary to Hourly Converter breaks an annual salary down into hourly, daily, weekly and monthly figures so offers and contracts are easy to compare. You can draw a transparent-background signature PNG for documents, prepare a print-ready 4x6 inch passport photo sheet in 2x2 inch or 35x45mm size, generate Code 128 barcodes for products and assets, count business days between dates while skipping weekends, and turn a meeting form into tidy, formatted minutes you can share with attendees.</p>
+    <h2 data-reveal="up">Spreadsheet converters for Excel, CSV, TSV and JSON</h2>
+    <p data-reveal="up">Data rarely arrives in the format you need. The Spreadsheets &amp; Data collection converts between the four formats offices and developers use most: Excel workbooks (.xlsx and .xls), CSV, TSV and JSON. Convert a whole workbook sheet to CSV, turn JSON from an API into an Excel file, extract only the columns you need from a large sheet, edit a CSV directly in a table view, or merge a stack of monthly CSV exports into one combined file. Because conversions happen locally with the SheetJS library loaded only when you open a tool, even large files convert quickly without size limits imposed by a server.</p>
+    <p data-reveal="up">Whether you are a freelancer sending an invoice, an office manager checking overtime, a student formatting data for a project, or a developer reshaping JSON, these eighteen tools are ready the moment the page loads - free, private and unlimited.</p>
+  </section>
+
+  <section class="faq">
+    <h2 data-reveal="up">Frequently Asked Questions</h2>
+    <details data-reveal="up"><summary>Are these office tools really free?</summary><p>Yes. Every tool on this page is free to use with no sign-up, no account and no usage limits. The downloads - PDFs, images, spreadsheets - are yours with no watermarks.</p></details>
+    <details data-reveal="up"><summary>Are my files uploaded to a server?</summary><p>No. All tools run 100% in your browser using JavaScript. Your spreadsheets, invoices and photos never leave your device, so sensitive business and personal data stays private.</p></details>
+    <details data-reveal="up"><summary>How do I convert an Excel file to CSV?</summary><p>Open the Excel to CSV tool, choose your .xlsx or .xls file, pick a sheet if the workbook has more than one, and download the CSV instantly. The same converter family also handles CSV to Excel, Excel to JSON and JSON to Excel.</p></details>
+    <details data-reveal="up"><summary>Can I make a passport photo at home with this tool?</summary><p>Yes. Upload a photo, choose 2x2 inch or 35x45mm, drag and zoom until your face fits the frame, and download a printable 4x6 inch sheet with multiple copies ready for printing.</p></details>
+    <details data-reveal="up"><summary>How is overtime calculated in the timesheet tool?</summary><p>Hours up to 40 per week are paid at your regular hourly rate. Any hours above 40 are overtime and are paid at 1.5 times the regular rate. The tool shows the split and the gross pay, and you can export the week as CSV.</p></details>
+  </section>
+
+  <div class="ad-slot native" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-box">
+      <script async="async" data-cfasync="false" src="https://pl32197155.profitableratecpmnetwork.com/a34a7875cfad205972fc12fbc1377072/invoke.js"></script>
+      <div id="container-a34a7875cfad205972fc12fbc1377072"></div>
+    </div>
+  </div>
+</div>
+
+<div class="ovl" id="ovl" role="dialog" aria-modal="true">
+  <div class="ws">
+    <div class="ws-hd"><h2 id="wsTitle">Tool</h2><button class="ws-x" id="wsClose" aria-label="Close tool">&times;</button></div>
+    <div class="ws-bd" id="wsBody"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="cols" data-reveal="up">
+      <div>
+        <h4>Omni Free</h4>
+        <p>Free online tools for PDFs, images, calculations, development and office work - all running privately in your browser, with no sign-up and no uploads.</p>
+      </div>
+      <div>
+        <h4>Tool Categories</h4>
+        <a href="index.html">All Tools (PDF)</a>
+        <a href="calculators.html">Calculators</a>
+        <a href="image-tools.html">Image Tools</a>
+        <a href="dev-tools.html">Dev Tools</a>
+        <a href="office-tools.html">Office Tools</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div>
+        <h4>Popular Office Tools</h4>
+        <a href="office-tools.html" data-open="invoice">Invoice Generator</a>
+        <a href="office-tools.html" data-open="x2c">Excel to CSV</a>
+        <a href="office-tools.html" data-open="passport">Passport Photo Maker</a>
+        <a href="office-tools.html" data-open="barcode">Barcode Generator</a>
+        <a href="office-tools.html" data-open="timesheet">Timesheet Calculator</a>
+      </div>
+    </div>
+    <div class="fbot" data-reveal="up"><span>&copy; 2026 Omni Free. All tools are free to use.</span><span>Created by Yawar Rawi</span></div>
+  </div>
+</footer>
+<button id="toTop" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=v=>{const n=parseFloat(v);return isNaN(n)?0:n};
+const fmt=(n,c)=>{const s=n.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});return c?c+" "+s:s};
+function dl(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},400)}
+function dlText(text,name,type){dl(new Blob([text],{type:type||"text/plain;charset=utf-8"}),name)}
+const libCache={};
+function loadLib(key,url,check){if(check())return Promise.resolve();if(libCache[key])return libCache[key];libCache[key]=new Promise((res,rej)=>{const sc=document.createElement("script");sc.src=url;sc.onload=()=>check()?res():rej(new Error("Library failed to load"));sc.onerror=()=>rej(new Error("Could not load library - check your connection"));document.head.appendChild(sc)});return libCache[key]}
+const loadXLSX=()=>loadLib("xlsx","https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js",()=>!!window.XLSX);
+const loadPDF=()=>loadLib("pdf","https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js",()=>!!window.PDFLib);
+const loadBC=()=>loadLib("bc","https://cdnjs.cloudflare.com/ajax/libs/jsbarcode/3.11.6/JsBarcode.all.min.js",()=>!!window.JsBarcode);
+function setSt(el,msg,kind){if(!el)return;el.textContent=msg||"";el.className="st"+(kind?" "+kind:"")}
+async function busy(btn,fn){const old=btn.textContent;btn.disabled=true;btn.textContent="Working...";try{await fn()}catch(e){throw e}finally{btn.disabled=false;btn.textContent=old}}
+
+/* Theme (in-session only) */
+$("#themeBtn").addEventListener("click",()=>{const d=document.documentElement.getAttribute("data-theme")==="dark";document.documentElement.setAttribute("data-theme",d?"light":"dark");$("#themeIco").innerHTML=d?'<path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/>':'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'});
+if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches){document.documentElement.setAttribute("data-theme","dark");$("#themeIco").innerHTML='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'}
+$("#menuBtn").addEventListener("click",()=>$("#mnav").classList.toggle("open"));
+
+/* Search filter */
+$("#search").addEventListener("input",e=>{const q=e.target.value.trim().toLowerCase();let any=false;$$(".card").forEach(c=>{const hit=!q||(c.textContent+" "+(c.dataset.k||"")).toLowerCase().includes(q);c.style.display=hit?"":"none";if(hit)any=true});["grp-office","grp-sheet"].forEach(id=>{const g=document.getElementById(id);const vis=Array.from(g.querySelectorAll(".card")).some(c=>c.style.display!=="none");g.style.display=vis?"":"none"});$("#nores").style.display=any?"none":"block"});
+
+/* Workspace engine */
+const TITLES={invoice:"Invoice Generator",timesheet:"Weekly Timesheet & Overtime Calculator",salary:"Salary to Hourly Converter",signature:"Digital Signature Maker",passport:"Passport Photo Maker",barcode:"Barcode Generator",workday:"Business Workday Calculator",minutes:"Meeting Minutes Generator",x2c:"Excel to CSV Converter",c2x:"CSV to Excel Converter",c2j:"CSV to JSON Converter",j2c:"JSON to CSV Converter",x2j:"Excel to JSON Converter",j2x:"JSON to Excel Converter",ctsv:"CSV to TSV / TSV to CSV Converter",editor:"CSV Table Viewer & Editor",columns:"Excel Column Extractor",merge:"Merge CSV Files"};
+const T={},I={};
+function openTool(id){$("#wsTitle").textContent=TITLES[id]||"Tool";$("#wsBody").innerHTML=T[id]||"";$("#ovl").classList.add("open");document.body.style.overflow="hidden";if(I[id])I[id]();$("#ovl").scrollTop=0}
+function closeTool(){$("#ovl").classList.remove("open");document.body.style.overflow=""}
+$("#wsClose").addEventListener("click",closeTool);
+$("#ovl").addEventListener("click",e=>{if(e.target.id==="ovl")closeTool()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeTool()});
+$$(".card").forEach(c=>c.addEventListener("click",()=>openTool(c.dataset.tool)));
+$$("[data-open]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();openTool(a.dataset.open)}));
+
+/* ---------- 1. INVOICE ---------- */
+T.invoice=`
+<div class="r2"><div class="f"><label class="lb">Your business name</label><input class="in" id="invBiz" value="My Business"></div>
+<div class="f"><label class="lb">Invoice number</label><input class="in" id="invNo" value="INV-001"></div></div>
+<div class="r2"><div class="f"><label class="lb">From (your name / address)</label><textarea class="in" id="invFrom" style="min-height:56px">Your Name&#10;Your Address</textarea></div>
+<div class="f"><label class="lb">Bill to (client name / address)</label><textarea class="in" id="invTo" style="min-height:56px">Client Name&#10;Client Address</textarea></div></div>
+<div class="r3"><div class="f"><label class="lb">Invoice date</label><input class="in" type="date" id="invDate"></div>
+<div class="f"><label class="lb">Currency</label><select class="in" id="invCur"><option>USD</option><option>EUR</option><option>GBP</option><option>PKR</option><option>INR</option><option>AED</option><option>CAD</option><option>AUD</option></select></div>
+<div class="f"><label class="lb">Tax %</label><input class="in" type="number" id="invTax" value="0" min="0" step="0.1"></div></div>
+<label class="lb">Line items</label>
+<div class="tblwrap"><table class="tb"><thead><tr><th style="width:46%">Description</th><th>Qty</th><th>Unit price</th><th>Amount</th><th></th></tr></thead><tbody id="invRows"></tbody></table></div>
+<div class="btnrow"><button class="btn ghost sm" id="invAdd">+ Add item</button></div>
+<div class="tot"><div class="row"><span>Subtotal</span><span id="invSub">0.00</span></div><div class="row"><span>Tax</span><span id="invTaxAmt">0.00</span></div><div class="row grand"><span>Total</span><span id="invTotal">0.00</span></div></div>
+<div class="btnrow"><button class="btn cta" id="invPdf">Download PDF Invoice</button><span class="st" id="invSt"></span></div>`;
+I.invoice=function(){
+  $("#invDate").value=new Date().toISOString().slice(0,10);
+  const rows=$("#invRows");
+  function addRow(d,q,p){const tr=document.createElement("tr");tr.innerHTML='<td><input class="d" value="'+esc(d||"")+'" placeholder="Item description"></td><td><input class="q" type="number" value="'+(q==null?1:q)+'" min="0" step="any"></td><td><input class="p" type="number" value="'+(p==null?0:p)+'" min="0" step="any"></td><td class="a" style="font-weight:600">0.00</td><td><button class="btn ghost sm rm" aria-label="Remove row">&times;</button></td>';rows.appendChild(tr);tr.querySelector(".rm").onclick=()=>{tr.remove();calc()};tr.querySelectorAll("input").forEach(i=>i.addEventListener("input",calc));calc()}
+  function items(){return Array.from(rows.querySelectorAll("tr")).map(tr=>({desc:tr.querySelector(".d").value,qty:num(tr.querySelector(".q").value),price:num(tr.querySelector(".p").value)})).map(it=>({...it,amt:it.qty*it.price}))}
+  function calc(){const cur=$("#invCur").value;const its=items();Array.from(rows.querySelectorAll("tr")).forEach((tr,i)=>tr.querySelector(".a").textContent=fmt(its[i].amt));const sub=its.reduce((s,i)=>s+i.amt,0);const tax=sub*num($("#invTax").value)/100;$("#invSub").textContent=fmt(sub,cur);$("#invTaxAmt").textContent=fmt(tax,cur);$("#invTotal").textContent=fmt(sub+tax,cur);return{sub,tax,total:sub+tax,its,cur}}
+  $("#invAdd").onclick=()=>addRow("",1,0);
+  ["invTax","invCur"].forEach(id=>$("#"+id).addEventListener("input",calc));
+  addRow("Consulting services",2,150);addRow("Design work",1,200);
+  $("#invPdf").onclick=async e=>{const st=$("#invSt");try{await busy(e.target,async()=>{await loadPDF();const{sub,tax,total,its,cur}=calc();const{PDFDocument,StandardFonts,rgb}=PDFLib;const doc=await PDFDocument.create();const page=doc.addPage([595,842]);const f=await doc.embedFont(StandardFonts.Helvetica),fb=await doc.embedFont(StandardFonts.HelveticaBold);const ink=rgb(.06,.09,.16),mut=rgb(.4,.46,.55),blue=rgb(.15,.39,.92);let y=790;const L=(t,x,yy,s,font,col)=>page.drawText(String(t),{x,y:yy,size:s,font:font||f,color:col||ink});
+  L($("#invBiz").value||"Business",50,y,20,fb);L("INVOICE",440,y,22,fb,blue);y-=24;L("Invoice #: "+($("#invNo").value||"-"),50,y,10,f,mut);L("Date: "+($("#invDate").value||"-"),440,y,10,f,mut);y-=34;
+  L("From:",50,y,10,fb,mut);L("Bill To:",320,y,10,fb,mut);y-=15;const fl=($("#invFrom").value||"").split("\n"),tl=($("#invTo").value||"").split("\n");const mx=Math.max(fl.length,tl.length);for(let i=0;i<mx;i++){if(fl[i])L(fl[i],50,y,10.5);if(tl[i])L(tl[i],320,y,10.5);y-=14}y-=14;
+  page.drawRectangle({x:50,y:y-4,width:495,height:22,color:rgb(.93,.95,.99)});L("Description",56,y,10.5,fb);L("Qty",330,y,10.5,fb);L("Price",390,y,10.5,fb);L("Amount",480,y,10.5,fb);y-=24;
+  its.forEach(it=>{if(y<150)return;L((it.desc||"Item").slice(0,52),56,y,10.5);L(String(it.qty),330,y,10.5);L(fmt(it.price),390,y,10.5);L(fmt(it.amt),470,y,10.5);y-=17});
+  y-=8;page.drawLine({start:{x:50,y},end:{x:545,y},thickness:1,color:rgb(.85,.88,.93)});y-=22;
+  L("Subtotal:",390,y,11);L(fmt(sub,cur),470,y,11);y-=17;L("Tax ("+num($("#invTax").value)+"%):",390,y,11);L(fmt(tax,cur),470,y,11);y-=22;L("TOTAL:",390,y,14,fb,blue);L(fmt(total,cur),470,y,14,fb,blue);
+  L("Thank you for your business!",50,70,10,f,mut);
+  const bytes=await doc.save();dl(new Blob([bytes],{type:"application/pdf"}),($("#invNo").value||"invoice")+".pdf");setSt(st,"Invoice PDF downloaded.","ok")})}catch(err){setSt(st,err.message,"err")}};
+};
+
+/* ---------- 2. TIMESHEET ---------- */
+T.timesheet=`
+<div class="r3"><div class="f"><label class="lb">Hourly rate</label><input class="in" type="number" id="tsRate" value="20" min="0" step="any"></div>
+<div class="f"><label class="lb">Overtime multiplier</label><input class="in" type="number" id="tsMult" value="1.5" min="1" step="0.1"></div>
+<div class="f"><label class="lb">Employee name (for CSV)</label><input class="in" id="tsName" value="Employee"></div></div>
+<div class="tblwrap"><table class="tb"><thead><tr><th>Day</th><th>Clock in</th><th>Clock out</th><th>Break (min)</th><th>Hours</th></tr></thead><tbody id="tsRows"></tbody></table></div>
+<p class="kbd-note">Leave a day blank for a day off. Overtime is calculated on the weekly total: hours beyond 40 are paid at the overtime multiplier.</p>
+<div class="tot"><div class="row"><span>Total hours</span><span id="tsTotalH">0.00</span></div><div class="row"><span>Regular hours (up to 40) &times; rate</span><span id="tsRegPay">0.00</span></div><div class="row"><span>Overtime hours &times; rate &times; multiplier</span><span id="tsOtPay">0.00</span></div><div class="row grand"><span>Gross pay</span><span id="tsGross">0.00</span></div></div>
+<div class="btnrow"><button class="btn cta" id="tsCsv">Export Week as CSV</button><span class="st" id="tsSt"></span></div>`;
+I.timesheet=function(){
+  const days=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];const tb=$("#tsRows");
+  days.forEach((d,i)=>{const tr=document.createElement("tr");tr.innerHTML="<td><b>"+d+"</b></td><td><input type='time' class='ci' value='"+(i<5?"09:00":"")+"'></td><td><input type='time' class='co' value='"+(i<5?"17:00":"")+"'></td><td><input type='number' class='br' value='"+(i<5?30:0)+"' min='0' style='width:70px'></td><td class='h' style='font-weight:600'>0.00</td>";tb.appendChild(tr)});
+  function dayHours(tr){const ci=tr.querySelector(".ci").value,co=tr.querySelector(".co").value;if(!ci||!co)return 0;const[a,b]=ci.split(":").map(Number),[c,d]=co.split(":").map(Number);let mins=(c*60+d)-(a*60+b);if(mins<0)mins+=1440;mins-=num(tr.querySelector(".br").value);return Math.max(0,mins)/60}
+  function calc(){let total=0;const hs=Array.from(tb.querySelectorAll("tr")).map(tr=>{const h=dayHours(tr);total+=h;return h});Array.from(tb.querySelectorAll("tr")).forEach((tr,i)=>tr.querySelector(".h").textContent=hs[i].toFixed(2));const rate=num($("#tsRate").value),mult=num($("#tsMult").value)||1;const reg=Math.min(40,total),ot=Math.max(0,total-40);const rp=reg*rate,op=ot*rate*mult;$("#tsTotalH").textContent=total.toFixed(2)+" h (regular "+reg.toFixed(2)+", overtime "+ot.toFixed(2)+")";$("#tsRegPay").textContent=fmt(rp);$("#tsOtPay").textContent=fmt(op);$("#tsGross").textContent=fmt(rp+op);return{hs,total,reg,ot,rate,mult,gross:rp+op}}
+  tb.querySelectorAll("input").forEach(i=>i.addEventListener("input",calc));["tsRate","tsMult"].forEach(id=>$("#"+id).addEventListener("input",calc));calc();
+  $("#tsCsv").onclick=()=>{const r=calc();const rows=[["Employee",$("#tsName").value],["Day","Clock In","Clock Out","Break (min)","Hours"]];Array.from(tb.querySelectorAll("tr")).forEach((tr,i)=>rows.push([days[i],tr.querySelector(".ci").value||"-",tr.querySelector(".co").value||"-",tr.querySelector(".br").value,r.hs[i].toFixed(2)]));rows.push([],["Total Hours",r.total.toFixed(2)],["Regular Hours",r.reg.toFixed(2)],["Overtime Hours",r.ot.toFixed(2)],["Hourly Rate",r.rate],["Overtime Multiplier",r.mult],["Gross Pay",r.gross.toFixed(2)]);const csv=rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(",")).join("\n");dlText(csv,"timesheet.csv","text/csv;charset=utf-8");setSt($("#tsSt"),"Timesheet CSV downloaded.","ok")};
+};
+
+/* ---------- 3. SALARY ---------- */
+T.salary=`
+<div class="r3"><div class="f"><label class="lb">Annual salary</label><input class="in" type="number" id="salAmt" value="60000" min="0" step="any"></div>
+<div class="f"><label class="lb">Hours per week</label><input class="in" type="number" id="salHrs" value="40" min="1" step="any"></div>
+<div class="f"><label class="lb">Days per week</label><input class="in" type="number" id="salDays" value="5" min="1" max="7" step="any"></div></div>
+<div class="tot"><div class="row"><span>Hourly rate</span><span id="salH" style="font-weight:700">-</span></div><div class="row"><span>Daily pay</span><span id="salD">-</span></div><div class="row"><span>Weekly pay</span><span id="salW">-</span></div><div class="row"><span>Monthly pay</span><span id="salM">-</span></div><div class="row"><span>Annual pay</span><span id="salA">-</span></div></div>
+<p class="kbd-note" id="salNote"></p>`;
+I.salary=function(){
+  function calc(){const a=num($("#salAmt").value),h=num($("#salHrs").value)||40,d=num($("#salDays").value)||5;const weekly=a/52,monthly=a/12,hourly=a/(52*h),daily=weekly/d;$("#salH").textContent=fmt(hourly);$("#salD").textContent=fmt(daily);$("#salW").textContent=fmt(weekly);$("#salM").textContent=fmt(monthly);$("#salA").textContent=fmt(a);$("#salNote").textContent="Assumptions: 52 working weeks per year, "+h+" hours per week ("+(52*h).toLocaleString()+" hours/year), "+d+" working days per week ("+(52*d)+" days/year), 12 months per year. Figures are gross, before tax and deductions."}
+  ["salAmt","salHrs","salDays"].forEach(id=>$("#"+id).addEventListener("input",calc));calc();
+};
+
+/* ---------- 4. SIGNATURE ---------- */
+T.signature=`
+<div class="r3"><div class="f"><label class="lb">Pen colour</label><input class="in" type="color" id="sigCol" value="#0F172A" style="height:44px;padding:4px"></div>
+<div class="f"><label class="lb">Pen thickness</label><input class="in" type="range" id="sigTh" min="1" max="10" value="3" style="padding:0"></div>
+<div class="f"><label class="lb">&nbsp;</label><button class="btn ghost" id="sigClear" style="width:100%">Clear canvas</button></div></div>
+<canvas class="sig" id="sigCv" width="1200" height="460"></canvas>
+<p class="kbd-note">Draw with your mouse or finger. The PNG downloads with a transparent background, ready to place on documents.</p>
+<div class="btnrow"><button class="btn cta" id="sigDl">Download Signature PNG</button><span class="st" id="sigSt"></span></div>`;
+I.signature=function(){
+  const cv=$("#sigCv"),ctx=cv.getContext("2d");let drawing=false,last=null;
+  function pos(e){const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*cv.width/r.width,y:(e.clientY-r.top)*cv.height/r.height}}
+  cv.addEventListener("pointerdown",e=>{e.preventDefault();drawing=true;last=pos(e);cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener("pointermove",e=>{if(!drawing)return;const p=pos(e);ctx.strokeStyle=$("#sigCol").value;ctx.lineWidth=num($("#sigTh").value)*2;ctx.lineCap="round";ctx.lineJoin="round";ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(p.x,p.y);ctx.stroke();last=p});
+  ["pointerup","pointercancel","pointerleave"].forEach(ev=>cv.addEventListener(ev,()=>drawing=false));
+  $("#sigClear").onclick=()=>ctx.clearRect(0,0,cv.width,cv.height);
+  $("#sigDl").onclick=()=>{const t=document.createElement("canvas");t.width=cv.width;t.height=cv.height;const tx=t.getContext("2d");const img=ctx.getImageData(0,0,cv.width,cv.height),d=img.data;let minX=cv.width,minY=cv.height,maxX=0,maxY=0,found=false;for(let y=0;y<cv.height;y++)for(let x=0;x<cv.width;x++){if(d[(y*cv.width+x)*4+3]>10){found=true;if(x<minX)minX=x;if(x>maxX)maxX=x;if(y<minY)minY=y;if(y>maxY)maxY=y}}if(!found){setSt($("#sigSt"),"Draw your signature first.","err");return}const pad=14;minX=Math.max(0,minX-pad);minY=Math.max(0,minY-pad);maxX=Math.min(cv.width,maxX+pad);maxY=Math.min(cv.height,maxY+pad);t.width=maxX-minX;t.height=maxY-minY;t.getContext("2d").drawImage(cv,minX,minY,t.width,t.height,0,0,t.width,t.height);t.toBlob(b=>{dl(b,"signature.png");setSt($("#sigSt"),"Signature PNG downloaded.","ok")})};
+};
+</script>
+<script>
+"use strict";
+/* ---------- 5. PASSPORT PHOTO ---------- */
+T.passport=`
+<div class="r2"><div class="f"><label class="lb">Upload your photo</label><input class="in" type="file" id="ppFile" accept="image/*"></div>
+<div class="f"><label class="lb">Photo size</label><select class="in" id="ppSize"><option value="2x2">2 x 2 inch (US / India visa)</option><option value="35x45">35 x 45 mm (EU / Pakistan)</option></select></div></div>
+<div class="f"><label class="lb">Zoom</label><input class="in" type="range" id="ppZoom" min="1" max="3" step="0.01" value="1" style="padding:0"></div>
+<div style="text-align:center"><canvas id="ppCv" width="360" height="360" style="max-width:100%;border:1.5px dashed var(--line);border-radius:12px;background:#fff;touch-action:none;cursor:move"></canvas></div>
+<p class="kbd-note">Drag the photo to position your face inside the frame, use the zoom slider to fill it, then download a 4x6 inch print sheet (1800 x 1200 px, 300 DPI) filled with copies.</p>
+<div class="btnrow"><button class="btn cta" id="ppDl">Download 4x6 Print Sheet</button><span class="st" id="ppSt"></span></div>`;
+I.passport=function(){
+  const cv=$("#ppCv"),ctx=cv.getContext("2d");let img=null,ox=0,oy=0,drag=null;
+  function dims(){return $("#ppSize").value==="2x2"?{w:600,h:600}:{w:413,h:531}}
+  function draw(){const d=dims();cv.width=360;cv.height=Math.round(360*d.h/d.w);ctx.fillStyle="#fff";ctx.fillRect(0,0,cv.width,cv.height);if(!img){ctx.fillStyle="#94A3B8";ctx.font="15px Inter";ctx.textAlign="center";ctx.fillText("Upload a photo to begin",cv.width/2,cv.height/2);return}const z=num($("#ppZoom").value)||1;const base=Math.max(cv.width/img.width,cv.height/img.height)*z;const w=img.width*base,h=img.height*base;const maxX=(w-cv.width)/2,maxY=(h-cv.height)/2;ox=Math.max(-maxX,Math.min(maxX,ox));oy=Math.max(-maxY,Math.min(maxY,oy));ctx.drawImage(img,cv.width/2-w/2+ox,cv.height/2-h/2+oy,w,h);ctx.strokeStyle="rgba(37,99,235,.6)";ctx.setLineDash([8,6]);ctx.strokeRect(cv.width*0.28,cv.height*0.12,cv.width*0.44,cv.height*0.4);ctx.setLineDash([])}
+  $("#ppFile").addEventListener("change",e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{img=im;ox=0;oy=0;$("#ppZoom").value=1;draw();setSt($("#ppSt"),"Photo loaded - position it, then download the sheet.","ok")};im.src=URL.createObjectURL(f)});
+  $("#ppSize").addEventListener("change",draw);$("#ppZoom").addEventListener("input",draw);
+  cv.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY,ox,oy};cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener("pointermove",e=>{if(!drag)return;ox=drag.ox+(e.clientX-drag.x);oy=drag.oy+(e.clientY-drag.y);draw()});
+  ["pointerup","pointercancel"].forEach(ev=>cv.addEventListener(ev,()=>drag=null));
+  draw();
+  $("#ppDl").onclick=()=>{if(!img){setSt($("#ppSt"),"Upload a photo first.","err");return}const d=dims();const one=document.createElement("canvas");one.width=d.w;one.height=d.h;const octx=one.getContext("2d");octx.fillStyle="#fff";octx.fillRect(0,0,d.w,d.h);const z=num($("#ppZoom").value)||1;const base=Math.max(d.w/img.width,d.h/img.height)*z;const w=img.width*base,h=img.height*base;const sx=d.w/cv.width;octx.drawImage(img,d.w/2-w/2+ox*sx,d.h/2-h/2+oy*sx,w,h);const sheet=document.createElement("canvas");sheet.width=1800;sheet.height=1200;const sctx=sheet.getContext("2d");sctx.fillStyle="#fff";sctx.fillRect(0,0,1800,1200);const gap=24;const cols=Math.max(1,Math.floor((1800+gap)/(d.w+gap))),rows=Math.max(1,Math.floor((1200+gap)/(d.h+gap)));const tw=cols*d.w+(cols-1)*gap,th=rows*d.h+(rows-1)*gap;let X=(1800-tw)/2,Y=(1200-th)/2;sctx.strokeStyle="#CBD5E1";for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){sctx.drawImage(one,X+c*(d.w+gap),Y+r*(d.h+gap));sctx.strokeRect(X+c*(d.w+gap),Y+r*(d.h+gap),d.w,d.h)}sheet.toBlob(b=>{dl(b,"passport-photo-sheet.png");setSt($("#ppSt"),"Print sheet downloaded with "+(cols*rows)+" copies.","ok")})};
+};
+
+/* ---------- 6. BARCODE ---------- */
+T.barcode=`
+<div class="r2"><div class="f"><label class="lb">Barcode text / number</label><input class="in" id="bcText" value="OMNI-FREE-2026"></div>
+<div class="f"><label class="lb">Bar width</label><input class="in" type="range" id="bcW" min="1" max="4" step="0.5" value="2" style="padding:0"></div></div>
+<div style="text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px"><canvas id="bcCv"></canvas></div>
+<div class="btnrow"><button class="btn" id="bcGen">Generate Barcode</button><button class="btn cta" id="bcDl">Download PNG</button><span class="st" id="bcSt"></span></div>`;
+I.barcode=function(){
+  async function gen(){const st=$("#bcSt");try{await loadBC();const t=$("#bcText").value.trim();if(!t){setSt(st,"Enter some text first.","err");return false}JsBarcode("#bcCv",t,{format:"CODE128",width:num($("#bcW").value)||2,height:90,displayValue:true,fontSize:16,margin:12});setSt(st,"","");return true}catch(e){setSt(st,"Barcode could not be generated: "+e.message,"err");return false}}
+  $("#bcGen").onclick=gen;$("#bcText").addEventListener("input",gen);$("#bcW").addEventListener("input",gen);gen();
+  $("#bcDl").onclick=async()=>{if(await gen())$("#bcCv").toBlob(b=>{dl(b,"barcode.png");setSt($("#bcSt"),"Barcode PNG downloaded.","ok")})};
+};
+
+/* ---------- 7. WORKDAY ---------- */
+T.workday=`
+<h3 class="pj" style="margin:0 0 10px;font-size:16px">Working days between two dates</h3>
+<div class="r3"><div class="f"><label class="lb">Start date</label><input class="in" type="date" id="wdA"></div>
+<div class="f"><label class="lb">End date</label><input class="in" type="date" id="wdB"></div>
+<div class="f"><label class="lb">&nbsp;</label><button class="btn" id="wdCount" style="width:100%">Count Workdays</button></div></div>
+<p class="st" id="wdOut1" style="font-size:15px"></p>
+<h3 class="pj" style="margin:22px 0 10px;font-size:16px">Add or subtract workdays</h3>
+<div class="r3"><div class="f"><label class="lb">From date</label><input class="in" type="date" id="wdFrom"></div>
+<div class="f"><label class="lb">Workdays (use minus to go back)</label><input class="in" type="number" id="wdN" value="10" step="1"></div>
+<div class="f"><label class="lb">&nbsp;</label><button class="btn" id="wdAdd" style="width:100%">Calculate Date</button></div></div>
+<p class="st" id="wdOut2" style="font-size:15px"></p>
+<p class="kbd-note">Saturdays and Sundays are treated as non-working days. Public holidays are not included.</p>`;
+I.workday=function(){
+  const today=new Date().toISOString().slice(0,10);$("#wdA").value=today;$("#wdFrom").value=today;const d=new Date();d.setDate(d.getDate()+14);$("#wdB").value=d.toISOString().slice(0,10);
+  const isWd=dt=>{const g=dt.getDay();return g!==0&&g!==6};
+  function count(){const a=new Date($("#wdA").value+"T00:00:00"),b=new Date($("#wdB").value+"T00:00:00");if(isNaN(a)||isNaN(b))return;let lo=a,hi=b,flip=false;if(hi<lo){lo=b;hi=a;flip=true}let wd=0,tot=0;const cur=new Date(lo);while(cur<=hi){tot++;if(isWd(cur))wd++;cur.setDate(cur.getDate()+1)}setSt($("#wdOut1"),(flip?"(dates swapped) ":"")+wd+" working days out of "+tot+" calendar days.","ok")}
+  function add(){const from=new Date($("#wdFrom").value+"T00:00:00");let n=Math.trunc(num($("#wdN").value));if(isNaN(from))return;const step=n>=0?1:-1;let left=Math.abs(n);const cur=new Date(from);while(left>0){cur.setDate(cur.getDate()+step);if(isWd(cur))left--}setSt($("#wdOut2"),Math.abs(n)+" workdays "+(n<0?"before":"from")+" "+from.toDateString()+" lands on "+cur.toDateString()+".","ok")}
+  $("#wdCount").onclick=count;$("#wdAdd").onclick=add;count();add();
+};
+
+/* ---------- 8. MEETING MINUTES ---------- */
+T.minutes=`
+<div class="r2"><div class="f"><label class="lb">Meeting title</label><input class="in" id="mmTitle" value="Weekly Team Meeting"></div>
+<div class="f"><label class="lb">Date</label><input class="in" type="date" id="mmDate"></div></div>
+<div class="f"><label class="lb">Attendees (one per line)</label><textarea class="in" id="mmAtt" placeholder="Ali Khan&#10;Sara Ahmed"></textarea></div>
+<div class="f"><label class="lb">Agenda (one item per line)</label><textarea class="in" id="mmAg" placeholder="Review last week's progress&#10;Plan next sprint"></textarea></div>
+<div class="f"><label class="lb">Key discussion points</label><textarea class="in" id="mmDisc" placeholder="What was discussed..."></textarea></div>
+<div class="f"><label class="lb">Decisions made (one per line)</label><textarea class="in" id="mmDec" placeholder="Launch date moved to Friday"></textarea></div>
+<div class="f"><label class="lb">Action items (one per line - e.g. &quot;Sara: send report by Thursday&quot;)</label><textarea class="in" id="mmAct" placeholder="Name: task - due date"></textarea></div>
+<div class="btnrow"><button class="btn cta" id="mmDl">Download Minutes (HTML)</button><span class="st" id="mmSt"></span></div>`;
+I.minutes=function(){
+  $("#mmDate").value=new Date().toISOString().slice(0,10);
+  const lines=id=>$("#"+id).value.split("\n").map(s=>s.trim()).filter(Boolean);
+  $("#mmDl").onclick=()=>{const title=$("#mmTitle").value||"Meeting Minutes",date=$("#mmDate").value||"";const list=arr=>arr.length?"<ul>"+arr.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>":"<p>-</p>";const paras=t=>t.trim()?"<p>"+esc(t).replace(/\n/g,"<br>")+"</p>":"<p>-</p>";
+  const html="<!doctype html><html><head><meta charset='utf-8'><title>"+esc(title)+" - Minutes</title><style>body{font-family:Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#0F172A;line-height:1.6}h1{color:#2563EB;border-bottom:3px solid #2563EB;padding-bottom:8px}h2{margin-top:26px;color:#0F172A}ul{padding-left:20px}.meta{color:#64748B}</style></head><body><h1>"+esc(title)+"</h1><p class='meta'>Meeting minutes &middot; "+esc(date)+"</p><h2>Attendees</h2>"+list(lines("mmAtt"))+"<h2>Agenda</h2>"+list(lines("mmAg"))+"<h2>Discussion</h2>"+paras($("#mmDisc").value)+"<h2>Decisions</h2>"+list(lines("mmDec"))+"<h2>Action Items</h2>"+list(lines("mmAct"))+"<p class='meta' style='margin-top:36px'>Generated with Omni Free - Meeting Minutes Generator</p></body></html>";
+  dlText(html,"meeting-minutes.html","text/html;charset=utf-8");setSt($("#mmSt"),"Minutes downloaded - open the file in any browser to read or share it.","ok")};
+};
+</script>
+<script>
+"use strict";
+/* ---------- Spreadsheet shared helpers ---------- */
+async function ensureX(st){try{await loadXLSX();return true}catch(e){setSt(st,e.message,"err");return false}}
+function fileText(f){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsText(f)})}
+function fileBuf(f){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsArrayBuffer(f)})}
+async function wbFromFile(f){const buf=await fileBuf(f);return XLSX.read(buf,{type:"array"})}
+function sheetSel(sel,wb){sel.innerHTML=wb.SheetNames.map(n=>'<option value="'+esc(n)+'">'+esc(n)+"</option>").join("")}
+function dlXlsx(wb,name){const out=XLSX.write(wb,{bookType:"xlsx",type:"array"});dl(new Blob([out],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}),name)}
+function wbFromText(text){return XLSX.read(text,{type:"string"})}
+const dropHTML=tip=>'<div class="drop">'+tip+'</div>';
+
+/* ---------- 9. EXCEL TO CSV ---------- */
+T.x2c=dropHTML("Choose an Excel file (.xlsx or .xls). If the workbook has several sheets, pick which one to convert.")+`
+<div class="f" style="margin-top:13px"><label class="lb">Excel file</label><input class="in" type="file" id="x2cF" accept=".xlsx,.xls"></div>
+<div class="f"><label class="lb">Sheet</label><select class="in" id="x2cS"><option>Load a file first</option></select></div>
+<div class="btnrow"><button class="btn cta" id="x2cGo">Convert &amp; Download CSV</button><span class="st" id="x2cSt"></span></div>`;
+I.x2c=function(){let wb=null;$("#x2cF").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;const st=$("#x2cSt");if(!await ensureX(st))return;try{wb=await wbFromFile(f);sheetSel($("#x2cS"),wb);setSt(st,"Loaded "+f.name+" - "+wb.SheetNames.length+" sheet(s).","ok")}catch(err){setSt(st,"Could not read that file: "+err.message,"err")}});
+$("#x2cGo").onclick=async e=>{const st=$("#x2cSt");if(!wb){setSt(st,"Choose an Excel file first.","err");return}await busy(e.target,async()=>{const ws=wb.Sheets[$("#x2cS").value];const csv=XLSX.utils.sheet_to_csv(ws);dlText(csv,"sheet.csv","text/csv;charset=utf-8");setSt(st,"CSV downloaded for sheet \""+$("#x2cS").value+"\".","ok")})}};
+
+/* ---------- 10. CSV TO EXCEL ---------- */
+T.c2x=dropHTML("Choose a CSV file and convert it into a real Excel workbook with a proper sheet.")+`
+<div class="f" style="margin-top:13px"><label class="lb">CSV file</label><input class="in" type="file" id="c2xF" accept=".csv,.txt"></div>
+<div class="f"><label class="lb">Sheet name</label><input class="in" id="c2xName" value="Sheet1"></div>
+<div class="btnrow"><button class="btn cta" id="c2xGo">Convert &amp; Download Excel</button><span class="st" id="c2xSt"></span></div>`;
+I.c2x=function(){let text=null,fname="data";$("#c2xF").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;text=await fileText(f);fname=f.name.replace(/\.[^.]+$/,"");setSt($("#c2xSt"),"Loaded "+f.name+".","ok")});
+$("#c2xGo").onclick=async e=>{const st=$("#c2xSt");if(text==null){setSt(st,"Choose a CSV file first.","err");return}if(!await ensureX(st))return;await busy(e.target,async()=>{const wb0=wbFromText(text);const ws=wb0.Sheets[wb0.SheetNames[0]];const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,($("#c2xName").value||"Sheet1").slice(0,31));dlXlsx(wb,fname+".xlsx");setSt(st,"Excel file downloaded.","ok")})}};
+
+/* ---------- 11. CSV TO JSON ---------- */
+T.c2j=dropHTML("Convert CSV into a JSON array. The first row becomes the keys. Use a file, or paste CSV below.")+`
+<div class="f" style="margin-top:13px"><label class="lb">CSV file (optional)</label><input class="in" type="file" id="c2jF" accept=".csv,.txt"></div>
+<div class="f"><label class="lb">Or paste CSV</label><textarea class="in" id="c2jT" placeholder="name,age,city&#10;Ali,30,Lahore">name,age,city
+Ali,30,Lahore
+Sara,25,Karachi</textarea></div>
+<div class="f"><label class="lb">JSON preview</label><textarea class="in" id="c2jOut" readonly placeholder="Converted JSON will appear here" style="min-height:110px"></textarea></div>
+<div class="btnrow"><button class="btn" id="c2jGo">Convert</button><button class="btn cta" id="c2jDl">Download JSON</button><span class="st" id="c2jSt"></span></div>`;
+I.c2j=function(){let last=null;$("#c2jF").addEventListener("change",async e=>{const f=e.target.files[0];if(f)$("#c2jT").value=await fileText(f)});
+async function conv(){const st=$("#c2jSt");if(!await ensureX(st))return null;try{const wb=wbFromText($("#c2jT").value);const ws=wb.Sheets[wb.SheetNames[0]];const rows=XLSX.utils.sheet_to_json(ws,{defval:""});last=JSON.stringify(rows,null,2);$("#c2jOut").value=last;setSt(st,"Converted "+rows.length+" row(s).","ok");return last}catch(err){setSt(st,"Could not parse that CSV.","err");return null}}
+$("#c2jGo").onclick=e=>busy(e.target,conv);
+$("#c2jDl").onclick=async e=>{const j=last||await conv();if(j)dlText(j,"data.json","application/json;charset=utf-8")}};
+
+/* ---------- 12. JSON TO CSV ---------- */
+T.j2c=dropHTML("Paste a JSON array of objects and convert it into a CSV table. Keys become the header row.")+`
+<div class="f" style="margin-top:13px"><label class="lb">JSON file (optional)</label><input class="in" type="file" id="j2cF" accept=".json,.txt"></div>
+<div class="f"><label class="lb">JSON array</label><textarea class="in" id="j2cT" style="min-height:120px">[{"name":"Ali","age":30,"city":"Lahore"},{"name":"Sara","age":25,"city":"Karachi"}]</textarea></div>
+<div class="f"><label class="lb">CSV preview</label><textarea class="in" id="j2cOut" readonly placeholder="Converted CSV will appear here" style="min-height:100px"></textarea></div>
+<div class="btnrow"><button class="btn" id="j2cGo">Convert</button><button class="btn cta" id="j2cDl">Download CSV</button><span class="st" id="j2cSt"></span></div>`;
+I.j2c=function(){let last=null;$("#j2cF").addEventListener("change",async e=>{const f=e.target.files[0];if(f)$("#j2cT").value=await fileText(f)});
+async function conv(){const st=$("#j2cSt");if(!await ensureX(st))return null;try{const data=JSON.parse($("#j2cT").value);if(!Array.isArray(data)||!data.length||typeof data[0]!=="object")throw new Error("Expected a JSON array of objects");const ws=XLSX.utils.json_to_sheet(data);last=XLSX.utils.sheet_to_csv(ws);$("#j2cOut").value=last;setSt(st,"Converted "+data.length+" record(s).","ok");return last}catch(err){setSt(st,"Invalid JSON: "+err.message,"err");return null}}
+$("#j2cGo").onclick=e=>busy(e.target,conv);
+$("#j2cDl").onclick=async e=>{const c=last||await conv();if(c)dlText(c,"data.csv","text/csv;charset=utf-8")}};
+
+/* ---------- 13. EXCEL TO JSON ---------- */
+T.x2j=dropHTML("Export any sheet of an Excel workbook as a JSON array - ready for apps, APIs and code.")+`
+<div class="f" style="margin-top:13px"><label class="lb">Excel file</label><input class="in" type="file" id="x2jF" accept=".xlsx,.xls"></div>
+<div class="f"><label class="lb">Sheet</label><select class="in" id="x2jS"><option>Load a file first</option></select></div>
+<div class="f"><label class="lb">JSON preview</label><textarea class="in" id="x2jOut" readonly placeholder="Converted JSON will appear here" style="min-height:110px"></textarea></div>
+<div class="btnrow"><button class="btn" id="x2jGo">Convert</button><button class="btn cta" id="x2jDl">Download JSON</button><span class="st" id="x2jSt"></span></div>`;
+I.x2j=function(){let wb=null,last=null;$("#x2jF").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;const st=$("#x2jSt");if(!await ensureX(st))return;try{wb=await wbFromFile(f);sheetSel($("#x2jS"),wb);setSt(st,"Loaded "+f.name+".","ok")}catch(err){setSt(st,"Could not read that file: "+err.message,"err")}});
+function conv(){if(!wb){setSt($("#x2jSt"),"Choose an Excel file first.","err");return null}const ws=wb.Sheets[$("#x2jS").value];const rows=XLSX.utils.sheet_to_json(ws,{defval:""});last=JSON.stringify(rows,null,2);$("#x2jOut").value=last;setSt($("#x2jSt"),"Converted "+rows.length+" row(s).","ok");return last}
+$("#x2jGo").onclick=conv;$("#x2jDl").onclick=()=>{const j=last||conv();if(j)dlText(j,"sheet.json","application/json;charset=utf-8")}};
+
+/* ---------- 14. JSON TO EXCEL ---------- */
+T.j2x=dropHTML("Convert a JSON array of objects into a formatted Excel workbook.")+`
+<div class="f" style="margin-top:13px"><label class="lb">JSON file (optional)</label><input class="in" type="file" id="j2xF" accept=".json,.txt"></div>
+<div class="f"><label class="lb">JSON array</label><textarea class="in" id="j2xT" style="min-height:110px">[{"name":"Ali","age":30,"city":"Lahore"},{"name":"Sara","age":25,"city":"Karachi"}]</textarea></div>
+<div class="f"><label class="lb">Sheet name</label><input class="in" id="j2xName" value="Data"></div>
+<div class="btnrow"><button class="btn cta" id="j2xGo">Convert &amp; Download Excel</button><span class="st" id="j2xSt"></span></div>`;
+I.j2x=function(){$("#j2xF").addEventListener("change",async e=>{const f=e.target.files[0];if(f)$("#j2xT").value=await fileText(f)});
+$("#j2xGo").onclick=async e=>{const st=$("#j2xSt");if(!await ensureX(st))return;await busy(e.target,async()=>{try{const data=JSON.parse($("#j2xT").value);if(!Array.isArray(data)||!data.length||typeof data[0]!=="object")throw new Error("Expected a JSON array of objects");const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(data),($("#j2xName").value||"Data").slice(0,31));dlXlsx(wb,"data.xlsx");setSt(st,"Excel file downloaded with "+data.length+" row(s).","ok")}catch(err){setSt(st,"Invalid JSON: "+err.message,"err")}})}};
+
+/* ---------- 15. CSV / TSV ---------- */
+T.ctsv=dropHTML("Switch data between comma-separated (CSV) and tab-separated (TSV) formats, in either direction.")+`
+<div class="r2" style="margin-top:13px"><div class="f"><label class="lb">Direction</label><select class="in" id="ctDir"><option value="c2t">CSV &rarr; TSV</option><option value="t2c">TSV &rarr; CSV</option></select></div>
+<div class="f"><label class="lb">Input file (optional)</label><input class="in" type="file" id="ctF" accept=".csv,.tsv,.txt"></div></div>
+<div class="f"><label class="lb">Input</label><textarea class="in" id="ctIn" placeholder="Paste your data here">name,age,city
+Ali,30,Lahore</textarea></div>
+<div class="f"><label class="lb">Output</label><textarea class="in" id="ctOut" readonly placeholder="Converted data will appear here"></textarea></div>
+<div class="btnrow"><button class="btn" id="ctGo">Convert</button><button class="btn cta" id="ctDl">Download Result</button><span class="st" id="ctSt"></span></div>`;
+I.ctsv=function(){let last=null;$("#ctF").addEventListener("change",async e=>{const f=e.target.files[0];if(f)$("#ctIn").value=await fileText(f)});
+async function conv(){const st=$("#ctSt");if(!await ensureX(st))return null;const toTsv=$("#ctDir").value==="c2t";try{const wb=XLSX.read($("#ctIn").value,{type:"string",FS:toTsv?",":"\t"});const ws=wb.Sheets[wb.SheetNames[0]];last=XLSX.utils.sheet_to_csv(ws,{FS:toTsv?"\t":","});$("#ctOut").value=last;setSt(st,"Converted to "+(toTsv?"TSV":"CSV")+".","ok");return last}catch(err){setSt(st,"Conversion failed: "+err.message,"err");return null}}
+$("#ctGo").onclick=e=>busy(e.target,conv);
+$("#ctDl").onclick=async()=>{const r=last||await conv();if(r)dlText(r,$("#ctDir").value==="c2t"?"data.tsv":"data.csv","text/plain;charset=utf-8")}};
+
+/* ---------- 16. CSV TABLE EDITOR ---------- */
+T.editor=dropHTML("Open a CSV file (or use the sample) and edit it as a table. Click any cell to change it, add or remove rows, then download.")+`
+<div class="btnrow" style="margin-top:6px"><label class="btn ghost sm" style="cursor:pointer">Open CSV File<input type="file" id="edF" accept=".csv,.txt" hidden></label><button class="btn ghost sm" id="edAdd">+ Add Row</button><button class="btn cta sm" id="edDl">Download Edited CSV</button></div>
+<div class="tblwrap" style="margin-top:13px;max-height:420px;overflow:auto"><table class="tb" id="edT"></table></div>
+<p class="st" id="edSt"></p>`;
+I.editor=function(){let header=["Name","Age","City"],rows=[["Ali","30","Lahore"],["Sara","25","Karachi"]];
+function render(){const t=$("#edT");let h="<thead><tr>"+header.map((c,i)=>'<th><input value="'+esc(c)+'" data-h="'+i+'"></th>').join("")+"<th></th></tr></thead><tbody>";rows.forEach((r,ri)=>{h+="<tr>"+header.map((c,ci)=>'<td><input value="'+esc(r[ci]==null?"":r[ci])+'" data-r="'+ri+'" data-c="'+ci+'"></td>').join("")+'<td><button class="btn ghost sm" data-del="'+ri+'">&times;</button></td></tr>'});t.innerHTML=h+"</tbody>";t.querySelectorAll("input").forEach(inp=>inp.addEventListener("input",()=>{if(inp.dataset.h!==undefined)header[+inp.dataset.h]=inp.value;else rows[+inp.dataset.r][+inp.dataset.c]=inp.value}));t.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{rows.splice(+b.dataset.del,1);render()})}
+render();
+$("#edF").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;const st=$("#edSt");if(!await ensureX(st))return;try{const wb=wbFromText(await fileText(f));const ws=wb.Sheets[wb.SheetNames[0]];const aoa=XLSX.utils.sheet_to_json(ws,{header:1,defval:""});if(!aoa.length)throw new Error("Empty file");header=aoa[0].map(String);rows=aoa.slice(1).map(r=>header.map((_,i)=>r[i]==null?"":String(r[i])));render();setSt(st,"Loaded "+f.name+" - "+rows.length+" row(s).","ok")}catch(err){setSt(st,"Could not read that file: "+err.message,"err")}});
+$("#edAdd").onclick=()=>{rows.push(header.map(()=>""));render()};
+$("#edDl").onclick=async()=>{const st=$("#edSt");if(!await ensureX(st))return;const ws=XLSX.utils.aoa_to_sheet([header,...rows]);dlText(XLSX.utils.sheet_to_csv(ws),"edited.csv","text/csv;charset=utf-8");setSt(st,"Edited CSV downloaded.","ok")}};
+
+/* ---------- 17. COLUMN EXTRACTOR ---------- */
+T.columns=dropHTML("Load an Excel sheet, tick the columns you want to keep, and download just those columns as CSV.")+`
+<div class="r2" style="margin-top:13px"><div class="f"><label class="lb">Excel file</label><input class="in" type="file" id="colF" accept=".xlsx,.xls"></div>
+<div class="f"><label class="lb">Sheet</label><select class="in" id="colS"><option>Load a file first</option></select></div></div>
+<div class="f"><label class="lb">Columns to keep</label><div id="colList"><span class="kbd-note">Columns will appear here after you load a file.</span></div></div>
+<div class="btnrow"><button class="btn cta" id="colGo">Extract &amp; Download CSV</button><span class="st" id="colSt"></span></div>`;
+I.columns=function(){let wb=null,aoa=[];async function loadSheet(){if(!wb)return;const ws=wb.Sheets[$("#colS").value];aoa=XLSX.utils.sheet_to_json(ws,{header:1,defval:""});const head=aoa[0]||[];$("#colList").innerHTML=head.map((c,i)=>'<label class="chk"><input type="checkbox" value="'+i+'" checked> '+esc(c===""||c==null?"Column "+(i+1):c)+"</label>").join("")||'<span class="kbd-note">This sheet has no header row.</span>'}
+$("#colF").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;const st=$("#colSt");if(!await ensureX(st))return;try{wb=await wbFromFile(f);sheetSel($("#colS"),wb);await loadSheet();setSt(st,"Loaded "+f.name+" - tick the columns to keep.","ok")}catch(err){setSt(st,"Could not read that file: "+err.message,"err")}});
+$("#colS").addEventListener("change",loadSheet);
+$("#colGo").onclick=()=>{const st=$("#colSt");const picked=Array.from($("#colList").querySelectorAll("input:checked")).map(c=>+c.value);if(!picked.length){setSt(st,"Tick at least one column.","err");return}const out=aoa.map(r=>picked.map(i=>r[i]==null?"":r[i]));const ws=XLSX.utils.aoa_to_sheet(out);dlText(XLSX.utils.sheet_to_csv(ws),"columns.csv","text/csv;charset=utf-8");setSt(st,"Extracted "+picked.length+" column(s), "+out.length+" row(s).","ok")}};
+
+/* ---------- 18. MERGE CSV ---------- */
+T.merge=dropHTML("Select two or more CSV files with the same header row. They are combined into one file, in the order selected.")+`
+<div class="f" style="margin-top:13px"><label class="lb">CSV files</label><input class="in" type="file" id="mgF" accept=".csv,.txt" multiple></div>
+<p class="st" id="mgInfo"></p>
+<div class="btnrow"><button class="btn cta" id="mgGo">Merge &amp; Download CSV</button><span class="st" id="mgSt"></span></div>`;
+I.merge=function(){let files=[];$("#mgF").addEventListener("change",e=>{files=Array.from(e.target.files);setSt($("#mgInfo"),files.length?files.length+" file(s) selected: "+files.map(f=>f.name).join(", "):"","")});
+$("#mgGo").onclick=async e=>{const st=$("#mgSt");if(files.length<2){setSt(st,"Select at least two CSV files.","err");return}if(!await ensureX(st))return;await busy(e.target,async()=>{try{let header=null,combined=[];for(const f of files){const wb=wbFromText(await fileText(f));const ws=wb.Sheets[wb.SheetNames[0]];const aoa=XLSX.utils.sheet_to_json(ws,{header:1,defval:""});if(!aoa.length)throw new Error(f.name+" is empty");const h=JSON.stringify(aoa[0]);if(header===null){header=h;combined.push(aoa[0])}else if(h!==header)throw new Error("Headers do not match in "+f.name+" - all files need the same first row.");combined.push(...aoa.slice(1))}const ws=XLSX.utils.aoa_to_sheet(combined);dlText(XLSX.utils.sheet_to_csv(ws),"merged.csv","text/csv;charset=utf-8");setSt(st,"Merged "+files.length+" files into "+(combined.length-1)+" data row(s).","ok")}catch(err){setSt(st,err.message,"err")}})}};
+</script>
+<script>
+"use strict";
+/* Scroll reveals (cannot miss) + back-to-top */
+(function(){
+  var RM=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var els=Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
+  /* Stagger: cards in the same grid get transition-delay in 0.09s steps by order */
+  if(!RM){document.querySelectorAll(".grid").forEach(function(g){Array.prototype.forEach.call(g.querySelectorAll(".card[data-reveal]"),function(c,i){c.style.transitionDelay=(i*0.09).toFixed(2)+"s"})})}
+  var pending=els.slice();
+  function cleanup(el){el.classList.remove("inview");el.removeAttribute("data-reveal");el.style.transitionDelay=""}
+  function reveal(el){
+    if(el.getAttribute("data-reveal")===null)return;
+    var i=pending.indexOf(el);if(i>-1)pending.splice(i,1);
+    if(RM){cleanup(el);return}
+    el.classList.add("inview");
+    var d=parseFloat(el.style.transitionDelay)||0;
+    setTimeout(function(){cleanup(el)},Math.round(d*1000)+1150);
+  }
+  /* Trigger 1: IntersectionObserver */
+  var io=null;
+  if("IntersectionObserver" in window&&!RM){
+    io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){reveal(en.target);io.unobserve(en.target)}})},{threshold:0.05});
+    els.forEach(function(el){io.observe(el)});
+  }
+  /* Trigger 2: rAF-throttled scroll / resize / load checker (position-aware: reveals only when top is above 95% of viewport height) */
+  var toTop=document.getElementById("toTop"),ticking=false;
+  function check(){
+    ticking=false;
+    var limit=window.innerHeight*0.95,left=[];
+    pending.forEach(function(el){if(el.getBoundingClientRect().top<limit)reveal(el);else left.push(el)});
+    pending=left;
+    if(toTop)toTop.classList.toggle("show",window.scrollY>600||window.pageYOffset>600);
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(check)}}
+  window.addEventListener("scroll",onScroll,{passive:true});
+  window.addEventListener("resize",onScroll);
+  if(toTop)toTop.addEventListener("click",function(){window.scrollTo({top:0,behavior:RM?"auto":"smooth"})});
+  check();
+  /* SAFETY (position-aware only): timed re-checks run the same viewport test above — an element is revealed ONLY when its bounding-rect top is above 95% of the viewport height. Below-fold elements stay hidden until they scroll into view. */
+  if(document.readyState==="complete"){setTimeout(check,2500)}
+  else{window.addEventListener("load",function(){check();setTimeout(check,2500)})}
+})();
+</script>
+<script defer src="data:application/javascript;base64,InVzZSBzdHJpY3QiOygoKT0+e3ZhciB0PSh0LGUpPT4oKT0+KHQmJihlPXQodD0wKSksZSksZT0odCxlKT0+KCk9PihlfHx0KChlPXtleHBvcnRzOnt9fSkuZXhwb3J0cyxlKSxlLmV4cG9ydHMpO2Z1bmN0aW9uIG4odCl7bGV0IGU9bG9jYXRpb24uaHJlZjtpZih0KXtsZXQgbj1uZXcgVVJMKGUpO2lmKG4ucGF0aG5hbWUhPT10KXJldHVybiBuLnBhdGhuYW1lPXQsbi5zZWFyY2g9IiIsbi5ocmVmfXJldHVybiBlfWZ1bmN0aW9uIHIoKXtyZXR1cm4hIShuYXZpZ2F0b3Iud2ViZHJpdmVyfHxuYXZpZ2F0b3IudXNlckFnZW50LmluY2x1ZGVzKCJIZWFkbGVzcyIpKX12YXIgaT10KCgpPT57fSk7ZnVuY3Rpb24gYSh0LGUsbil7bGV0IHI9bCgpLGk9cCh0KSxhPXJbdF0sbz1yW2ldLHU9YT09PWU/ey4uLm8sLi4ubn06bjtpZihhPT09ZSYmZihvLHUpKXJldHVybiExO2xldHtbaV06cywuLi5jfT1yO3JldHVybiBkKHsuLi5jLFt0XTplLC4uLk9iamVjdC5rZXlzKHUpLmxlbmd0aCYme1tpXTp1fX0pLCEwfWZ1bmN0aW9uIG8oKXtkKHt9KX1mdW5jdGlvbiB1KCl7bGV0e3VzZXJJZDp0LGdyb3VwSWQ6ZSx0cmFpdHM6bixncm91cFRyYWl0czpyfT1sKCksaT17Li4ubn07Zm9yKGxldFthLG9db2YgT2JqZWN0LmVudHJpZXMobnVsbCE9cj9yOnt9KSlpW2Bncm91cF8ke2F9YF09bztyZXR1cm57Li4udCYme3VzZXJJZDp0fSwuLi5lJiZ7Z3JvdXBJZDplfSwuLi5PYmplY3Qua2V5cyhpKS5sZW5ndGgmJntwcm9wczppfX19ZnVuY3Rpb24gbCgpe2lmKGcpcmV0dXJuIGg7dHJ5e2xldCB0PWxvY2FsU3RvcmFnZS5nZXRJdGVtKHYpO2g9dD9zKEpTT04ucGFyc2UodCkpOnt9fWNhdGNoKGUpe31yZXR1cm4gaH1mdW5jdGlvbiBkKHQpe2g9dDt0cnl7dC51c2VySWR8fHQuZ3JvdXBJZD9sb2NhbFN0b3JhZ2Uuc2V0SXRlbSh2LEpTT04uc3RyaW5naWZ5KHQpKTpsb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbSh2KSxnPSExfWNhdGNoKGUpe2c9ITB9fWZ1bmN0aW9uIHModCl7cmV0dXJuey4uLiJzdHJpbmciPT10eXBlb2YgdC51c2VySWQmJnt1c2VySWQ6dC51c2VySWQsLi4uYyh0LnRyYWl0cykmJnt0cmFpdHM6dC50cmFpdHN9fSwuLi4ic3RyaW5nIj09dHlwZW9mIHQuZ3JvdXBJZCYme2dyb3VwSWQ6dC5ncm91cElkLC4uLmModC5ncm91cFRyYWl0cykmJntncm91cFRyYWl0czp0Lmdyb3VwVHJhaXRzfX19fWZ1bmN0aW9uIGModCl7cmV0dXJuIm9iamVjdCI9PXR5cGVvZiB0JiZudWxsIT09dCYmIUFycmF5LmlzQXJyYXkodCl9ZnVuY3Rpb24gcCh0KXtyZXR1cm4idXNlcklkIj09PXQ/InRyYWl0cyI6Imdyb3VwVHJhaXRzIn1mdW5jdGlvbiBmKHQ9e30sZT17fSl7bGV0IG49T2JqZWN0LmtleXModCk7cmV0dXJuIG4ubGVuZ3RoPT09T2JqZWN0LmtleXMoZSkubGVuZ3RoJiZuLmV2ZXJ5KG49Pm4gaW4gZSYmdFtuXT09PWVbbl0pfXZhciB2LGgsZyx5PXQoKCk9Pnt2PSJfX3ZhX2F0dHJpYnV0aW9uIixoPXt9LGc9ITF9KTtlKCgpPT57aSgpLHkoKSxmdW5jdGlvbigpe3ZhciB0O2xldCBlPSIwLjEuMyIsaT10PT50LGw9ZG9jdW1lbnQsZD1sLmN1cnJlbnRTY3JpcHQ7aWYocigpKXJldHVybjtsZXQgcz1udWxsIT0odD1udWxsPT1kP3ZvaWQgMDpkLmRhdGFzZXQpP3Q6e30sYz13KHMsInZpZXciKSxwPXcocywiZXZlbnQiKSxmPXcocywic2Vzc2lvbiIpLHY9dyhzLCJpZGVudGlmeSIpLGg9dyhzLCJncm91cCIpLGc9bnVsbCx5PW51bGwsXz0hMDtmdW5jdGlvbiB3KHQsZSl7cmV0dXJuIHRbYCR7ZX1FbmRwb2ludGBdfHwoImVuZHBvaW50ImluIHQ/YCR7dC5lbmRwb2ludH0vJHtlfWA6YCR7bnVsbCE9ZCYmZC5zcmMuaW5jbHVkZXMoIi92YS8iKT8iL3ZhIjoiL192ZXJjZWwvaW5zaWdodHMifS8ke2V9YCl9YXN5bmMgZnVuY3Rpb24gSSh0KXtpZih0JiYhQXJyYXkuaXNBcnJheSh0KSlyZXR1cm57cDp0fTtsZXQgZT1sLnF1ZXJ5U2VsZWN0b3JBbGwoIltkYXRhLWZsYWctdmFsdWVzXSIpO2lmKCFkfHwhZS5sZW5ndGgpcmV0dXJuO2xldCBuPW5ldyBVUkwoZC5zcmMpLHI9bi5wYXRobmFtZS5zcGxpdCgiLyIpLGk9ci5wb3AoKTtyZXR1cm4gaSYmci5wdXNoKCJmbGFncyIsaSksbi5wYXRobmFtZT1yLmpvaW4oIi8iKSxpbXBvcnQobi5ocmVmKS50aGVuKG49Pm4uZ2F0aGVyKGUsdCkpfWFzeW5jIGZ1bmN0aW9uIG0odCxlKXt0cnl7YXdhaXQgZmV0Y2godCx7bWV0aG9kOiJQT1NUIixrZWVwYWxpdmU6ITAsaGVhZGVyczp7IkNvbnRlbnQtVHlwZSI6ImFwcGxpY2F0aW9uL2pzb24ifSxib2R5OkpTT04uc3RyaW5naWZ5KGUpfSl9Y2F0Y2gobil7fX1hc3luYyBmdW5jdGlvbiBrKHt0eXBlOnQsZGF0YTpyLG9wdGlvbnM6YX0pe3ZhciBvO2xldCBkPW4oeSksZj1udWxsPT1hP3ZvaWQgMDphLl9fY2RwLHY9bC5yZWZlcnJlcixoPWkoe3R5cGU6dCx1cmw6ZCxwYXlsb2FkOnIsLi4udm9pZCAwIT09ZiYme19fY2RwOmZ9fSk7aWYoITE9PT1ofHxudWxsPT09aClyZXR1cm47aCYmKGQ9aC51cmwscj1udWxsIT0obz1oLnBheWxvYWQpP286cixmPWguX19jZHApO2xldCBfPXYuaW5jbHVkZXMobG9jYXRpb24uaG9zdCksdz17bzpkLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9LC4uLm51bGwhPWEmJmEud2l0aFJlZmVycmVyJiYhXz97cjp2fTp7fSwuLi51KCksLi4uImV2ZW50Ij09PXQmJnImJntlbjpyLm5hbWUsZWQ6ci5kYXRhfSxmOmF3YWl0IEkobnVsbD09YT92b2lkIDA6YS5mbGFncykuY2F0Y2goKCk9Pnt9KSwuLi52b2lkIDAhPT1mJiZ7X19jZHA6Zn19O3JldHVybiBtKCJwYWdldmlldyI9PT10P2M6cCx3KX1hc3luYyBmdW5jdGlvbiBiKHQ9e30pe3JldHVybiBrKHt0eXBlOiJwYWdldmlldyIsb3B0aW9uczp7d2l0aFJlZmVycmVyOnQud2l0aFJlZmVycmVyLF9fY2RwOnQuX19jZHB9fSl9YXN5bmMgZnVuY3Rpb24gUyh0LGUsbil7cmV0dXJuIGsoe3R5cGU6ImV2ZW50IixkYXRhOntuYW1lOnQsZGF0YTplfSxvcHRpb25zOnt3aXRoUmVmZXJyZXI6ITAsZmxhZ3M6bnVsbD09bj92b2lkIDA6bi5mbGFncyxfX2NkcDpudWxsPT1uP3ZvaWQgMDpuLl9fY2RwfX0pfWFzeW5jIGZ1bmN0aW9uIFIodCxyLG8sbCxkKXt2YXIgYyxwO2xldCBmPXt0eXBlOiJldmVudCIsdXJsOm4oeSkscGF5bG9hZDp7bmFtZTp0LGRhdGE6ey4uLmwsW3JdOm99fSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19LF89aShmKTtpZighMT09PV98fG51bGw9PT1fKXJldHVybjtsZXQgdz1ffHxmO2Q9dy5fX2NkcDtsZXR7W3JdOkksLi4ua309bnVsbCE9KHA9bnVsbD09KGM9dy5wYXlsb2FkKT92b2lkIDA6Yy5kYXRhKT9wOnt9O2lmKCJzdHJpbmciIT10eXBlb2YgSXx8IUl8fCFhKHIsSSxrKSYmdm9pZCAwPT09ZClyZXR1cm47bGV0IGI9ey4uLntvOncudXJsLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9fSwuLi51KCksZW46dCwuLi5PYmplY3Qua2V5cyhrKS5sZW5ndGgmJntlZDprfSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19O3JldHVybiBtKCJpZGVudGlmeSI9PT10P3Y6aCxiKX1hc3luYyBmdW5jdGlvbiBPKCl7YXdhaXQgZmV0Y2goZix7bWV0aG9kOiJHRVQiLGtlZXBhbGl2ZTohMH0pLmNhdGNoKCgpPT57fSl9ZnVuY3Rpb24gaih0KXtyZXR1cm4gdC5wYXRobmFtZT09PW5ldyBVUkwoQSkucGF0aG5hbWV9ZnVuY3Rpb24gVCh0KXtsZXQgZT10PyJzdHJpbmciPT10eXBlb2YgdD9uZXcgVVJMKHQsbG9jYXRpb24ub3JpZ2luKTpuZXcgVVJMKHQuaHJlZik6bnVsbDshZXx8aihlKXx8ZS5oYXNoJiZqKGUpfHxiKCl9bGV0IEE9bigpLEw9KCk9Pnt2YXIgdDt3aW5kb3cudmE9ZnVuY3Rpb24odCxlKXsiYmVmb3JlU2VuZCI9PT10P2k9ZToiZXZlbnQiPT09dD9lJiZTKGUubmFtZSxlLmRhdGEsey4uLmUub3B0aW9ucyxfX2NkcDplLl9fY2RwfSk6InBhZ2V2aWV3Ij09PXQ/ZSYmKGUucm91dGUmJihnPWUucm91dGUpLGUucGF0aCYmKHk9ZS5wYXRoKSxiKHt3aXRoUmVmZXJyZXI6XyxfX2NkcDplLl9fY2RwfSksXz0hMSk6ImlkZW50aWZ5Ij09PXQ/bnVsbCE9ZSYmZS51c2VySWQmJlIoImlkZW50aWZ5IiwidXNlcklkIixlLnVzZXJJZCxlLnRyYWl0cyxlLl9fY2RwKToiZ3JvdXAiPT09dD9udWxsIT1lJiZlLmdyb3VwSWQmJlIoImdyb3VwIiwiZ3JvdXBJZCIsZS5ncm91cElkLGUudHJhaXRzLGUuX19jZHApOiJyZXNldCIhPT10fHxvKCksImVuYWJsZUNvb2tpZSI9PT10JiZPKCl9LG51bGw9PSh0PXdpbmRvdy52YXEpfHx0LmZvckVhY2goKFt0LGVdKT0+e3dpbmRvdy52YSh0LGUpfSl9OygoKT0+e2lmKHdpbmRvdy52YWl8fCh3aW5kb3cudmFpPSEwLEwoKSxzLmRpc2FibGVBdXRvVHJhY2spKXJldHVybjtiKHt3aXRoUmVmZXJyZXI6ITB9KTtsZXQgdD1oaXN0b3J5LnB1c2hTdGF0ZS5iaW5kKGhpc3RvcnkpO2hpc3RvcnkucHVzaFN0YXRlPWZ1bmN0aW9uKC4uLmUpe3QoLi4uZSk7dHJ5e1QoZVsyXSksQT1uKCl9Y2F0Y2gocil7fX0sd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInBvcHN0YXRlIixmdW5jdGlvbigpe1QobigpKSxBPW4oKX0pfSkoKX0oKX0pKCl9KSgpOw=="></script>
+</body>
+</html>

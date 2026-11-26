@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Omni Free Blog - PDF, Image, Study &amp; Office Tips and Guides</title>
+<meta name="description" content="Practical guides and tips for Omni Free's online tools — merging and editing PDFs, compressing images, study calculators, developer utilities and office documents. Free, step-by-step, no sign-up." />
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/blog.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Omni Free" />
+<meta property="og:title" content="Omni Free Blog - PDF, Image, Study &amp; Office Tips and Guides" />
+<meta property="og:description" content="Practical guides and tips for Omni Free's online tools — merging and editing PDFs, compressing images, study calculators, developer utilities and office documents. Free, step-by-step, no sign-up." />
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/blog.html" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Omni Free Blog - PDF, Image, Study &amp; Office Tips and Guides" />
+<meta name="twitter:description" content="Practical guides and tips for Omni Free's online tools. Free, step-by-step, no sign-up." />
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<script>
+  // Enable hidden pre-reveal states only when JS runs, and set the theme
+  // before first paint so there is no flash.
+  document.documentElement.classList.add('js-anim');
+  (function () {
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
+  })();
+</script>
+<style>
+  :root {
+    color-scheme: light;
+    --navy: #0F172A;
+    --blue: #2563EB;
+    --blue-dark: #1D4ED8;
+    --sky: #38BDF8;
+    --orange: #F97316;
+    --orange-dark: #EA580C;
+    --bg: #F6F9FE;
+    --surface: #FFFFFF;
+    --surface-soft: #EFF6FF;
+    --ink: #0F172A;
+    --ink-soft: #475569;
+    --ink-faint: #64748B;
+    --line: #E2E8F0;
+    --header-bg: rgba(255, 255, 255, 0.82);
+    --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.06), 0 12px 32px rgba(15, 23, 42, 0.06);
+    --shadow-lift: 0 10px 24px rgba(37, 99, 235, 0.14), 0 24px 48px rgba(15, 23, 42, 0.14);
+    --hero-grad: linear-gradient(135deg, #0F172A 0%, #1E3A8A 52%, #2563EB 100%);
+  }
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0B1220;
+    --surface: #111C33;
+    --surface-soft: #16233F;
+    --ink: #F1F5F9;
+    --ink-soft: #C3CEDF;
+    --ink-faint: #8FA1BB;
+    --line: #223354;
+    --header-bg: rgba(11, 18, 32, 0.82);
+    --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.35), 0 12px 32px rgba(0, 0, 0, 0.3);
+    --shadow-lift: 0 10px 24px rgba(37, 99, 235, 0.25), 0 24px 48px rgba(0, 0, 0, 0.45);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, .logo-text { font-family: "Plus Jakarta Sans", "Inter", sans-serif; }
+  a { color: var(--blue); text-decoration: none; }
+  img, svg { display: block; }
+
+  /* ---------- Header ---------- */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--header-bg);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 20px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    flex-shrink: 0;
+  }
+  .logo-mark {
+    width: 38px; height: 38px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, var(--blue) 0%, var(--sky) 100%);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+  }
+  .logo-text { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.01em; }
+  .logo-text span { color: var(--blue); }
+  .main-nav {
+    display: flex;
+    gap: 4px;
+    margin-left: auto;
+  }
+  .main-nav a {
+    color: var(--ink-soft);
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 8px 13px;
+    border-radius: 10px;
+    transition: color .25s ease, background .25s ease;
+  }
+  .main-nav a:hover { color: var(--blue); background: var(--surface-soft); }
+  .main-nav a.active { color: var(--blue); background: var(--surface-soft); font-weight: 600; }
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+  }
+  .main-nav + .header-actions { margin-left: 0; }
+  .icon-btn {
+    width: 42px; height: 42px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-soft);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    transition: color .25s ease, border-color .25s ease, background .25s ease;
+    flex-shrink: 0;
+  }
+  .icon-btn:hover { color: var(--blue); border-color: var(--blue); }
+  .icon-btn:focus-visible, a:focus-visible, .read-link:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+  .theme-toggle .icon-sun { display: none; }
+  html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+  html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+  .menu-btn { display: none; }
+  .mobile-nav {
+    display: none;
+    border-top: 1px solid var(--line);
+    background: var(--header-bg);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    padding: 10px 20px 16px;
+  }
+  .mobile-nav.open { display: block; }
+  .mobile-nav a {
+    display: block;
+    padding: 11px 12px;
+    border-radius: 10px;
+    color: var(--ink-soft);
+    font-weight: 500;
+  }
+  .mobile-nav a:hover, .mobile-nav a.active { color: var(--blue); background: var(--surface-soft); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background: var(--hero-grad);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    right: -120px; top: -120px;
+    width: 380px; height: 380px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.35) 0%, rgba(56, 189, 248, 0) 70%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 64px 20px 58px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero h1 {
+    margin: 0 0 14px;
+    font-size: clamp(2.1rem, 5vw, 3.1rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.12;
+  }
+  .hero p {
+    margin: 0;
+    max-width: 640px;
+    font-size: 1.08rem;
+    color: #DCE9FB;
+  }
+
+  /* ---------- Layout ---------- */
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  main { padding: 52px 0 72px; }
+  .section-label {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 0 0 22px;
+    letter-spacing: -0.01em;
+  }
+
+  /* ---------- Post grid & cards ---------- */
+  .post-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 26px;
+  }
+  .post-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px; /* rounded-2xl */
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform .5s ease, box-shadow .5s ease;
+  }
+  .post-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-lift);
+  }
+  .card-art {
+    background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 55%, #E0F2FE 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 30px 24px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  html[data-theme="dark"] .card-art {
+    background: linear-gradient(135deg, #16233F 0%, #1E3A8A 60%, #0C4A6E 100%);
+  }
+  .card-body {
+    padding: 22px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .card-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .chip {
+    background: var(--surface-soft);
+    color: var(--blue);
+    border: 1px solid #BFDBFE;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 3px 11px;
+    border-radius: 999px;
+    letter-spacing: 0.01em;
+  }
+  html[data-theme="dark"] .chip { border-color: #2D4A7A; }
+  .card-date { color: var(--ink-faint); font-size: 0.85rem; }
+  .card-title {
+    margin: 0 0 10px;
+    font-size: 1.28rem;
+    font-weight: 700;
+    line-height: 1.32;
+    letter-spacing: -0.01em;
+  }
+  .card-title a { color: var(--ink); transition: color .25s ease; }
+  .card-title a:hover { color: var(--blue); }
+  .card-summary {
+    margin: 0 0 20px;
+    color: var(--ink-soft);
+    font-size: 0.97rem;
+    flex: 1;
+  }
+  .read-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    align-self: flex-start;
+    background: var(--orange);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 18px;
+    border-radius: 12px;
+    transition: background .25s ease, transform .25s ease;
+  }
+  .read-link:hover { background: var(--orange-dark); color: #fff; }
+  .read-link svg { transition: transform .25s ease; }
+  .read-link:hover svg { transform: translateX(3px); }
+
+  .more-note {
+    margin: 40px 0 0;
+    padding: 22px 24px;
+    background: var(--surface);
+    border: 1px dashed var(--line);
+    border-radius: 16px;
+    color: var(--ink-soft);
+    font-size: 0.98rem;
+  }
+  .more-note strong { color: var(--ink); }
+
+  /* ---------- Ad slots (single, static placements — no overlays/popups) ---------- */
+  .ad-slot { text-align: center; }
+  .ad-slot .ad-label {
+    display: block;
+    font-size: 0.7rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 8px;
+  }
+  .ad-slot-banner { margin-bottom: 34px; }
+  .ad-frame {
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    min-height: 90px;
+  }
+  .ad-slot-native { margin-top: 34px; }
+  .ad-slot-native > div { min-height: 90px; }
+  .footer-bottom a { color: #94A3B8; text-decoration: underline; text-underline-offset: 3px; }
+  .footer-bottom a:hover { color: var(--sky); }
+
+  /* ---------- Tools strip ---------- */
+  .tools-strip {
+    margin-top: 56px;
+    background: var(--hero-grad);
+    border-radius: 16px;
+    padding: 34px 30px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .tools-strip h2 {
+    margin: 0 0 6px;
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .tools-strip p { margin: 0; color: #DCE9FB; max-width: 560px; }
+  .tools-strip .cta {
+    margin-left: auto;
+    background: var(--orange);
+    color: #fff;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 12px;
+    transition: background .25s ease;
+    white-space: nowrap;
+  }
+  .tools-strip .cta:hover { background: var(--orange-dark); }
+
+  /* ---------- Scroll reveal ---------- */
+  .js-anim .reveal {
+    opacity: 0;
+    transition: opacity .95s cubic-bezier(.22, .61, .36, 1), transform .95s cubic-bezier(.22, .61, .36, 1);
+    transition-delay: var(--d, 0s);
+    will-change: opacity, transform;
+  }
+  .js-anim .reveal.from-left  { transform: translateX(-70px) scale(.97); }
+  .js-anim .reveal.from-right { transform: translateX(70px) scale(.97); }
+  .js-anim .reveal.revealed   { opacity: 1; transform: translateX(0) scale(1); }
+
+  /* Phones: cards are always visible and tappable — no scroll-reveal wait. */
+  @media (max-width: 640px) {
+    .js-anim .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  /* ---------- Back to top ---------- */
+  .to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 60;
+    width: 50px; height: 50px;
+    border-radius: 50%;
+    border: none;
+    background: var(--orange);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(249, 115, 22, 0.4);
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+    transition: opacity .35s ease, transform .35s ease, background .25s ease;
+  }
+  .to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+  .to-top:hover { background: var(--orange-dark); }
+  .to-top:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--navy);
+    color: #CBD5E1;
+    margin-top: 0;
+  }
+  html[data-theme="dark"] footer { background: #0A1120; border-top: 1px solid var(--line); }
+  .footer-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 48px 20px 30px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 36px;
+  }
+  .footer-brand .logo { color: #fff; margin-bottom: 12px; }
+  .footer-brand p { margin: 0; font-size: 0.94rem; color: #94A3B8; max-width: 340px; }
+  footer h3 {
+    color: #fff;
+    font-size: 1rem;
+    margin: 0 0 14px;
+    font-weight: 700;
+  }
+  .footer-links { list-style: none; margin: 0; padding: 0; }
+  .footer-links li { margin-bottom: 9px; }
+  .footer-links a { color: #CBD5E1; font-size: 0.94rem; transition: color .25s ease; }
+  .footer-links a:hover { color: var(--sky); }
+  .footer-bottom {
+    border-top: 1px solid rgba(148, 163, 184, 0.22);
+    padding: 18px 20px 22px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #94A3B8;
+  }
+  .footer-bottom strong { color: #E2E8F0; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    .main-nav { display: none; }
+    .menu-btn { display: flex; }
+    .header-actions { margin-left: auto; }
+  }
+  @media (max-width: 640px) {
+    .hero-inner { padding: 46px 20px 42px; }
+    main { padding: 38px 0 56px; }
+    .post-grid { grid-template-columns: 1fr; }
+    .footer-inner { grid-template-columns: 1fr; gap: 28px; }
+    .tools-strip .cta { margin-left: 0; }
+  }
+
+  /* ---------- Reduced motion ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js-anim .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    .post-card, .read-link, .read-link svg, .to-top, .main-nav a, .icon-btn { transition: none !important; }
+    .post-card:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="Omni Free — home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="12" cy="12" r="3.2" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="logo-text">Omni <span>Free</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="calculators.html">Calculators</a>
+      <a href="image-tools.html">Image Tools</a>
+      <a href="dev-tools.html">Dev Tools</a>
+      <a href="office-tools.html">Office Tools</a>
+      <a href="blog.html" class="active" aria-current="page">Blog</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark / light theme">
+        <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" fill="currentColor"/>
+        </svg>
+        <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" fill="currentColor"/>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="calculators.html">Calculators</a>
+    <a href="image-tools.html">Image Tools</a>
+    <a href="dev-tools.html">Dev Tools</a>
+    <a href="office-tools.html">Office Tools</a>
+    <a href="blog.html" class="active" aria-current="page">Blog</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Omni Free Blog</h1>
+    <p>Step-by-step guides and practical tips for getting more out of Omni Free's tools — PDFs, images, study calculators, developer utilities and office files, explained in plain language.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="ad-slot ad-slot-banner">
+    <span class="ad-label">Advertisement</span>
+    <div class="ad-frame">
+      <script>
+        atOptions = {
+          'key' : '9ee96de8e55041f231cac352b040f41d',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script src="https://www.highrevenueformat.com/9ee96de8e55041f231cac352b040f41d/invoke.js"></script>
+    </div>
+  </div>
+
+  <h2 class="section-label">Latest guides</h2>
+
+  <div class="post-grid">
+    <div class="reveal from-left">
+      <article class="post-card">
+        <div class="card-art" aria-hidden="true">
+          <svg width="190" height="104" viewBox="0 0 190 104" fill="none" role="presentation">
+            <!-- report card page -->
+            <rect x="18" y="20" width="30" height="64" rx="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <path d="M26 34h14M26 46h14M26 58h10" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+            <path d="M26 70h8" stroke="#F97316" stroke-width="3" stroke-linecap="round"/>
+            <!-- calculator -->
+            <rect x="62" y="8" width="66" height="88" rx="8" fill="#2563EB"/>
+            <rect x="72" y="18" width="46" height="20" rx="4" fill="#FFFFFF"/>
+            <text x="95" y="32.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0F172A">3.55</text>
+            <rect x="72" y="46" width="12" height="10" rx="3" fill="#BFDBFE"/>
+            <rect x="89" y="46" width="12" height="10" rx="3" fill="#BFDBFE"/>
+            <rect x="106" y="46" width="12" height="10" rx="3" fill="#F97316"/>
+            <rect x="72" y="61" width="12" height="10" rx="3" fill="#BFDBFE"/>
+            <rect x="89" y="61" width="12" height="10" rx="3" fill="#BFDBFE"/>
+            <rect x="106" y="61" width="12" height="10" rx="3" fill="#BFDBFE"/>
+            <rect x="72" y="76" width="29" height="10" rx="3" fill="#BFDBFE"/>
+            <rect x="106" y="76" width="12" height="10" rx="3" fill="#F97316"/>
+            <!-- grade A badge -->
+            <circle cx="154" cy="30" r="14" fill="#F97316"/>
+            <text x="154" y="35.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">A</text>
+            <!-- star -->
+            <path d="M154 58l3.2 6.5 7.2 1-5.2 5.1 1.2 7.1-6.4-3.4-6.4 3.4 1.2-7.1-5.2-5.1 7.2-1z" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="chip">Study Tools</span>
+            <time class="card-date" datetime="2026-11-08">8 November 2026</time>
+          </div>
+          <h3 class="card-title">
+            <a href="blog/how-to-calculate-your-gpa-step-by-step.html">How to Calculate Your GPA (Step-by-Step)</a>
+          </h3>
+          <p class="card-summary">Work out your semester and cumulative GPA from your grades and credit hours. Includes the 4.0 scale table, a worked example, weighted vs unweighted GPA, and how to convert a percentage to GPA.</p>
+          <a class="read-link" href="blog/how-to-calculate-your-gpa-step-by-step.html">
+            Read guide
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="reveal from-left">
+      <article class="post-card">
+        <div class="card-art" aria-hidden="true">
+          <svg width="190" height="104" viewBox="0 0 190 104" fill="none" role="presentation">
+            <!-- phone with JPG photo -->
+            <rect x="14" y="10" width="46" height="84" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <rect x="21" y="22" width="32" height="44" rx="4" fill="#DBEAFE"/>
+            <circle cx="30" cy="32" r="4" fill="#F97316"/>
+            <path d="M24 60l10-13 7 8 5-6 7 11z" fill="#93C5FD"/>
+            <path d="M30 76h14" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="37" cy="86" r="2.5" fill="#2563EB"/>
+            <!-- arrow -->
+            <path d="M70 52h22M86 45l7 7-7 7" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- PDF page -->
+            <rect x="104" y="14" width="52" height="76" rx="6" fill="#2563EB"/>
+            <path d="M114 30h32M114 41h32M114 52h20" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+            <!-- PDF badge -->
+            <rect x="116" y="64" width="40" height="16" rx="8" fill="#F97316"/>
+            <text x="136" y="75.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">PDF</text>
+            <!-- JPG badge -->
+            <rect x="128" y="80" width="44" height="16" rx="8" fill="#FFFFFF" stroke="#F97316" stroke-width="1.5"/>
+            <text x="150" y="91.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#EA580C">JPG</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="chip">Image Tools</span>
+            <time class="card-date" datetime="2026-11-07">7 November 2026</time>
+          </div>
+          <h3 class="card-title">
+            <a href="blog/how-to-convert-jpg-to-pdf-on-your-phone.html">How to Convert JPG to PDF on Your Phone</a>
+          </h3>
+          <p class="card-summary">Convert JPG photos to a PDF on Android or iPhone right in your browser — no app to install. Combine several JPGs into one PDF and choose the page size and orientation before you download.</p>
+          <a class="read-link" href="blog/how-to-convert-jpg-to-pdf-on-your-phone.html">
+            Read guide
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="reveal from-left">
+      <article class="post-card">
+        <div class="card-art" aria-hidden="true">
+          <svg width="190" height="104" viewBox="0 0 190 104" fill="none" role="presentation">
+            <!-- large source image -->
+            <rect x="10" y="14" width="54" height="76" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <circle cx="26" cy="30" r="5" fill="#F97316"/>
+            <path d="M16 78l14-18 10 12 8-9 10 15z" fill="#93C5FD"/>
+            <path d="M18 22h20" stroke="#BFDBFE" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- inward squeeze arrows -->
+            <path d="M76 38l10 14-10 14M104 38l-10 14 10 14" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <!-- smaller resized image -->
+            <rect x="122" y="26" width="42" height="52" rx="6" fill="#2563EB"/>
+            <circle cx="134" cy="40" r="4" fill="#FDBA74"/>
+            <path d="M128 70l10-13 7 8 5-6 8 11z" fill="#BFDBFE"/>
+            <!-- 50KB badge -->
+            <rect x="132" y="80" width="44" height="16" rx="8" fill="#F97316"/>
+            <text x="154" y="91.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">50 KB</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="chip">Image Tools</span>
+            <time class="card-date" datetime="2026-11-06">6 November 2026</time>
+          </div>
+          <h3 class="card-title">
+            <a href="blog/how-to-resize-an-image-to-50kb-for-online-forms.html">How to Resize an Image to 50KB for Online Forms</a>
+          </h3>
+          <p class="card-summary">Job, exam and admission forms often reject photos over 50KB. Learn how to shrink any image to under 50KB without making it blurry — check its size, resize it with the free Omni Free image tools, and fix it when it is still too large.</p>
+          <a class="read-link" href="blog/how-to-resize-an-image-to-50kb-for-online-forms.html">
+            Read guide
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="reveal from-left">
+      <article class="post-card">
+        <div class="card-art" aria-hidden="true">
+          <svg width="190" height="104" viewBox="0 0 190 104" fill="none" role="presentation">
+            <!-- source page -->
+            <rect x="10" y="14" width="44" height="76" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <path d="M20 28h24M20 39h24M20 50h24M20 61h16" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+            <!-- split branches -->
+            <path d="M62 38h18l14 10M62 66h18l14-10" stroke="#F97316" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M88 42l7 6-7 6M88 62l7-6-7-6" stroke="#F97316" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <!-- split result pages -->
+            <rect x="102" y="8" width="34" height="42" rx="5" fill="#2563EB"/>
+            <path d="M110 20h18M110 29h18M110 38h11" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+            <rect x="102" y="54" width="34" height="42" rx="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <path d="M110 66h18M110 75h18M110 84h11" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+            <rect x="144" y="30" width="34" height="42" rx="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <path d="M152 42h18M152 51h18M152 60h11" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="chip">PDF Tools</span>
+            <time class="card-date" datetime="2026-11-05">5 November 2026</time>
+          </div>
+          <h3 class="card-title">
+            <a href="blog/how-to-split-a-pdf-into-multiple-files.html">How to Split a PDF into Multiple Files</a>
+          </h3>
+          <p class="card-summary">Learn how to split a PDF into separate files in your browser — extract a page range or save single pages as their own documents, step by step with the free Omni Free Split PDF tool.</p>
+          <a class="read-link" href="blog/how-to-split-a-pdf-into-multiple-files.html">
+            Read guide
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="reveal from-left">
+      <article class="post-card">
+        <div class="card-art" aria-hidden="true">
+          <svg width="190" height="104" viewBox="0 0 190 104" fill="none" role="presentation">
+            <!-- passport photo -->
+            <rect x="70" y="8" width="50" height="66" rx="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <circle cx="95" cy="34" r="11" fill="#93C5FD"/>
+            <path d="M78 68c2-11 9-16 17-16s15 5 17 16" fill="#93C5FD"/>
+            <!-- crop corner marks -->
+            <path d="M62 18v-8h8M128 10h-8M62 66v8h8M120 74h8v-8" stroke="#F97316" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <!-- size labels -->
+            <path d="M70 88h50M70 84v8M120 84v8" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M134 20v44M130 20h8M130 64h8" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="chip">Image Tools</span>
+            <time class="card-date" datetime="2026-11-05">5 November 2026</time>
+          </div>
+          <h3 class="card-title">
+            <a href="blog/passport-size-photo-kaise-banaye-2-minute-me.html">How to Make a Passport Size Photo in 2 Minutes</a>
+          </h3>
+          <p class="card-summary">No need to visit a studio — learn how to make a passport size photo at home from your own photo, with the correct size (2x2 inch / 35x45mm), a white background and a print-ready sheet, step by step.</p>
+          <a class="read-link" href="blog/passport-size-photo-kaise-banaye-2-minute-me.html">
+            Read guide
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="reveal from-left">
+      <article class="post-card">
+        <div class="card-art" aria-hidden="true">
+          <svg width="190" height="104" viewBox="0 0 190 104" fill="none" role="presentation">
+            <!-- large source page -->
+            <rect x="10" y="12" width="54" height="80" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <path d="M21 27h32M21 38h32M21 49h32M21 60h24" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+            <rect x="21" y="70" width="18" height="12" rx="2" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.5"/>
+            <!-- inward squeeze arrows -->
+            <path d="M82 38l10 14-10 14M102 38L92 52l10 14" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <!-- arrow -->
+            <path d="M112 52h14M120 45l7 7-7 7" stroke="#2563EB" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- compressed page -->
+            <rect x="134" y="26" width="38" height="52" rx="6" fill="#2563EB"/>
+            <path d="M143 39h20M143 48h20M143 57h13" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="chip">PDF Tools</span>
+            <time class="card-date" datetime="2026-11-04">4 November 2026</time>
+          </div>
+          <h3 class="card-title">
+            <a href="blog/how-to-compress-a-pdf-without-losing-quality.html">How to Compress a PDF Without Losing Quality</a>
+          </h3>
+          <p class="card-summary">Learn why PDFs get large and how to shrink them without ruining readability — a step-by-step guide to the free Omni Free Compress PDF tool, with the right settings for email, printing and archiving.</p>
+          <a class="read-link" href="blog/how-to-compress-a-pdf-without-losing-quality.html">
+            Read guide
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="reveal from-left">
+      <article class="post-card">
+        <div class="card-art" aria-hidden="true">
+          <svg width="190" height="104" viewBox="0 0 190 104" fill="none" role="presentation">
+            <!-- two source pages -->
+            <rect x="8" y="18" width="46" height="62" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <path d="M18 32h26M18 42h26M18 52h18" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+            <rect x="42" y="8" width="46" height="62" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+            <path d="M52 22h26M52 32h26M52 42h18" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/>
+            <!-- plus -->
+            <path d="M104 44v16M96 52h16" stroke="#F97316" stroke-width="4" stroke-linecap="round"/>
+            <!-- arrow -->
+            <path d="M122 52h16M132 45l7 7-7 7" stroke="#2563EB" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- merged page -->
+            <rect x="146" y="14" width="38" height="72" rx="6" fill="#2563EB"/>
+            <path d="M155 28h20M155 38h20M155 48h20M155 58h13" stroke="#BFDBFE" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="chip">PDF Tools</span>
+            <time class="card-date" datetime="2026-11-04">4 November 2026</time>
+          </div>
+          <h3 class="card-title">
+            <a href="blog/how-to-merge-pdf-files-online-free.html">How to Merge PDF Files Online for Free (Step-by-Step Guide)</a>
+          </h3>
+          <p class="card-summary">Combine several PDFs into one file in your browser — no software to install and no sign-up. This guide walks through selecting your files, arranging them in the right order, and downloading the merged result.</p>
+          <a class="read-link" href="blog/how-to-merge-pdf-files-online-free.html">
+            Read guide
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <p class="more-note reveal from-right"><strong>More guides are on the way.</strong> New articles on image compression, study calculators and office tools will appear here as they are published.</p>
+
+  <div class="tools-strip">
+    <div>
+      <h2>Just need the tools?</h2>
+      <p>Skip straight to the free tools — merge PDFs, compress images, calculate your GPA and more, right in your browser.</p>
+    </div>
+    <a class="cta" href="index.html">Open the free tools</a>
+  </div>
+
+  <div class="ad-slot ad-slot-native">
+    <span class="ad-label">Advertisement</span>
+    <script async="async" data-cfasync="false" src="https://pl32197155.profitableratecpmnetwork.com/a34a7875cfad205972fc12fbc1377072/invoke.js"></script>
+    <div id="container-a34a7875cfad205972fc12fbc1377072"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="logo" href="index.html" aria-label="Omni Free — home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="12" cy="12" r="3.2" fill="#fff"/>
+          </svg>
+        </span>
+        <span class="logo-text">Omni <span>Free</span></span>
+      </a>
+      <p>Free online tools for PDFs, images, study, development and office work — right in your browser, no sign-up.</p>
+    </div>
+    <div>
+      <h3>Tools</h3>
+      <ul class="footer-links">
+        <li><a href="index.html">PDF Tools</a></li>
+        <li><a href="calculators.html">Calculators</a></li>
+        <li><a href="image-tools.html">Image Tools</a></li>
+        <li><a href="dev-tools.html">Dev Tools</a></li>
+        <li><a href="office-tools.html">Office Tools</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="blog/how-to-merge-pdf-files-online-free.html">How to Merge PDF Files Online for Free</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 Omni Free · Built by <strong>Yawar Rawi</strong>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</button>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Theme toggle ---------- */
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('themeToggle');
+  themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+  });
+
+  /* ---------- Mobile menu ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileNav = document.getElementById('mobileNav');
+  menuBtn.addEventListener('click', function () {
+    var open = mobileNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScrollTopBtn() {
+    if (window.scrollY > 600) toTop.classList.add('visible');
+    else toTop.classList.remove('visible');
+  }
+  window.addEventListener('scroll', onScrollTopBtn, { passive: true });
+  onScrollTopBtn();
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- Scroll reveal ---------- */
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+
+  // Stagger: 0.09s per item in document order.
+  items.forEach(function (el, i) {
+    el.style.setProperty('--d', (i * 0.09) + 's');
+  });
+
+  function reveal(el) { el.classList.add('revealed'); }
+  function revealAll() { items.forEach(reveal); }
+
+  if (reduced || !items.length) {
+    revealAll();
+    return;
+  }
+
+  // Primary trigger: IntersectionObserver at threshold 0.05.
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          reveal(entry.target);
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px 60% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  // Fallback checker: anything above 160% of the viewport height reveals,
+  // so below-fold content is never left hidden if it is measured early.
+  var ticking = false;
+  function fallbackCheck() {
+    var limit = window.innerHeight * 1.6;
+    items.forEach(function (el) {
+      if (!el.classList.contains('revealed') && el.getBoundingClientRect().top < limit) {
+        reveal(el);
+      }
+    });
+    ticking = false;
+  }
+  function requestCheck() {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(fallbackCheck); }
+  }
+  window.addEventListener('scroll', requestCheck, { passive: true });
+  window.addEventListener('resize', requestCheck);
+  window.addEventListener('load', requestCheck);
+  requestCheck();
+
+  // Safety: nothing may stay invisible — reveal everything after 1.5s.
+  setTimeout(revealAll, 1500);
+})();
+</script>
+
+<script defer src="data:application/javascript;base64,InVzZSBzdHJpY3QiOygoKT0+e3ZhciB0PSh0LGUpPT4oKT0+KHQmJihlPXQodD0wKSksZSksZT0odCxlKT0+KCk9PihlfHx0KChlPXtleHBvcnRzOnt9fSkuZXhwb3J0cyxlKSxlLmV4cG9ydHMpO2Z1bmN0aW9uIG4odCl7bGV0IGU9bG9jYXRpb24uaHJlZjtpZih0KXtsZXQgbj1uZXcgVVJMKGUpO2lmKG4ucGF0aG5hbWUhPT10KXJldHVybiBuLnBhdGhuYW1lPXQsbi5zZWFyY2g9IiIsbi5ocmVmfXJldHVybiBlfWZ1bmN0aW9uIHIoKXtyZXR1cm4hIShuYXZpZ2F0b3Iud2ViZHJpdmVyfHxuYXZpZ2F0b3IudXNlckFnZW50LmluY2x1ZGVzKCJIZWFkbGVzcyIpKX12YXIgaT10KCgpPT57fSk7ZnVuY3Rpb24gYSh0LGUsbil7bGV0IHI9bCgpLGk9cCh0KSxhPXJbdF0sbz1yW2ldLHU9YT09PWU/ey4uLm8sLi4ubn06bjtpZihhPT09ZSYmZihvLHUpKXJldHVybiExO2xldHtbaV06cywuLi5jfT1yO3JldHVybiBkKHsuLi5jLFt0XTplLC4uLk9iamVjdC5rZXlzKHUpLmxlbmd0aCYme1tpXTp1fX0pLCEwfWZ1bmN0aW9uIG8oKXtkKHt9KX1mdW5jdGlvbiB1KCl7bGV0e3VzZXJJZDp0LGdyb3VwSWQ6ZSx0cmFpdHM6bixncm91cFRyYWl0czpyfT1sKCksaT17Li4ubn07Zm9yKGxldFthLG9db2YgT2JqZWN0LmVudHJpZXMobnVsbCE9cj9yOnt9KSlpW2Bncm91cF8ke2F9YF09bztyZXR1cm57Li4udCYme3VzZXJJZDp0fSwuLi5lJiZ7Z3JvdXBJZDplfSwuLi5PYmplY3Qua2V5cyhpKS5sZW5ndGgmJntwcm9wczppfX19ZnVuY3Rpb24gbCgpe2lmKGcpcmV0dXJuIGg7dHJ5e2xldCB0PWxvY2FsU3RvcmFnZS5nZXRJdGVtKHYpO2g9dD9zKEpTT04ucGFyc2UodCkpOnt9fWNhdGNoKGUpe31yZXR1cm4gaH1mdW5jdGlvbiBkKHQpe2g9dDt0cnl7dC51c2VySWR8fHQuZ3JvdXBJZD9sb2NhbFN0b3JhZ2Uuc2V0SXRlbSh2LEpTT04uc3RyaW5naWZ5KHQpKTpsb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbSh2KSxnPSExfWNhdGNoKGUpe2c9ITB9fWZ1bmN0aW9uIHModCl7cmV0dXJuey4uLiJzdHJpbmciPT10eXBlb2YgdC51c2VySWQmJnt1c2VySWQ6dC51c2VySWQsLi4uYyh0LnRyYWl0cykmJnt0cmFpdHM6dC50cmFpdHN9fSwuLi4ic3RyaW5nIj09dHlwZW9mIHQuZ3JvdXBJZCYme2dyb3VwSWQ6dC5ncm91cElkLC4uLmModC5ncm91cFRyYWl0cykmJntncm91cFRyYWl0czp0Lmdyb3VwVHJhaXRzfX19fWZ1bmN0aW9uIGModCl7cmV0dXJuIm9iamVjdCI9PXR5cGVvZiB0JiZudWxsIT09dCYmIUFycmF5LmlzQXJyYXkodCl9ZnVuY3Rpb24gcCh0KXtyZXR1cm4idXNlcklkIj09PXQ/InRyYWl0cyI6Imdyb3VwVHJhaXRzIn1mdW5jdGlvbiBmKHQ9e30sZT17fSl7bGV0IG49T2JqZWN0LmtleXModCk7cmV0dXJuIG4ubGVuZ3RoPT09T2JqZWN0LmtleXMoZSkubGVuZ3RoJiZuLmV2ZXJ5KG49Pm4gaW4gZSYmdFtuXT09PWVbbl0pfXZhciB2LGgsZyx5PXQoKCk9Pnt2PSJfX3ZhX2F0dHJpYnV0aW9uIixoPXt9LGc9ITF9KTtlKCgpPT57aSgpLHkoKSxmdW5jdGlvbigpe3ZhciB0O2xldCBlPSIwLjEuMyIsaT10PT50LGw9ZG9jdW1lbnQsZD1sLmN1cnJlbnRTY3JpcHQ7aWYocigpKXJldHVybjtsZXQgcz1udWxsIT0odD1udWxsPT1kP3ZvaWQgMDpkLmRhdGFzZXQpP3Q6e30sYz13KHMsInZpZXciKSxwPXcocywiZXZlbnQiKSxmPXcocywic2Vzc2lvbiIpLHY9dyhzLCJpZGVudGlmeSIpLGg9dyhzLCJncm91cCIpLGc9bnVsbCx5PW51bGwsXz0hMDtmdW5jdGlvbiB3KHQsZSl7cmV0dXJuIHRbYCR7ZX1FbmRwb2ludGBdfHwoImVuZHBvaW50ImluIHQ/YCR7dC5lbmRwb2ludH0vJHtlfWA6YCR7bnVsbCE9ZCYmZC5zcmMuaW5jbHVkZXMoIi92YS8iKT8iL3ZhIjoiL192ZXJjZWwvaW5zaWdodHMifS8ke2V9YCl9YXN5bmMgZnVuY3Rpb24gSSh0KXtpZih0JiYhQXJyYXkuaXNBcnJheSh0KSlyZXR1cm57cDp0fTtsZXQgZT1sLnF1ZXJ5U2VsZWN0b3JBbGwoIltkYXRhLWZsYWctdmFsdWVzXSIpO2lmKCFkfHwhZS5sZW5ndGgpcmV0dXJuO2xldCBuPW5ldyBVUkwoZC5zcmMpLHI9bi5wYXRobmFtZS5zcGxpdCgiLyIpLGk9ci5wb3AoKTtyZXR1cm4gaSYmci5wdXNoKCJmbGFncyIsaSksbi5wYXRobmFtZT1yLmpvaW4oIi8iKSxpbXBvcnQobi5ocmVmKS50aGVuKG49Pm4uZ2F0aGVyKGUsdCkpfWFzeW5jIGZ1bmN0aW9uIG0odCxlKXt0cnl7YXdhaXQgZmV0Y2godCx7bWV0aG9kOiJQT1NUIixrZWVwYWxpdmU6ITAsaGVhZGVyczp7IkNvbnRlbnQtVHlwZSI6ImFwcGxpY2F0aW9uL2pzb24ifSxib2R5OkpTT04uc3RyaW5naWZ5KGUpfSl9Y2F0Y2gobil7fX1hc3luYyBmdW5jdGlvbiBrKHt0eXBlOnQsZGF0YTpyLG9wdGlvbnM6YX0pe3ZhciBvO2xldCBkPW4oeSksZj1udWxsPT1hP3ZvaWQgMDphLl9fY2RwLHY9bC5yZWZlcnJlcixoPWkoe3R5cGU6dCx1cmw6ZCxwYXlsb2FkOnIsLi4udm9pZCAwIT09ZiYme19fY2RwOmZ9fSk7aWYoITE9PT1ofHxudWxsPT09aClyZXR1cm47aCYmKGQ9aC51cmwscj1udWxsIT0obz1oLnBheWxvYWQpP286cixmPWguX19jZHApO2xldCBfPXYuaW5jbHVkZXMobG9jYXRpb24uaG9zdCksdz17bzpkLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9LC4uLm51bGwhPWEmJmEud2l0aFJlZmVycmVyJiYhXz97cjp2fTp7fSwuLi51KCksLi4uImV2ZW50Ij09PXQmJnImJntlbjpyLm5hbWUsZWQ6ci5kYXRhfSxmOmF3YWl0IEkobnVsbD09YT92b2lkIDA6YS5mbGFncykuY2F0Y2goKCk9Pnt9KSwuLi52b2lkIDAhPT1mJiZ7X19jZHA6Zn19O3JldHVybiBtKCJwYWdldmlldyI9PT10P2M6cCx3KX1hc3luYyBmdW5jdGlvbiBiKHQ9e30pe3JldHVybiBrKHt0eXBlOiJwYWdldmlldyIsb3B0aW9uczp7d2l0aFJlZmVycmVyOnQud2l0aFJlZmVycmVyLF9fY2RwOnQuX19jZHB9fSl9YXN5bmMgZnVuY3Rpb24gUyh0LGUsbil7cmV0dXJuIGsoe3R5cGU6ImV2ZW50IixkYXRhOntuYW1lOnQsZGF0YTplfSxvcHRpb25zOnt3aXRoUmVmZXJyZXI6ITAsZmxhZ3M6bnVsbD09bj92b2lkIDA6bi5mbGFncyxfX2NkcDpudWxsPT1uP3ZvaWQgMDpuLl9fY2RwfX0pfWFzeW5jIGZ1bmN0aW9uIFIodCxyLG8sbCxkKXt2YXIgYyxwO2xldCBmPXt0eXBlOiJldmVudCIsdXJsOm4oeSkscGF5bG9hZDp7bmFtZTp0LGRhdGE6ey4uLmwsW3JdOm99fSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19LF89aShmKTtpZighMT09PV98fG51bGw9PT1fKXJldHVybjtsZXQgdz1ffHxmO2Q9dy5fX2NkcDtsZXR7W3JdOkksLi4ua309bnVsbCE9KHA9bnVsbD09KGM9dy5wYXlsb2FkKT92b2lkIDA6Yy5kYXRhKT9wOnt9O2lmKCJzdHJpbmciIT10eXBlb2YgSXx8IUl8fCFhKHIsSSxrKSYmdm9pZCAwPT09ZClyZXR1cm47bGV0IGI9ey4uLntvOncudXJsLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9fSwuLi51KCksZW46dCwuLi5PYmplY3Qua2V5cyhrKS5sZW5ndGgmJntlZDprfSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19O3JldHVybiBtKCJpZGVudGlmeSI9PT10P3Y6aCxiKX1hc3luYyBmdW5jdGlvbiBPKCl7YXdhaXQgZmV0Y2goZix7bWV0aG9kOiJHRVQiLGtlZXBhbGl2ZTohMH0pLmNhdGNoKCgpPT57fSl9ZnVuY3Rpb24gaih0KXtyZXR1cm4gdC5wYXRobmFtZT09PW5ldyBVUkwoQSkucGF0aG5hbWV9ZnVuY3Rpb24gVCh0KXtsZXQgZT10PyJzdHJpbmciPT10eXBlb2YgdD9uZXcgVVJMKHQsbG9jYXRpb24ub3JpZ2luKTpuZXcgVVJMKHQuaHJlZik6bnVsbDshZXx8aihlKXx8ZS5oYXNoJiZqKGUpfHxiKCl9bGV0IEE9bigpLEw9KCk9Pnt2YXIgdDt3aW5kb3cudmE9ZnVuY3Rpb24odCxlKXsiYmVmb3JlU2VuZCI9PT10P2k9ZToiZXZlbnQiPT09dD9lJiZTKGUubmFtZSxlLmRhdGEsey4uLmUub3B0aW9ucyxfX2NkcDplLl9fY2RwfSk6InBhZ2V2aWV3Ij09PXQ/ZSYmKGUucm91dGUmJihnPWUucm91dGUpLGUucGF0aCYmKHk9ZS5wYXRoKSxiKHt3aXRoUmVmZXJyZXI6XyxfX2NkcDplLl9fY2RwfSksXz0hMSk6ImlkZW50aWZ5Ij09PXQ/bnVsbCE9ZSYmZS51c2VySWQmJlIoImlkZW50aWZ5IiwidXNlcklkIixlLnVzZXJJZCxlLnRyYWl0cyxlLl9fY2RwKToiZ3JvdXAiPT09dD9udWxsIT1lJiZlLmdyb3VwSWQmJlIoImdyb3VwIiwiZ3JvdXBJZCIsZS5ncm91cElkLGUudHJhaXRzLGUuX19jZHApOiJyZXNldCIhPT10fHxvKCksImVuYWJsZUNvb2tpZSI9PT10JiZPKCl9LG51bGw9PSh0PXdpbmRvdy52YXEpfHx0LmZvckVhY2goKFt0LGVdKT0+e3dpbmRvdy52YSh0LGUpfSl9OygoKT0+e2lmKHdpbmRvdy52YWl8fCh3aW5kb3cudmFpPSEwLEwoKSxzLmRpc2FibGVBdXRvVHJhY2spKXJldHVybjtiKHt3aXRoUmVmZXJyZXI6ITB9KTtsZXQgdD1oaXN0b3J5LnB1c2hTdGF0ZS5iaW5kKGhpc3RvcnkpO2hpc3RvcnkucHVzaFN0YXRlPWZ1bmN0aW9uKC4uLmUpe3QoLi4uZSk7dHJ5e1QoZVsyXSksQT1uKCl9Y2F0Y2gocil7fX0sd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInBvcHN0YXRlIixmdW5jdGlvbigpe1QobigpKSxBPW4oKX0pfSkoKX0oKX0pKCl9KSgpOw=="></script>
+</body>
+</html>

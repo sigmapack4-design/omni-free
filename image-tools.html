@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<script>document.documentElement.classList.add("js-anim");</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free Image Tools - Compress, Convert, Resize & Passport Photo | Omni Free</title>
+<meta name="description" content="20 free image tools that run 100% in your browser: compress JPG, PNG & WebP to a target KB, convert HEIC, resize, crop, watermark, blur faces, set DPI, and make passport & exam-form photos and signatures. No sign-up, no uploads.">
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/image-tools.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Omni Free">
+<meta property="og:title" content="Free Image Tools - Compress, Convert, Resize & Passport Photo | Omni Free">
+<meta property="og:description" content="Compress, convert, resize and edit images free in your browser. Passport & exam-form photo tools included. No sign-up, files never leave your device.">
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/image-tools.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Omni Free","url":"https://sigmapack4-design.github.io/omni-free/","potentialAction":{"@type":"SearchAction","target":"https://sigmapack4-design.github.io/omni-free/image-tools.html?q={query}","query-input":"required name=query"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are these image tools really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every tool on this page is completely free to use, with no sign-up, no account and no limit on how many images you process."}},
+{"@type":"Question","name":"Are my photos uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. All processing happens locally in your browser using your own device. Your images are never uploaded, stored or shared, which makes these tools safe for personal photos, ID documents and signatures."}},
+{"@type":"Question","name":"How do I compress an image to an exact size like 50 KB?","acceptedAnswer":{"@type":"Answer","text":"Open the JPEG Compressor (or the Exam Form Photo Resizer), enter your target size in KB and add your photo. The tool automatically adjusts quality - and the dimensions if needed - until the result fits under your target."}},
+{"@type":"Question","name":"Can I make a passport or exam-form photo with the right size and KB?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Exam Form Photo & Signature Resizer includes presets for a 35x45mm passport photo, an SSC-style 200x230px photo at 20-50 KB and a 140x60px signature at 10-20 KB, plus a fully custom size and KB option."}},
+{"@type":"Question","name":"Why does the AI Background Remover download a model on first use?","acceptedAnswer":{"@type":"Answer","text":"The background remover runs an AI model directly in your browser so your photo never leaves your device. The model files (a one-time download of a few tens of MB) are fetched the first time you open the tool and cached by your browser for later use."}}]}
+</script>
+<style>
+:root{--bg:#F8FAFC;--card:#fff;--ink:#0F172A;--mut:#52627A;--line:#E2E8F0;--blue:#2563EB;--blue2:#1D4ED8;--sky:#38BDF8;--org:#F97316;--org2:#EA580C;--nav:rgba(255,255,255,.86);--soft:#EFF6FF;--err:#DC2626;--ok:#15803D;color-scheme:light}
+[data-theme="dark"]{--bg:#0B1220;--card:#101B31;--ink:#E8EEF7;--mut:#9DB0C9;--line:#22314F;--soft:#16263F;--nav:rgba(11,18,32,.88);--err:#F87171;--ok:#4ADE80;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+h1,h2,h3,.logo-t{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+a{color:var(--blue);text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+/* header */
+header{position:sticky;top:0;z-index:60;background:var(--nav);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:14px;height:62px}
+.logo{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:800;font-size:20px}
+.logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--sky));display:grid;place-items:center;color:#fff;flex:none}
+.logo b{color:var(--blue)}
+nav.main{display:flex;gap:4px}
+nav.main a{color:var(--mut);font-weight:600;font-size:14.5px;padding:8px 12px;border-radius:10px;transition:color .3s ease,background .3s ease}
+nav.main a:hover,nav.main a.cur{color:var(--blue);background:var(--soft)}
+.tgl{margin-left:6px;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;flex:none}
+.tgl svg{width:19px;height:19px}
+[data-theme="light"] .ic-moon{display:none}
+[data-theme="dark"] .ic-sun{display:none}
+.burger{display:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);place-items:center;flex:none}
+.mnav{display:none;border-top:1px solid var(--line);padding:8px 18px 14px}
+.mnav a{display:block;padding:10px 6px;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+.mnav a:last-child{border:0}
+body.menu-open .mnav{display:block}
+/* hero */
+.hero{background:linear-gradient(160deg,#0F172A 0%,#123 55%,#1E3A8A 130%);color:#fff;padding:44px 0 40px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.35),transparent 65%)}
+.hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.15;margin:0 0 10px;font-weight:800;max-width:720px;position:relative;z-index:1}
+.hero h1 span{background:linear-gradient(90deg,var(--sky),#7DD3FC);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#C7D6EE;max-width:640px;margin:0 0 18px;font-size:16px;position:relative;z-index:1}
+.chips{display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.chip{border:1px solid rgba(255,255,255,.25);color:#E2E8F0;border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600;background:rgba(255,255,255,.06)}
+.searchbar{margin:22px 0 4px;position:relative;z-index:1;max-width:560px}
+.searchbar input{width:100%;padding:14px 16px 14px 46px;border-radius:14px;border:1px solid var(--line);font:inherit;font-size:15.5px;background:var(--card);color:var(--ink);box-shadow:0 10px 30px rgba(15,23,42,.10)}
+.searchbar svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:var(--mut)}
+/* tool grid */
+.group{padding:30px 0 4px}
+.group h2{font-size:23px;margin:0 0 4px}
+.group p.sub{color:var(--mut);margin:0 0 16px;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:left;width:100%;color:var(--ink);transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease;display:block}
+.card:hover,.card:active{transform:translateY(-6px);box-shadow:0 18px 36px rgba(15,23,42,.13);border-color:var(--blue)}
+.card .ic{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--soft),transparent);border:1px solid var(--line);display:grid;place-items:center;color:var(--blue);margin-bottom:12px;overflow:hidden}
+.card .ic svg{width:22px;height:22px;transition:transform .5s ease}
+.card:hover .ic svg,.card:active .ic svg{transform:scale(1.08)}
+.card img{transition:transform .5s ease}
+.card:hover img,.card:active img{transform:scale(1.08)}
+.card h3{margin:0 0 5px;font-size:16.5px}
+.card p{margin:0;color:var(--mut);font-size:13.8px}
+.card .go{margin-top:12px;color:var(--org);font-weight:700;font-size:13.5px}
+.nores{display:none;padding:26px;text-align:center;color:var(--mut)}
+/* workspace */
+.ws{position:fixed;inset:0;z-index:80;background:rgba(8,13,26,.55);backdrop-filter:blur(3px);overflow-y:auto;padding:18px 10px 40px}
+.ws[hidden]{display:none}
+.ws-card{background:var(--bg);max-width:920px;margin:0 auto;border-radius:20px;border:1px solid var(--line);padding:22px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.ws-head{display:flex;align-items:flex-start;gap:10px}
+.ws-head h2{margin:0;font-size:21px;flex:1}
+.ws-x{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;line-height:1;flex:none}
+.ws-desc{color:var(--mut);margin:6px 0 14px;font-size:14.5px}
+.notice{background:#FFF7ED;border:1px solid #FED7AA;color:#9A3412;border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:14px}
+[data-theme="dark"] .notice{background:#2A1A08;border-color:#7C2D12;color:#FDBA74}
+.notice[hidden]{display:none}
+.dz{border:2px dashed #B6C6DC;border-radius:16px;background:var(--card);padding:26px 16px;text-align:center;color:var(--mut);cursor:pointer;transition:.2s;margin-bottom:12px}
+.dz:hover,.dz.over{border-color:var(--blue);background:var(--soft);color:var(--ink)}
+.dz svg{width:30px;height:30px;color:var(--blue)}
+.dz b{color:var(--ink);display:block;font-size:15.5px;margin-top:6px}
+.dz[hidden]{display:none}
+.ctrls{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px 16px;margin:14px 0}
+.ctrls label{font-size:13.5px;font-weight:600;color:var(--mut);display:block}
+.ctrls input[type=text],.ctrls input[type=number],.ctrls input[type=date],.ctrls select,.ctrls textarea{width:100%;margin-top:5px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:14.5px;font-weight:400}
+.ctrls input[type=range]{width:100%;margin-top:8px;accent-color:var(--blue)}
+.ctrls .val{color:var(--blue)}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-top:5px}
+.seg button{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:9px;padding:6px 11px;font-size:13px;font-weight:600;transition:background .3s ease,color .3s ease,border-color .3s ease}
+.seg button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:6px}
+.pane{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;min-height:120px}
+.pane h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.pane .view{display:grid;place-items:center;background:repeating-conic-gradient(#00000008 0 25%,transparent 0 50%) 0 0/18px 18px;border-radius:10px;min-height:90px;overflow:hidden;position:relative}
+.pane img,.pane canvas{max-width:100%;height:auto;display:block;border-radius:6px}
+.pane .info{font-size:13px;color:var(--mut);margin:9px 0 0}
+.pane .info b{color:var(--ink)}
+.empty{color:var(--mut);font-size:13.5px;padding:22px 8px;text-align:center}
+.ws-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}
+.cta{background:linear-gradient(135deg,var(--org),var(--org2));color:#fff;border:0;border-radius:12px;padding:13px 26px;font-weight:700;font-size:15.5px;box-shadow:0 10px 22px rgba(249,115,22,.35);transition:transform .3s ease,box-shadow .3s ease,opacity .3s ease}
+.cta:hover:not(:disabled){transform:translateY(-2px)}
+.cta:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.btn2{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:9px 15px;font-weight:600;font-size:14px;transition:border-color .3s ease,color .3s ease,background .3s ease}
+.btn2:hover{border-color:var(--blue);color:var(--blue)}
+.saveinfo{font-weight:700;color:var(--ok);font-size:14.5px}
+.err{color:var(--err);font-size:14px;margin:10px 0 0;white-space:pre-wrap}
+.err:empty{display:none}
+.cropbox{position:absolute;border:2px solid var(--org);box-shadow:0 0 0 9999px rgba(5,10,20,.5);cursor:move;touch-action:none}
+.cropbox .hdl{position:absolute;right:-11px;bottom:-11px;width:22px;height:22px;border-radius:6px;background:var(--org);cursor:nwse-resize;touch-action:none}
+.relwrap{position:relative;line-height:0;max-width:100%}
+.relwrap canvas{width:100%}
+/* seo + faq */
+.seo{padding:44px 0 8px}
+.seo h2{font-size:24px;margin:0 0 12px}
+.seo p{color:var(--mut);max-width:820px}
+.seo h3{margin:22px 0 6px;font-size:17px}
+.faq{padding:26px 0 50px}
+.faq h2{font-size:24px;margin:0 0 16px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+summary{cursor:pointer;padding:16px 18px;font-weight:700;font-family:"Plus Jakarta Sans",sans-serif;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--blue);font-size:20px;line-height:1}
+details[open ] summary::after{content:"–"}
+details .a{padding:0 18px 16px;color:var(--mut);font-size:14.8px}
+/* ads - single light placements, never over tools or content */
+.ad-wrap{padding:22px 18px 2px;text-align:center}
+.ad-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+.ad-slot{max-width:728px;margin:0 auto;overflow:hidden;display:flex;justify-content:center;align-items:flex-start;min-height:90px}
+.ad-slot iframe{max-width:100%}
+.ad-native{max-width:728px;margin:0 auto;overflow:hidden;text-align:left}
+.ad-native iframe{max-width:100%}
+footer .fbot a.sponsored{color:#B9C8DE;display:inline;padding:0;font-size:13.5px;text-decoration:underline;text-underline-offset:3px}
+footer .fbot a.sponsored:hover{color:#fff}
+/* footer */
+footer{background:#0F172A;color:#B9C8DE;margin-top:20px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:26px;padding:38px 0 26px}
+footer h3{color:#fff;font-size:15px;margin:0 0 12px}
+footer a{color:#B9C8DE;display:block;padding:4px 0;font-size:14px;transition:color .3s ease}
+footer a:hover{color:#fff}
+footer p{font-size:14px;margin:0;max-width:380px}
+.fbot{border-top:1px solid #22314F;padding:16px 0 22px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13.5px}
+.fbot b{color:#fff}
+/* scroll reveals - hidden starting states apply only when JS runs (html.js-anim) */
+html.js-anim [data-reveal]{opacity:0;transform:translateY(56px) scale(.97)}
+html.js-anim [data-reveal="left"]{transform:translateX(-70px) scale(.97)}
+html.js-anim [data-reveal="right"]{transform:translateX(70px) scale(.97)}
+[data-reveal]{transition:opacity .95s cubic-bezier(.22,.61,.36,1),transform .95s cubic-bezier(.22,.61,.36,1);will-change:opacity,transform}
+html.js-anim [data-reveal].in{opacity:1;transform:translate(0,0) scale(1)}
+/* back to top */
+#toTop{position:fixed;right:18px;bottom:18px;z-index:70;width:46px;height:46px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(15,23,42,.25);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .3s ease,transform .3s ease,visibility .3s ease}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop svg{width:20px;height:20px}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  html.js-anim [data-reveal]{opacity:1 !important;transform:none !important;transition:none !important}
+  .card:hover,.card:active{transform:none}
+  .card:hover .ic svg,.card:hover img{transform:none}
+  #toTop{transition:none}
+}
+@media(max-width:760px){nav.main{display:none}.burger{display:grid}.stage{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr}.ws-card{padding:16px}html.js-anim [data-reveal="left"],html.js-anim [data-reveal="right"]{transform:translateY(40px) scale(.97)}html.js-anim [data-reveal].in{transform:translate(0,0) scale(1)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="index.html" aria-label="Omni Free home"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 17V7l8 10V7"/></svg></span><span class="logo-t">Omni&nbsp;<b>Free</b></span></a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html">All Tools</a>
+      <a href="calculators.html">Calculators</a>
+      <a href="dev-tools.html">Dev Tools</a>
+      <a href="office-tools.html">Office Tools</a>
+      <a href="image-tools.html" class="cur">Image Tools</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <button class="tgl" id="themeBtn" aria-label="Toggle dark / light theme" style="margin-left:auto">
+      <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <button class="burger" id="menuBtn" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="mnav" aria-label="Mobile">
+    <a href="index.html">All Tools</a>
+    <a href="calculators.html">Calculators</a>
+    <a href="dev-tools.html">Dev Tools</a>
+    <a href="office-tools.html">Office Tools</a>
+    <a href="image-tools.html">Image Tools</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1 data-reveal="up">Free Image Tools - <span>Compress, Convert &amp; Resize</span>, 100% Free</h1>
+    <p data-reveal="up">Twenty practical image tools that run entirely in your browser: shrink photos to an exact KB, convert HEIC, WebP, PNG and JPG, crop and watermark, and prepare passport &amp; exam-form photos and signatures. Your files never leave your device.</p>
+    <div class="chips" data-reveal="up"><span class="chip">20 free tools</span><span class="chip">100% free</span><span class="chip">No sign-up</span><span class="chip">No uploads - everything runs in your browser</span></div>
+    <div class="searchbar" data-reveal="up">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input type="search" id="search" placeholder="Search tools - try &quot;compress&quot;, &quot;passport&quot;, &quot;heic&quot;..." aria-label="Search image tools">
+    </div>
+  </div>
+</section>
+
+<div class="wrap ad-wrap" aria-label="Advertisement">
+  <p class="ad-label">Advertisement</p>
+  <div class="ad-slot">
+    <script>
+      atOptions = {
+        'key' : '9ee96de8e55041f231cac352b040f41d',
+        'format' : 'iframe',
+        'height' : 90,
+        'width' : 728,
+        'params' : {}
+      };
+    </script>
+    <script src="https://www.highrevenueformat.com/9ee96de8e55041f231cac352b040f41d/invoke.js"></script>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="group" id="g0">
+    <h2 data-reveal="up">Compress &amp; Convert</h2>
+    <p class="sub" data-reveal="up">Make images smaller and switch between JPG, PNG, WebP, HEIC and SVG formats.</p>
+    <div class="grid" data-grid="0"></div>
+  </section>
+  <section class="group" id="g1">
+    <h2 data-reveal="up">Resize &amp; Edit</h2>
+    <p class="sub" data-reveal="up">Change dimensions, crop, watermark, blur private details and set print DPI.</p>
+    <div class="grid" data-grid="1"></div>
+  </section>
+  <section class="group" id="g2">
+    <h2 data-reveal="up">Forms &amp; ID Photos</h2>
+    <p class="sub" data-reveal="up">Passport photos, exam-form photos and signatures at the exact size and KB that forms demand.</p>
+    <div class="grid" data-grid="2"></div>
+  </section>
+  <p class="nores" id="nores">No tool matches your search. Try &quot;compress&quot;, &quot;resize&quot;, &quot;signature&quot; or &quot;passport&quot;.</p>
+
+  <section class="seo" data-reveal="up">
+    <h2>Free Online Image Tools That Respect Your Privacy</h2>
+    <p>Omni Free Image Tools is a collection of twenty browser-based utilities for the jobs people actually need to do with pictures every day: making a photo small enough to upload, converting a phone photo into a format a website accepts, and preparing the exact photo and signature files that application forms demand. Unlike most online converters, nothing here is uploaded to a server. Every tool runs locally on your own device using the canvas technology built into your browser, so your personal photos, ID pictures and signatures stay private, and processing is instant. Most tools then keep working even on a slow connection; only the HEIC converters and the AI Background Remover fetch a library or AI model from a CDN the first time they are opened.</p>
+    <h3>Compress Images to an Exact Size</h3>
+    <p>Many portals reject a photo that is even slightly too large, and guessing a quality setting rarely lands on the number you need. The JPEG Compressor and the Exam Form Photo Resizer solve this with a target-KB engine: you type the maximum size - 20 KB, 50 KB, 200 KB - and the tool automatically searches for the highest quality that fits, reducing dimensions only if quality alone is not enough. The Smart Compressor gives you a simple quality slider with a live before-and-after size comparison, while dedicated PNG and WebP compressors handle those formats, the PNG tool shrinking files by intelligently reducing the colour palette. Savings are always shown honestly, next to the original size.</p>
+    <h3>Convert Between JPG, PNG, WebP, HEIC and SVG</h3>
+    <p>iPhone photos arrive as HEIC files that many websites refuse; the HEIC to JPG and HEIC to PNG converters fix that in seconds. WebP to PNG and JPG to PNG give you lossless files for editing and documents, PNG to WebP produces the smaller files modern websites prefer, and the SVG to PNG converter rasterises vector logos and icons at exactly the width you choose. All conversions preserve the image content faithfully and let you download the result immediately - no email address, no waiting room, no watermark.</p>
+    <h3>Resize, Crop, Edit and Prepare Form Photos</h3>
+    <p>The Resizer changes dimensions by pixels or percentage with an aspect-ratio lock, and the Cropper offers square, 16:9 and 4:3 presets plus free cropping, rotation and flipping. You can add a text or logo watermark, blur or pixelate faces, number plates and private data before sharing, and set proper 200 or 300 DPI metadata for printing. For students and applicants, the Forms section is built around real requirements: a 35x45mm passport preset, an SSC-style 200x230 pixel photo held between 20 and 50 KB, a 140x60 pixel signature between 10 and 20 KB, a name-and-date stamp tool in the style exam boards ask for, a photo-and-signature joiner, and a signature whitener that turns a phone snap of your signature into a clean, dark-ink file on a pure white background.</p>
+  </section>
+
+  <section class="faq" data-reveal="up">
+    <h2>Frequently Asked Questions</h2>
+    <details><summary>Are these image tools really free?</summary><div class="a">Yes. Every tool on this page is completely free to use, with no sign-up, no account and no limit on how many images you process.</div></details>
+    <details><summary>Are my photos uploaded to a server?</summary><div class="a">No. All processing happens locally in your browser using your own device. Your images are never uploaded, stored or shared, which makes these tools safe for personal photos, ID documents and signatures.</div></details>
+    <details><summary>How do I compress an image to an exact size like 50 KB?</summary><div class="a">Open the JPEG Compressor (or the Exam Form Photo Resizer), enter your target size in KB and add your photo. The tool automatically adjusts quality - and the dimensions if needed - until the result fits under your target.</div></details>
+    <details><summary>Can I make a passport or exam-form photo with the right size and KB?</summary><div class="a">Yes. The Exam Form Photo &amp; Signature Resizer includes presets for a 35x45mm passport photo, an SSC-style 200x230px photo at 20-50 KB and a 140x60px signature at 10-20 KB, plus a fully custom size and KB option.</div></details>
+    <details><summary>Why does the AI Background Remover download a model on first use?</summary><div class="a">The background remover runs an AI model directly in your browser so your photo never leaves your device. The model files (a one-time download of a few tens of MB) are fetched the first time you open the tool and cached by your browser for later use.</div></details>
+  </section>
+</main>
+
+<div class="ws" id="ws" hidden role="dialog" aria-modal="true" aria-labelledby="wsTitle">
+  <div class="ws-card">
+    <div class="ws-head"><h2 id="wsTitle"></h2><button class="ws-x" id="wsClose" aria-label="Close tool">&times;</button></div>
+    <p class="ws-desc" id="wsDesc"></p>
+    <div class="notice" id="wsNotice" hidden></div>
+    <div class="dz" id="dz1" tabindex="0" role="button" aria-label="Upload image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0l-4 4m4-4l4 4"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+      <b id="dz1Title">Drop your image here or click to browse</b>
+      <span id="dz1Sub">Your file stays on your device - nothing is uploaded.</span>
+      <input type="file" id="f1" hidden>
+    </div>
+    <div class="dz" id="dz2" tabindex="0" role="button" aria-label="Upload signature image" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0l-4 4m4-4l4 4"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+      <b>Drop the signature image here or click to browse</b>
+      <span>Signature goes below the photo in the joined file.</span>
+      <input type="file" id="f2" hidden>
+    </div>
+    <div class="ctrls" id="wsControls"></div>
+    <div id="wsExtra"></div>
+    <div class="stage">
+      <div class="pane"><h3>Original</h3><div class="view" id="srcView"><p class="empty">No image loaded yet</p></div><p class="info" id="srcInfo"></p></div>
+      <div class="pane"><h3>Result</h3><div class="view" id="outView"><p class="empty">Your processed image will appear here</p></div><p class="info" id="outInfo"></p></div>
+    </div>
+    <div class="ws-actions">
+      <button class="cta" id="dlBtn" disabled>Download Result</button>
+      <span class="saveinfo" id="saveInfo"></span>
+    </div>
+    <p class="err" id="wsErr"></p>
+  </div>
+</div>
+
+<div class="wrap ad-wrap" aria-label="Advertisement">
+  <p class="ad-label">Advertisement</p>
+  <div class="ad-native">
+    <script async="async" data-cfasync="false" src="https://pl32197155.profitableratecpmnetwork.com/a34a7875cfad205972fc12fbc1377072/invoke.js"></script>
+    <div id="container-a34a7875cfad205972fc12fbc1377072"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="cols" data-reveal="up">
+      <div>
+        <h3>Omni Free - Image Tools</h3>
+        <p>Free image tools that run 100% in your browser: compress, convert, resize, crop and prepare passport &amp; exam-form photos. No sign-up, no uploads, no watermarks.</p>
+      </div>
+      <div>
+        <h3>Omni Free</h3>
+        <a href="index.html">All Tools (PDF)</a>
+        <a href="calculators.html">Calculators</a>
+        <a href="dev-tools.html">Dev Tools</a>
+        <a href="office-tools.html">Office Tools</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div>
+        <h3>Popular Image Tools</h3>
+        <a href="#g0">Compress &amp; Convert</a>
+        <a href="#g1">Resize &amp; Edit</a>
+        <a href="#g2">Forms &amp; ID Photos</a>
+        <a href="image-tools.html">Image Tools Home</a>
+      </div>
+    </div>
+    <div class="fbot"><span>&copy; 2026 Omni Free. All tools are free to use.</span><span>Created by <b>Yawar Rawi</b></span></div>
+  </div>
+</footer>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const fmtB=n=>n<1024?n+" B":n<1048576?(n/1024).toFixed(1).replace(/\.0$/,"")+" KB":(n/1048576).toFixed(2)+" MB";
+const extOf=t=>({"image/jpeg":"jpg","image/png":"png","image/webp":"webp"})[t]||"png";
+const mkC=(w,h)=>{const c=document.createElement("canvas");c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c};
+const blobOf=(c,t,q)=>new Promise(r=>c.toBlob(r,t,q));
+const loadImg=src=>new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>rej(new Error("Could not read that image file."));i.src=src});
+const fileImg=f=>{const u=URL.createObjectURL(f);return loadImg(u).then(i=>{i._url=u;return i})};
+async function drawTo(img,w,h,mode){const c=mkC(w,h),x=c.getContext("2d");if(mode==="cover"){const s=Math.max(w/img.naturalWidth,h/img.naturalHeight),dw=img.naturalWidth*s,dh=img.naturalHeight*s;x.drawImage(img,(w-dw)/2,(h-dh)/2,dw,dh)}else x.drawImage(img,0,0,w,h);return c}
+const copyOf=img=>drawTo(img,img.naturalWidth||img.width,img.naturalHeight||img.height);
+
+/* ---------- target-KB engine: binary search on quality, then scale ---------- */
+async function fitKB(c,type,targetKB){
+  const max=targetKB*1024;let lo=.02,hi=1,best=null,used=c;
+  for(let i=0;i<9;i++){const q=(lo+hi)/2,b=await blobOf(c,type,q);if(!b)break;
+    if(b.size<=max){best=b;lo=q}else hi=q}
+  if(best)return{blob:best,canvas:used};
+  let s=.85;
+  for(let k=0;k<7;k++){const t=mkC(c.width*s,c.height*s);t.getContext("2d").drawImage(c,0,0,t.width,t.height);
+    const b=await blobOf(t,type,.72);if(b&&b.size<=max)return{blob:b,canvas:t};s*=.82}
+  const t=mkC(c.width*s,c.height*s);t.getContext("2d").drawImage(c,0,0,t.width,t.height);
+  return{blob:await blobOf(t,type,.6),canvas:t};
+}
+/* pad a JPEG with a comment segment so strict forms accept a minimum size */
+function padJPEG(blob,minBytes){
+  if(blob.size>=minBytes)return blob;
+  return blob.arrayBuffer().then(buf=>{const u=new Uint8Array(buf);if(u[0]!==0xFF||u[1]!==0xD8)return blob;
+    let need=minBytes-blob.size;const parts=[u.slice(0,2)];
+    while(need>8){const seg=Math.min(need,65533);const a=new Uint8Array(seg);a[0]=0xFF;a[1]=0xFE;a[2]=(seg-2)>>8;a[3]=(seg-2)&255;a.fill(0x20,4);parts.push(a);need-=seg}
+    parts.push(u.slice(2));return new Blob(parts,{type:"image/jpeg"})});
+}
+/* ---------- DPI metadata (PNG pHYs chunk / JPEG JFIF header) ---------- */
+const CRC_T=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c}return t})();
+function crc32(a){let c=0xFFFFFFFF;for(let i=0;i<a.length;i++)c=CRC_T[(c^a[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
+async function setDPI(blob,dpi,type){
+  const buf=new Uint8Array(await blob.arrayBuffer());
+  if(type==="image/png"){
+    const ppm=Math.round(dpi/0.0254),ch=new Uint8Array(21);
+    const dv=new DataView(ch.buffer);dv.setUint32(0,9);ch.set([0x70,0x48,0x59,0x73],4);
+    dv.setUint32(8,ppm);dv.setUint32(12,ppm);ch[16]=1;dv.setUint32(17,crc32(ch.slice(4,17)));
+    const out=new Uint8Array(buf.length+21);out.set(buf.slice(0,33),0);out.set(ch,33);out.set(buf.slice(33),54);
+    return new Blob([out],{type});
+  }
+  if(type==="image/jpeg"){
+    if(buf[2]===0xFF&&buf[3]===0xE0&&buf[6]===0x4A&&buf[7]===0x46){const o=new Uint8Array(buf);o[13]=1;o[14]=dpi>>8;o[15]=dpi&255;o[16]=dpi>>8;o[17]=dpi&255;return new Blob([o],{type})}
+    const seg=new Uint8Array([0xFF,0xE0,0,16,0x4A,0x46,0x49,0x46,0,1,1,1,dpi>>8,dpi&255,dpi>>8,dpi&255,0,0]);
+    const out=new Uint8Array(buf.length+18);out.set(buf.slice(0,2),0);out.set(seg,2);out.set(buf.slice(2),20);
+    return new Blob([out],{type});
+  }
+  return blob;
+}
+/* lazy script loader */
+const loadedLibs={};
+function loadScript(src){if(loadedLibs[src])return loadedLibs[src];
+  loadedLibs[src]=new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("library failed to load"));document.head.appendChild(s)});return loadedLibs[src]}
+
+/* ---------- icons (inline SVG paths) ---------- */
+const IC={
+zip:'<path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/><path d="M12 8v8m0 0l-3-3m3 3l3-3"/>',
+jpg:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15c1.5 0 2-1 2-2.5V9m3 6v-4.5L14 15V9"/>',
+png:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15V9l3 6V9m5 6V9h1.6a1.8 1.8 0 0 1 0 3.6H15"/>',
+webp:'<circle cx="8" cy="14" r="3.2"/><path d="M14 9v6m0-3h3.5M20 9l-1.5 6L17 9"/>',
+heic:'<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M10 17.5h4M12 6.5v.01"/>',
+swap:'<path d="M7 4L3.5 7.5 7 11M3.5 7.5H17M17 13l3.5 3.5L17 20m3.5-3.5H7"/>',
+svg:'<path d="M8 5L4 12l4 7M16 5l4 7-4 7M13 3l-2 18"/>',
+resize:'<path d="M9 4H4v5M15 20h5v-5M4 4l6 6M20 20l-6-6"/>',
+crop:'<path d="M6 2v16a2 2 0 0 0 2 2h14M18 22V8a2 2 0 0 0-2-2H2"/>',
+wm:'<path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>',
+blur:'<circle cx="12" cy="12" r="3"/><path d="M2.5 12S6 5.5 12 5.5c2 0 3.7.7 5.1 1.7M21.5 12S18 18.5 12 18.5c-2 0-3.7-.7-5.1-1.7M4 4l16 16"/>',
+dpi:'<path d="M3 17L17 3l4 4L7 21H3v-4z"/><path d="M13 7l4 4M6 18l.01-.01"/>',
+exam:'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 20c.6-2.2 2.1-3.2 4-3.2s3.4 1 4 3.2M8.5 6h.01"/>',
+stamp:'<path d="M5 21h14M6 17h12a1 1 0 0 0 1-1v-1.5a2.5 2.5 0 0 0-2.5-2.5h-9A2.5 2.5 0 0 0 5 14.5V16a1 1 0 0 0 1 1z"/><path d="M12 12V6a2 2 0 1 0-2 0"/>',
+join:'<rect x="4" y="3" width="16" height="9" rx="2"/><rect x="4" y="15" width="16" height="6" rx="2"/><path d="M12 12v3"/>',
+pen:'<path d="M4 20c4-1 5-3 6.5-3S14 20 17 20s3-1.5 2-3-3.5-1-5 1-1.5 2-3 2S8 16 6.5 17 4 20 4 20z"/><path d="M15 4l5 5L9 20H4v-5L15 4z"/>',
+bg:'<path d="M12 3l1.7 4.6L18 9.3l-4.3 1.7L12 15.6l-1.7-4.6L6 9.3l4.3-1.7L12 3z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/>'
+};
+const svgIc=(n,sz)=>`<svg width="${sz||22}" height="${sz||22}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[n]||IC.jpg}</svg>`;
+
+/* ---------- the 20 tools ---------- */
+const GROUPS=["Compress & Convert","Resize & Edit","Forms & ID Photos"];
+const TOOLS=[
+{id:"smart",g:0,ic:"zip",t:"Smart Image Compressor",d:"Shrink any image with a quality slider. JPG, PNG or WebP output with live savings.",kw:"compress reduce size shrink photo jpg png webp"},
+{id:"jpgkb",g:0,ic:"jpg",t:"JPEG Compressor",d:"Compress a JPG to an exact target size in KB - the tool finds the quality for you.",kw:"jpeg jpg compress target kb 50kb 20kb exact size"},
+{id:"pngc",g:0,ic:"png",t:"PNG Compressor",d:"Shrink PNG files by reducing colours and dimensions while keeping transparency.",kw:"png compress reduce size transparent"},
+{id:"webpc",g:0,ic:"webp",t:"WebP Compressor",d:"Compress WebP images with a quality slider or an exact target KB.",kw:"webp compress reduce size"},
+{id:"heicjpg",g:0,ic:"heic",t:"HEIC to JPG Converter",d:"Convert iPhone HEIC photos to widely supported JPG files.",kw:"heic heif iphone convert jpg jpeg"},
+{id:"heicpng",g:0,ic:"heic",t:"HEIC to PNG Converter",d:"Convert iPhone HEIC photos to lossless PNG files.",kw:"heic heif iphone convert png"},
+{id:"webppng",g:0,ic:"swap",t:"WebP to PNG Converter",d:"Convert WebP images to PNG at full quality.",kw:"webp to png convert"},
+{id:"pngwebp",g:0,ic:"swap",t:"PNG to WebP Converter",d:"Convert PNG images to smaller WebP files with quality control.",kw:"png to webp convert smaller"},
+{id:"jpgpng",g:0,ic:"swap",t:"JPG to PNG Converter",d:"Convert JPG photos to PNG format for documents and editing.",kw:"jpg jpeg to png convert"},
+{id:"svgpng",g:0,ic:"svg",t:"SVG to PNG Converter",d:"Turn SVG vector files into PNG images at any width or scale.",kw:"svg vector to png raster logo icon"},
+{id:"resizer",g:1,ic:"resize",t:"Image Resizer",d:"Resize images by exact pixels or percentage, with aspect-ratio lock.",kw:"resize dimensions pixels percent scale width height"},
+{id:"cropper",g:1,ic:"crop",t:"Image Cropper",d:"Crop with 1:1, 16:9, 4:3 or free ratios - plus rotate and flip.",kw:"crop rotate flip ratio square"},
+{id:"watermark",g:1,ic:"wm",t:"Image Watermark",d:"Add a text or logo watermark - any position, opacity, or tiled across the photo.",kw:"watermark text logo brand copyright overlay"},
+{id:"blur",g:1,ic:"blur",t:"Face & Data Blur",d:"Draw boxes over faces, plates or private data and blur or pixelate them.",kw:"blur pixelate face hide private redact censor"},
+{id:"dpi",g:1,ic:"dpi",t:"DPI Converter",d:"Set proper 200 or 300 DPI metadata on JPG and PNG exports for forms and high-resolution output.",kw:"dpi 300 200 print metadata ppi resolution"},
+{id:"exam",g:2,ic:"exam",t:"Exam Form Photo & Signature Resizer",d:"Passport 35x45mm, SSC-style photo 200x230px (20-50 KB) and signature 140x60px (10-20 KB) presets.",kw:"exam form photo signature passport ssc resize kb matric fsc board"},
+{id:"stamp",g:2,ic:"stamp",t:"Name & Date Stamp on Photo",d:"Add a name line and date line at the bottom of a photo, exam-form style.",kw:"name date stamp photo print form bottom"},
+{id:"joiner",g:2,ic:"join",t:"Photo & Signature Joiner",d:"Stack a photo and a signature into a single image file, ready to upload.",kw:"join merge combine photo signature one file"},
+{id:"whitener",g:2,ic:"pen",t:"Signature Whitener",d:"Turn a phone photo of a signature into a clean white-background, dark-ink image.",kw:"signature white background clean scan ink whiten"},
+{id:"bgremove",g:2,ic:"bg",t:"AI Background Remover",d:"Remove a photo background with on-device AI. Transparent, white or blue output.",kw:"background remove transparent ai cutout passport"}
+];
+const GC=[0,0,0];
+TOOLS.forEach(tl=>{
+  const gi=GC[tl.g]++;
+  const b=document.createElement("button");b.className="card";b.dataset.reveal=gi%2?"right":"left";b.style.transitionDelay=(gi*0.09).toFixed(2)+"s";b.dataset.name=(tl.t+" "+tl.d+" "+tl.kw).toLowerCase();
+  b.innerHTML=`<span class="ic">${svgIc(tl.ic)}</span><h3>${tl.t}</h3><p>${tl.d}</p><span class="go">Open tool &rarr;</span>`;
+  b.addEventListener("click",()=>openTool(tl.id));
+  document.querySelector(`[data-grid="${tl.g}"]`).appendChild(b);
+});
+$("#search").addEventListener("input",e=>{
+  const q=e.target.value.trim().toLowerCase();let any=false;
+  $$(".card").forEach(c=>{const hit=!q||c.dataset.name.includes(q);c.style.display=hit?"":"none";if(hit)any=true});
+  GROUPS.forEach((g,i)=>{const sec=$("#g"+i);sec.style.display=[...sec.querySelectorAll(".card")].some(c=>c.style.display!=="none")?"":"none"});
+  $("#nores").style.display=any?"none":"block";
+});
+$("#themeBtn").addEventListener("click",()=>{const h=document.documentElement;h.dataset.theme=h.dataset.theme==="dark"?"light":"dark"});
+$("#menuBtn").addEventListener("click",()=>document.body.classList.toggle("menu-open"));
+</script>
+<script>
+"use strict";
+/* ---------- workspace state ---------- */
+const S={tool:null,img:null,img2:null,file:null,file2:null,srcBytes:0,seg:{},onImg:null,outURL:null,outBlob:null,outName:""};
+const NOTICE={
+heicjpg:"HEIC conversion uses a converter library loaded on demand from a CDN - your photo itself is still processed only on this device.",
+heicpng:"HEIC conversion uses a converter library loaded on demand from a CDN - your photo itself is still processed only on this device.",
+bgremove:"First use downloads an AI model (a few tens of MB) into your browser so the tool can run entirely on your device. This can take a while on a slow connection - please keep this open."
+};
+const err=m=>{$("#wsErr").textContent=m||""};
+function showResult(blob,canvas){
+  if(S.outURL)URL.revokeObjectURL(S.outURL);
+  S.outURL=URL.createObjectURL(blob);S.outBlob=blob;
+  const v=$("#outView");v.innerHTML="";const im=new Image();im.src=S.outURL;im.alt="Processed result preview";v.appendChild(im);
+  S.outName="omnifree-"+S.tool+"."+extOf(blob.type);
+  const dims=canvas?` · ${canvas.width} × ${canvas.height} px`:"";
+  $("#outInfo").innerHTML=`<b>${fmtB(blob.size)}</b> · ${blob.type.replace("image/","").toUpperCase()}${dims}`;
+  let sv="";if(S.srcBytes&&blob.size<S.srcBytes)sv=`Saved ${Math.round((1-blob.size/S.srcBytes)*100)}% - ${fmtB(S.srcBytes-blob.size)} smaller`;
+  $("#saveInfo").textContent=sv;$("#dlBtn").disabled=false;
+}
+async function finish(c,o){
+  o=o||{};const type=o.fmt||"image/jpeg";let src=c;
+  if(type==="image/jpeg"){const f=mkC(c.width,c.height),x=f.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,f.width,f.height);x.drawImage(c,0,0);src=f}
+  let blob,used=src;
+  if(o.targetKB){const r=await fitKB(src,type,o.targetKB);blob=r.blob;used=r.canvas}
+  else blob=await blobOf(src,type,o.q!=null?o.q:.92);
+  if(!blob)throw new Error("Your browser could not create that file format.");
+  if(o.minKB&&type==="image/jpeg")blob=await padJPEG(blob,o.minKB*1024);
+  if(o.dpi)blob=await setDPI(blob,o.dpi,type);
+  showResult(blob,used);
+}
+let runTimer=null;
+function runSoon(){clearTimeout(runTimer);runTimer=setTimeout(run,160)}
+async function run(){const p=PROC[S.tool];if(!p)return;err("");try{await p()}catch(e){err(e.message||String(e))}}
+async function convertHeic(f){
+  $("#saveInfo").textContent="Converting HEIC on your device...";
+  try{
+    await loadScript("https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js");
+    let out=await heic2any({blob:f,toType:"image/jpeg",quality:.96});if(Array.isArray(out))out=out[0];
+    return await fileImg(out);
+  }catch(e){throw new Error("HEIC conversion failed - the converter library could not load or this file is not supported. Check your connection, or export a JPG copy from your Photos app and use that instead.")}
+  finally{$("#saveInfo").textContent=""}
+}
+async function handleFile(f,slot){
+  if(!f)return;err("");
+  try{
+    if(slot===2){S.file2=f;S.img2=await fileImg(f);$("#dz2").querySelector("b").textContent=f.name;runSoon();return}
+    S.file=f;S.srcBytes=f.size;
+    if(S.tool==="svgpng")S.svgText=await f.text();
+    const img=(S.tool==="heicjpg"||S.tool==="heicpng")?await convertHeic(f):await fileImg(f);
+    S.img=img;$("#dz1Title").textContent=f.name;
+    $("#srcInfo").innerHTML=`<b>${fmtB(f.size)}</b>${img.naturalWidth?` · ${img.naturalWidth} × ${img.naturalHeight} px`:""}`;
+    if(S.onImg)S.onImg(img);
+    else{const v=$("#srcView");v.innerHTML="";const im=new Image();im.src=img.src;im.alt="Original image preview";v.appendChild(im)}
+    runSoon();
+  }catch(e){err(e.message||String(e))}
+}
+function wireDz(dz,input,slot){
+  dz.addEventListener("click",()=>input.click());
+  dz.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();input.click()}});
+  ["dragover","dragenter"].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add("over")}));
+  ["dragleave","drop"].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove("over")}));
+  dz.addEventListener("drop",e=>{const f=e.dataTransfer.files&&e.dataTransfer.files[0];if(f)handleFile(f,slot)});
+  input.addEventListener("change",()=>{if(input.files[0])handleFile(input.files[0],slot);input.value=""});
+}
+wireDz($("#dz1"),$("#f1"),1);wireDz($("#dz2"),$("#f2"),2);
+$("#dlBtn").addEventListener("click",()=>{if(!S.outURL)return;const a=document.createElement("a");a.href=S.outURL;a.download=S.outName;document.body.appendChild(a);a.click();a.remove()});
+$("#wsClose").addEventListener("click",closeTool);
+$("#ws").addEventListener("click",e=>{if(e.target.id==="ws")closeTool()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#ws").hidden)closeTool()});
+$("#wsControls").addEventListener("input",e=>{
+  const t=e.target;
+  if(t.type==="range"){const v=document.getElementById(t.id+"V");if(v)v.textContent=t.value+(t.dataset.u||"")}
+  if(S.live!==false)runSoon();
+});
+$("#wsControls").addEventListener("click",e=>{
+  const b=e.target.closest(".seg button");if(!b)return;
+  const seg=b.parentElement;[...seg.children].forEach(x=>x.classList.remove("on"));b.classList.add("on");
+  S.seg[seg.dataset.k]=b.dataset.v;if(S.onSeg)S.onSeg(seg.dataset.k,b.dataset.v);runSoon();
+});
+$("#wsExtra").addEventListener("input",()=>{if(S.live!==false)runSoon()});
+function openTool(id){
+  const tl=TOOLS.find(t=>t.id===id);if(!tl)return;
+  Object.assign(S,{tool:id,img:null,img2:null,file:null,file2:null,srcBytes:0,seg:{},onImg:null,onSeg:null,live:true});
+  if(S.outURL){URL.revokeObjectURL(S.outURL);S.outURL=null}
+  $("#wsTitle").textContent=tl.t;$("#wsDesc").textContent=tl.d;
+  const nb=$("#wsNotice");if(NOTICE[id]){nb.textContent=NOTICE[id];nb.hidden=false}else nb.hidden=true;
+  $("#dz2").hidden=id!=="joiner";
+  $("#f1").accept=id.indexOf("heic")===0?".heic,.heif":id==="svgpng"?".svg,image/svg+xml":"image/*";
+  $("#dz1Title").textContent=id==="svgpng"?"Drop your SVG file here or click to browse":"Drop your image here or click to browse";
+  $("#dz2").querySelector("b").textContent="Drop the signature image here or click to browse";
+  $("#wsControls").innerHTML=CTL[id]||"";$("#wsExtra").innerHTML="";
+  $("#srcView").innerHTML='<p class="empty">No image loaded yet</p>';
+  $("#outView").innerHTML='<p class="empty">Your processed image will appear here</p>';
+  $("#srcInfo").textContent="";$("#outInfo").textContent="";$("#saveInfo").textContent="";err("");
+  $("#dlBtn").disabled=true;
+  if(SETUP[id])SETUP[id]();
+  $("#ws").hidden=false;document.body.style.overflow="hidden";$("#ws").scrollTop=0;
+}
+function closeTool(){$("#ws").hidden=true;document.body.style.overflow=""}
+</script>
+<script>
+"use strict";
+/* ---------- control builders ---------- */
+const rng=(id,label,val,min,max,u,step)=>`<label>${label} <span class="val" id="${id}V">${val}${u||""}</span><input type="range" id="${id}" min="${min}" max="${max}" step="${step||1}" value="${val}" data-u="${u||""}"></label>`;
+const num=(id,label,val,attrs)=>`<label>${label}<input type="number" id="${id}" value="${val}" ${attrs||""}></label>`;
+const txt=(id,label,val,ph)=>`<label>${label}<input type="text" id="${id}" value="${val||""}" placeholder="${ph||""}"></label>`;
+const sel=(id,label,opts)=>`<label>${label}<select id="${id}">${opts.map(o=>`<option value="${o[0]}"${o[2]?" selected":""}>${o[1]}</option>`).join("")}</select></label>`;
+const seg=(k,label,opts,def)=>`<label>${label}<span class="seg" data-k="${k}">${opts.map(o=>`<button type="button" data-v="${o[0]}" class="${String(o[0])===String(def)?"on":""}">${o[1]}</button>`).join("")}</span></label>`;
+const btnRow=inner=>`<div style="grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap">${inner}</div>`;
+const FMTK=[["keep","Keep original"],["image/jpeg","JPG"],["image/png","PNG"],["image/webp","WebP"]];
+const FMTJ=[["image/jpeg","JPG"],["image/png","PNG"]];
+const keepFmt=()=>{const el=$("#fmt");if(!el)return"image/jpeg";if(el.value!=="keep")return el.value;return["image/jpeg","image/png","image/webp"].includes(S.file&&S.file.type)?S.file.type:"image/jpeg"};
+function posterize(c,levels){const x=c.getContext("2d"),id=x.getImageData(0,0,c.width,c.height),d=id.data,st=255/(levels-1);for(let i=0;i<d.length;i+=4){d[i]=Math.round(d[i]/st)*st;d[i+1]=Math.round(d[i+1]/st)*st;d[i+2]=Math.round(d[i+2]/st)*st}x.putImageData(id,0,0);return c}
+async function pngFit(c,targetKB){const max=targetKB*1024;let small=null;
+  for(const s of[1,.85,.7,.55,.42,.32,.24]){const t=s===1?c:mkC(c.width*s,c.height*s);if(s!==1)t.getContext("2d").drawImage(c,0,0,t.width,t.height);
+    const b=await blobOf(t,"image/png");if(b&&b.size<=max)return{blob:b,canvas:t};if(!small||(b&&b.size<small.blob.size))small={blob:b,canvas:t}}
+  return small}
+
+/* ---------- per-tool controls ---------- */
+const CTL={
+smart:rng("q","Quality",80,5,100,"%")+sel("fmt","Output format",FMTK),
+jpgkb:num("tkb","Target size (KB)",50,'min="5"')+`<label>How it works<span style="display:block;font-weight:400;margin-top:5px">Quality is auto-tuned by binary search; dimensions shrink only if quality alone cannot reach the target.</span></label>`,
+pngc:rng("colors","Colour levels (fewer = smaller)",128,8,256)+num("tkb","Target size in KB (0 = off)",0,'min="0"'),
+webpc:rng("q","Quality",80,5,100,"%")+num("tkb","Target size in KB (0 = off)",0,'min="0"'),
+heicjpg:rng("q","JPG quality",90,10,100,"%"),
+heicpng:`<label>Output<span style="display:block;font-weight:400;margin-top:5px">PNG is lossless - the converted file keeps every pixel of the HEIC original.</span></label>`,
+webppng:`<label>Output<span style="display:block;font-weight:400;margin-top:5px">PNG is lossless - the result keeps every pixel of the WebP original.</span></label>`,
+pngwebp:rng("q","WebP quality",85,5,100,"%"),
+jpgpng:`<label>Output<span style="display:block;font-weight:400;margin-top:5px">PNG is lossless. Note the PNG file is often larger than the JPG - that is normal.</span></label>`,
+svgpng:num("outw","Output width in px (0 = use scale)",0,'min="0"')+sel("scale","Scale",[["1","1x"],["2","2x"],["3","3x"],["4","4x"]]),
+resizer:seg("mode","Resize by",[["px","Pixels"],["pct","Percent"]],"px")+num("rw","Width",0)+num("rh","Height",0)+seg("lock","Aspect-ratio lock",[["on","On"],["off","Off"]],"on")+sel("fmt","Output format",FMTK),
+cropper:seg("ratio","Crop ratio",[["free","Free"],["1","1:1"],["1.778","16:9"],["1.333","4:3"]],"free")+sel("fmt","Output format",FMTK)+btnRow(`<button type="button" class="btn2" id="rotL">Rotate Left</button><button type="button" class="btn2" id="rotR">Rotate Right</button><button type="button" class="btn2" id="flH">Flip Horizontal</button><button type="button" class="btn2" id="flV">Flip Vertical</button><button type="button" class="btn2" id="cropGo">Apply Crop</button>`),
+watermark:seg("wmode","Watermark type",[["text","Text"],["logo","Logo"]],"text")+txt("wmt","Watermark text","© Your Name")+`<label>Logo image (Logo mode)<input type="file" id="wmFile" accept="image/*"></label>`+rng("op","Opacity",60,5,100,"%")+rng("wms","Size",20,4,60,"%")+sel("pos","Position",[["br","Bottom right"],["bl","Bottom left"],["tr","Top right"],["tl","Top left"],["bc","Bottom centre"],["tc","Top centre"],["mc","Centre"],["mr","Middle right"],["ml","Middle left"]])+sel("wcol","Text colour",[["#FFFFFF","White"],["#0F172A","Dark navy"],["#2563EB","Blue"]])+seg("tile","Tile across photo",[["off","Off"],["on","On"]],"off")+sel("fmt","Output format",FMTK),
+blur:seg("bmode","Effect",[["blur","Blur"],["pixel","Pixelate"]],"blur")+rng("strength","Strength",14,4,40,"px")+sel("fmt","Output format",FMTK)+btnRow(`<button type="button" class="btn2" id="blurUndo">Undo Last Box</button><button type="button" class="btn2" id="blurClear">Clear All Boxes</button><span style="align-self:center;font-size:13px;color:var(--mut)">Drag on the photo to draw a box over each area to hide.</span>`),
+dpi:seg("dpi","Density",[["200","200 DPI"],["300","300 DPI"]],"300")+num("dpc","Custom DPI (0 = use preset)",0,'min="0" max="1200"')+sel("fmt","Output format",FMTJ),
+exam:sel("preset","Preset",[["passport","Passport photo 35 x 45 mm"],["ssc","SSC-style photo 200 x 230 px · 20-50 KB",1],["sig","Signature 140 x 60 px · 10-20 KB"],["custom","Custom size & KB"]])+num("ew","Width (px)",200)+num("eh","Height (px)",230)+num("emin","Minimum size (KB, 0 = none)",20)+num("emax","Maximum size (KB, 0 = none)",50),
+stamp:txt("sname","Name","","e.g. Ali Raza")+`<label>Date<input type="date" id="sdate"></label>`+sel("fmt","Output format",FMTJ),
+joiner:num("gap","Gap between photo & signature (px)",12,'min="0" max="200"')+sel("fmt","Output format",FMTJ),
+whitener:rng("thr","Paper threshold (higher = whiter)",185,80,250)+rng("gam","Ink strength",1.3,.6,2.4,"",.1)+seg("ink","Ink",[["orig","Keep ink colour"],["black","Pure black"]],"orig"),
+bgremove:sel("bgsel","Background",[["t","Transparent PNG"],["w","White (ID photo)"],["b","Blue (ID photo)"]])+btnRow(`<button type="button" class="btn2" id="bgGo" style="background:linear-gradient(135deg,var(--org),var(--org2));color:#fff;border:0;padding:11px 20px">Remove Background</button>`)
+};
+/* ---------- cropper helpers ---------- */
+function layoutBox(){const b=$("#srcView .cropbox");if(!b||!S.crop)return;const c=S.crop;b.style.left=c.x*100+"%";b.style.top=c.y*100+"%";b.style.width=c.w*100+"%";b.style.height=c.h*100+"%"}
+function buildCrop(){
+  const v=$("#srcView");v.innerHTML="";const w=document.createElement("div");w.className="relwrap";
+  w.appendChild(S.cc);const box=document.createElement("div");box.className="cropbox";box.innerHTML='<span class="hdl"></span>';w.appendChild(box);v.appendChild(w);
+  S.crop={x:.08,y:.08,w:.84,h:.84};layoutBox();let drag=null;
+  box.addEventListener("pointerdown",e=>{e.preventDefault();drag={rz:e.target.classList.contains("hdl"),sx:e.clientX,sy:e.clientY,c0:{...S.crop}};try{box.setPointerCapture(e.pointerId)}catch(_){}});
+  box.addEventListener("pointermove",e=>{if(!drag)return;const r=S.cc.getBoundingClientRect(),dx=(e.clientX-drag.sx)/r.width,dy=(e.clientY-drag.sy)/r.height,c0=drag.c0,cr=S.crop;
+    if(!drag.rz){cr.x=clamp(c0.x+dx,0,1-cr.w);cr.y=clamp(c0.y+dy,0,1-cr.h)}
+    else{let nw=clamp(c0.w+dx,.04,1-c0.x),rat=parseFloat(S.seg.ratio);let nh=isNaN(rat)?clamp(c0.h+dy,.04,1-c0.y):nw*S.cc.width/(rat*S.cc.height);
+      if(nh>1-c0.y){nh=1-c0.y;if(!isNaN(rat))nw=nh*rat*S.cc.height/S.cc.width}cr.w=nw;cr.h=nh}
+    layoutBox()});
+  const end=()=>{if(drag){drag=null;runSoon()}};box.addEventListener("pointerup",end);box.addEventListener("pointercancel",end);
+}
+function xf(kind){const c=S.cc;if(!c)return;let n;const x2=c.getContext("2d");
+  if(kind==="l"||kind==="r"){n=mkC(c.height,c.width);const t=n.getContext("2d");t.translate(n.width/2,n.height/2);t.rotate((kind==="l"?-90:90)*Math.PI/180);t.drawImage(c,-c.width/2,-c.height/2)}
+  else{n=mkC(c.width,c.height);const t=n.getContext("2d");t.translate(kind==="h"?c.width:0,kind==="v"?c.height:0);t.scale(kind==="h"?-1:1,kind==="v"?-1:1);t.drawImage(c,0,0)}
+  S.cc=n;const w=$("#srcView .relwrap");if(w)w.replaceChild(n,w.firstChild);S.crop={x:.08,y:.08,w:.84,h:.84};layoutBox();runSoon()}
+/* ---------- blur helpers ---------- */
+function drawDisp(){if(!S.disp||!S.base)return;const x=S.disp.getContext("2d");x.drawImage(S.base,0,0);
+  const mode=S.seg.bmode||"blur",st=+($("#strength")?$("#strength").value:14),all=S.tmp?S.rects.concat([S.tmp]):S.rects;
+  for(const r of all){if(r.w<2||r.h<2)continue;
+    if(mode==="blur"){x.save();x.beginPath();x.rect(r.x,r.y,r.w,r.h);x.clip();x.filter="blur("+st+"px)";x.drawImage(S.base,0,0);x.restore()}
+    else{const tw=Math.max(1,Math.round(r.w/st)),th=Math.max(1,Math.round(r.h/st)),t=mkC(tw,th);t.getContext("2d").drawImage(S.base,r.x,r.y,r.w,r.h,0,0,tw,th);x.save();x.imageSmoothingEnabled=false;x.drawImage(t,r.x,r.y,r.w,r.h);x.restore()}}
+  if(S.tmp){x.save();x.strokeStyle="#F97316";x.lineWidth=Math.max(2,S.disp.width/300);x.setLineDash([7,5]);x.strokeRect(S.tmp.x,S.tmp.y,S.tmp.w,S.tmp.h);x.restore()}
+}
+</script>
+<script>
+"use strict";
+/* ---------- per-tool setup ---------- */
+const SETUP={
+resizer(){S.seg.mode="px";S.seg.lock="on";
+  const sync=fw=>{if(S.seg.lock!=="on"||!S.img)return;const nw=S.img.naturalWidth,nh=S.img.naturalHeight;
+    if(S.seg.mode==="px"){if(fw)$("#rh").value=Math.max(1,Math.round(+$("#rw").value*nh/nw));else $("#rw").value=Math.max(1,Math.round(+$("#rh").value*nw/nh))}
+    else{if(fw)$("#rh").value=$("#rw").value;else $("#rw").value=$("#rh").value}};
+  $("#rw").addEventListener("input",()=>sync(true));$("#rh").addEventListener("input",()=>sync(false));
+  S.onSeg=k=>{if(k==="mode"&&S.img){if(S.seg.mode==="px"){$("#rw").value=S.img.naturalWidth;$("#rh").value=S.img.naturalHeight}else{$("#rw").value=100;$("#rh").value=100}}};
+  S.onImg=img=>{$("#rw").value=img.naturalWidth;$("#rh").value=img.naturalHeight;const v=$("#srcView");v.innerHTML="";const im=new Image();im.src=img.src;im.alt="Original image preview";v.appendChild(im)}},
+cropper(){S.seg.ratio="free";
+  $("#rotL").addEventListener("click",()=>xf("l"));$("#rotR").addEventListener("click",()=>xf("r"));
+  $("#flH").addEventListener("click",()=>xf("h"));$("#flV").addEventListener("click",()=>xf("v"));
+  $("#cropGo").addEventListener("click",run);
+  S.onSeg=k=>{if(k==="ratio"&&S.cc&&S.crop){const r=parseFloat(S.seg.ratio);if(!isNaN(r)){S.crop.h=clamp(S.crop.w*S.cc.width/(r*S.cc.height),.04,1-S.crop.y);layoutBox();runSoon()}}};
+  S.onImg=img=>{S.cc=copyOf(img);buildCrop();runSoon()}},
+watermark(){$("#wmFile").addEventListener("change",async e=>{if(e.target.files[0]){S.wmImg=await fileImg(e.target.files[0]);runSoon()}})},
+blur(){S.seg.bmode="blur";S.rects=[];S.tmp=null;
+  $("#strength").addEventListener("input",drawDisp);
+  S.onSeg=k=>{if(k==="bmode")drawDisp()};
+  $("#blurUndo").addEventListener("click",()=>{S.rects.pop();drawDisp();runSoon()});
+  $("#blurClear").addEventListener("click",()=>{S.rects=[];drawDisp();runSoon()});
+  S.onImg=img=>{S.base=copyOf(img);S.disp=copyOf(img);S.rects=[];const v=$("#srcView");v.innerHTML="";v.appendChild(S.disp);S.disp.style.cursor="crosshair";let st=null;
+    const pos=e=>{const r=S.disp.getBoundingClientRect();return{x:(e.clientX-r.left)*S.disp.width/r.width,y:(e.clientY-r.top)*S.disp.height/r.height}};
+    S.disp.addEventListener("pointerdown",e=>{e.preventDefault();st=pos(e);try{S.disp.setPointerCapture(e.pointerId)}catch(_){}});
+    S.disp.addEventListener("pointermove",e=>{if(!st)return;const p=pos(e);S.tmp={x:Math.min(st.x,p.x),y:Math.min(st.y,p.y),w:Math.abs(p.x-st.x),h:Math.abs(p.y-st.y)};drawDisp()});
+    const end=()=>{if(st&&S.tmp&&S.tmp.w>4&&S.tmp.h>4)S.rects.push(S.tmp);S.tmp=null;st=null;drawDisp();runSoon()};
+    S.disp.addEventListener("pointerup",end);S.disp.addEventListener("pointercancel",end)}},
+exam(){const P={passport:[413,531,0,0],ssc:[200,230,20,50],sig:[140,60,10,20]};
+  $("#preset").addEventListener("change",e=>{const p=P[e.target.value];if(p){$("#ew").value=p[0];$("#eh").value=p[1];$("#emin").value=p[2];$("#emax").value=p[3]}runSoon()})},
+stamp(){$("#sdate").value=new Date().toISOString().slice(0,10)},
+bgremove(){S.live=false;$("#bgGo").addEventListener("click",run)}
+};
+/* ---------- processors ---------- */
+const PROC={
+smart:async()=>{if(!S.img)return;finish(await copyOf(S.img),{fmt:keepFmt(),q:+$("#q").value/100})},
+jpgkb:async()=>{if(!S.img)return;finish(await copyOf(S.img),{fmt:"image/jpeg",targetKB:Math.max(5,+$("#tkb").value||50)})},
+pngc:async()=>{if(!S.img)return;let c=await copyOf(S.img);const L=+$("#colors").value;if(L<256)c=posterize(c,L);
+  const t=+$("#tkb").value;if(t>0){const r=await pngFit(c,t);showResult(r.blob,r.canvas)}else finish(c,{fmt:"image/png"})},
+webpc:async()=>{if(!S.img)return;const t=+$("#tkb").value,c=await copyOf(S.img);
+  if(t>0)finish(c,{fmt:"image/webp",targetKB:t});else finish(c,{fmt:"image/webp",q:+$("#q").value/100})},
+heicjpg:async()=>{if(!S.img)return;finish(await copyOf(S.img),{fmt:"image/jpeg",q:+$("#q").value/100})},
+heicpng:async()=>{if(!S.img)return;finish(await copyOf(S.img),{fmt:"image/png"})},
+webppng:async()=>{if(!S.img)return;finish(await copyOf(S.img),{fmt:"image/png"})},
+pngwebp:async()=>{if(!S.img)return;finish(await copyOf(S.img),{fmt:"image/webp",q:+$("#q").value/100})},
+jpgpng:async()=>{if(!S.img)return;finish(await copyOf(S.img),{fmt:"image/png"})},
+svgpng:async()=>{if(!S.img)return;let nw=S.img.naturalWidth,nh=S.img.naturalHeight;
+  if(!nw&&S.svgText){const m=S.svgText.match(/viewBox\s*=\s*"([\d.\s-]+)"/);if(m){const p=m[1].trim().split(/\s+/).map(Number);nw=p[2];nh=p[3]}}
+  if(!nw||!nh){nw=800;nh=600}
+  const ow=+$("#outw").value,W=ow>0?ow:Math.round(nw*parseFloat($("#scale").value)),H=Math.max(1,Math.round(W*nh/nw));
+  const c=mkC(W,H);c.getContext("2d").drawImage(S.img,0,0,W,H);finish(c,{fmt:"image/png"})},
+resizer:async()=>{if(!S.img)return;const nw=S.img.naturalWidth,nh=S.img.naturalHeight;let W,H;
+  if((S.seg.mode||"px")==="px"){W=+$("#rw").value;H=+$("#rh").value}else{W=Math.round(nw*(+$("#rw").value||100)/100);H=Math.round(nh*(+$("#rh").value||100)/100)}
+  W=clamp(Math.round(W)||nw,1,20000);H=clamp(Math.round(H)||nh,1,20000);
+  finish(await drawTo(S.img,W,H),{fmt:keepFmt(),q:.92})},
+cropper:async()=>{if(!S.cc||!S.crop)return;const{x,y,w,h}=S.crop,c=mkC(w*S.cc.width,h*S.cc.height);
+  c.getContext("2d").drawImage(S.cc,x*S.cc.width,y*S.cc.height,w*S.cc.width,h*S.cc.height,0,0,c.width,c.height);
+  finish(c,{fmt:keepFmt(),q:.92})},
+watermark:async()=>{if(!S.img)return;const c=await copyOf(S.img),x=c.getContext("2d");
+  const op=+$("#op").value/100,size=+$("#wms").value,pos=$("#pos").value,tile=S.seg.tile==="on",mode=S.seg.wmode||"text";
+  const px2=w=>pos[1]==="l"?14:pos[1]==="c"?(c.width-w)/2:c.width-w-14;
+  const py2=h=>pos[0]==="t"?14:pos[0]==="m"?(c.height-h)/2:c.height-h-14;
+  x.save();x.globalAlpha=op;
+  if(mode==="text"){const t=$("#wmt").value||"Watermark",fs=Math.max(11,Math.round(c.width*size/400));
+    x.font="700 "+fs+"px 'Plus Jakarta Sans',sans-serif";x.fillStyle=$("#wcol").value;x.textBaseline="top";
+    const tw=x.measureText(t).width,th=fs*1.25;
+    if(tile){x.translate(c.width/2,c.height/2);x.rotate(-.42);x.translate(-c.width/2,-c.height/2);
+      for(let gy=-c.height;gy<c.height*2;gy+=th+70)for(let gx=-60;gx<c.width+60;gx+=tw+70)x.fillText(t,gx,gy)}
+    else x.fillText(t,px2(tw),py2(th))}
+  else{if(!S.wmImg){x.restore();throw new Error("Choose a logo image first, or switch the watermark type to Text.")}
+    const w=Math.max(20,c.width*size/100),h=w*S.wmImg.naturalHeight/S.wmImg.naturalWidth;
+    if(tile){for(let gy=6;gy<c.height;gy+=h+56)for(let gx=6;gx<c.width;gx+=w+56)x.drawImage(S.wmImg,gx,gy,w,h)}
+    else x.drawImage(S.wmImg,px2(w),py2(h),w,h)}
+  x.restore();finish(c,{fmt:keepFmt(),q:.92})},
+blur:async()=>{if(!S.disp)return;finish(await copyOf(S.disp),{fmt:keepFmt(),q:.92})},
+dpi:async()=>{if(!S.img)return;const cu=+$("#dpc").value,d=cu>0?cu:parseInt(S.seg.dpi||"300",10);
+  finish(await copyOf(S.img),{fmt:$("#fmt").value,dpi:d})},
+exam:async()=>{if(!S.img)return;const W=clamp(+$("#ew").value||200,10,4000),H=clamp(+$("#eh").value||230,10,4000);
+  const c=await drawTo(S.img,W,H,"cover"),mx=+$("#emax").value,mn=+$("#emin").value,o={fmt:"image/jpeg",q:.92};
+  if(mx>0)o.targetKB=mx;if(mn>0)o.minKB=mn;finish(c,o)},
+stamp:async()=>{if(!S.img)return;const base=await copyOf(S.img),sh=clamp(Math.round(base.height*.14),54,220);
+  const c=mkC(base.width,base.height+sh),x=c.getContext("2d");x.drawImage(base,0,0);
+  x.fillStyle="#fff";x.fillRect(0,base.height,c.width,sh);x.fillStyle="#2563EB";x.fillRect(0,base.height,c.width,3);
+  x.fillStyle="#0F172A";const fs=Math.round(sh*.29);x.font="600 "+fs+"px Inter,sans-serif";x.textBaseline="middle";
+  const dv=$("#sdate").value,nice=dv?new Date(dv+"T00:00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"}):"";
+  x.fillText("Name: "+($("#sname").value.trim()||"-"),16,base.height+sh*.31);
+  x.fillText("Date: "+(nice||"-"),16,base.height+sh*.73);
+  finish(c,{fmt:$("#fmt").value,q:.92})},
+joiner:async()=>{if(!S.img||!S.img2)return;const W=S.img.naturalWidth,gap=clamp(+$("#gap").value||0,0,400);
+  const sh=Math.max(1,Math.round(S.img2.naturalHeight*W/S.img2.naturalWidth));
+  const c=mkC(W,S.img.naturalHeight+gap+sh),x=c.getContext("2d");
+  x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(S.img,0,0);x.drawImage(S.img2,0,S.img.naturalHeight+gap,W,sh);
+  finish(c,{fmt:$("#fmt").value,q:.92})},
+whitener:async()=>{if(!S.img)return;const c=await copyOf(S.img),x=c.getContext("2d");
+  const id=x.getImageData(0,0,c.width,c.height),d=id.data,t=+$("#thr").value,g=parseFloat($("#gam").value),orig=S.seg.ink!=="black";
+  for(let i=0;i<d.length;i+=4){const lum=.2126*d[i]+.7152*d[i+1]+.0722*d[i+2];if(d[i+3]===0)continue;
+    const v=lum>=t?255:255*Math.pow(lum/t,g);
+    if(orig&&lum>1){const k=v/lum;d[i]=clamp(d[i]*k,0,255);d[i+1]=clamp(d[i+1]*k,0,255);d[i+2]=clamp(d[i+2]*k,0,255)}
+    else d[i]=d[i+1]=d[i+2]=v}
+  x.putImageData(id,0,0);finish(c,{fmt:"image/png"})},
+bgremove:async()=>{if(!S.file)return;const btn=$("#bgGo");btn.disabled=true;btn.textContent="Working - first run downloads the AI model...";
+  try{
+    if(!window.__bgmod){try{window.__bgmod=await import("https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.5.5/+esm")}
+      catch(e){throw new Error("The AI background-removal library could not be loaded. Check your internet connection and try again.")}}
+    let out;try{out=await window.__bgmod.removeBackground(S.file,{output:{format:"image/png",quality:1}})}
+    catch(e){throw new Error("Background removal failed on this image. ("+((e&&e.message)||e)+")")}
+    const img=await loadImg(URL.createObjectURL(out)),bg=$("#bgsel").value;
+    if(bg==="t"){showResult(out,mkC(img.naturalWidth,img.naturalHeight));return}
+    const c=mkC(img.naturalWidth,img.naturalHeight),x=c.getContext("2d");
+    x.fillStyle=bg==="w"?"#FFFFFF":"#2563EB";x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0);
+    finish(c,{fmt:"image/png"});
+  }finally{btn.disabled=false;btn.textContent="Remove Background"}}
+};
+</script>
+<button id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg></button>
+<script>
+"use strict";
+/* ---------- scroll reveals: IntersectionObserver + position-aware scroll checker ---------- */
+(function(){
+  var els=[].slice.call(document.querySelectorAll("[data-reveal]"));
+  var toTop=document.getElementById("toTop");
+  var reduce=false;
+  try{reduce=matchMedia("(prefers-reduced-motion: reduce)").matches}catch(e){}
+  function cleanup(el){el.removeAttribute("data-reveal");el.style.transitionDelay="";el.classList.remove("in")}
+  function reveal(el){
+    if(el.dataset.rvDone)return;el.dataset.rvDone="1";
+    if(reduce){cleanup(el);return}
+    el.classList.add("in");
+    var done=false;
+    var finish=function(){if(done)return;done=true;cleanup(el)};
+    el.addEventListener("transitionend",function h(ev){
+      if(ev.propertyName==="transform"||ev.propertyName==="opacity"){el.removeEventListener("transitionend",h);finish()}
+    });
+    setTimeout(finish,1800);
+  }
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){reveal(en.target);io.unobserve(en.target)}});
+    },{threshold:0.05});
+    els.forEach(function(el){io.observe(el)});
+  }
+  var ticking=false;
+  function check(){
+    ticking=false;
+    /* position-aware only: reveal solely elements on or entering the
+       screen (bounding-rect top above 95% of the viewport height).
+       Elements below the fold stay in their hidden start state until
+       they scroll into view, then animate with their stagger delay. */
+    var limit=window.innerHeight*0.95;
+    els.forEach(function(el){
+      if(!el.dataset.rvDone&&el.getBoundingClientRect().top<limit)reveal(el);
+    });
+    if(toTop)toTop.classList.toggle("show",window.scrollY>600);
+  }
+  function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(check)}}
+  window.addEventListener("scroll",onScroll,{passive:true});
+  window.addEventListener("resize",onScroll);
+  window.addEventListener("load",onScroll);
+  check();
+  /* polling checker: catches programmatic jumps and webviews where
+     scroll events or rAF are throttled; position-aware via check(),
+     so it never reveals below-fold elements early; stops once all
+     elements have been revealed through scrolling into view */
+  var iv=setInterval(function(){
+    check();
+    if(els.every(function(e){return e.dataset.rvDone}))clearInterval(iv);
+  },250);
+  if(toTop){
+    var topTick=false;
+    var topCheck=function(){topTick=false;toTop.classList.toggle("show",window.scrollY>600)};
+    window.addEventListener("scroll",function(){if(!topTick){topTick=true;requestAnimationFrame(topCheck)}},{passive:true});
+    topCheck();
+    toTop.addEventListener("click",function(){
+      window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});
+    });
+  }
+})();
+</script>
+<script defer src="data:application/javascript;base64,InVzZSBzdHJpY3QiOygoKT0+e3ZhciB0PSh0LGUpPT4oKT0+KHQmJihlPXQodD0wKSksZSksZT0odCxlKT0+KCk9PihlfHx0KChlPXtleHBvcnRzOnt9fSkuZXhwb3J0cyxlKSxlLmV4cG9ydHMpO2Z1bmN0aW9uIG4odCl7bGV0IGU9bG9jYXRpb24uaHJlZjtpZih0KXtsZXQgbj1uZXcgVVJMKGUpO2lmKG4ucGF0aG5hbWUhPT10KXJldHVybiBuLnBhdGhuYW1lPXQsbi5zZWFyY2g9IiIsbi5ocmVmfXJldHVybiBlfWZ1bmN0aW9uIHIoKXtyZXR1cm4hIShuYXZpZ2F0b3Iud2ViZHJpdmVyfHxuYXZpZ2F0b3IudXNlckFnZW50LmluY2x1ZGVzKCJIZWFkbGVzcyIpKX12YXIgaT10KCgpPT57fSk7ZnVuY3Rpb24gYSh0LGUsbil7bGV0IHI9bCgpLGk9cCh0KSxhPXJbdF0sbz1yW2ldLHU9YT09PWU/ey4uLm8sLi4ubn06bjtpZihhPT09ZSYmZihvLHUpKXJldHVybiExO2xldHtbaV06cywuLi5jfT1yO3JldHVybiBkKHsuLi5jLFt0XTplLC4uLk9iamVjdC5rZXlzKHUpLmxlbmd0aCYme1tpXTp1fX0pLCEwfWZ1bmN0aW9uIG8oKXtkKHt9KX1mdW5jdGlvbiB1KCl7bGV0e3VzZXJJZDp0LGdyb3VwSWQ6ZSx0cmFpdHM6bixncm91cFRyYWl0czpyfT1sKCksaT17Li4ubn07Zm9yKGxldFthLG9db2YgT2JqZWN0LmVudHJpZXMobnVsbCE9cj9yOnt9KSlpW2Bncm91cF8ke2F9YF09bztyZXR1cm57Li4udCYme3VzZXJJZDp0fSwuLi5lJiZ7Z3JvdXBJZDplfSwuLi5PYmplY3Qua2V5cyhpKS5sZW5ndGgmJntwcm9wczppfX19ZnVuY3Rpb24gbCgpe2lmKGcpcmV0dXJuIGg7dHJ5e2xldCB0PWxvY2FsU3RvcmFnZS5nZXRJdGVtKHYpO2g9dD9zKEpTT04ucGFyc2UodCkpOnt9fWNhdGNoKGUpe31yZXR1cm4gaH1mdW5jdGlvbiBkKHQpe2g9dDt0cnl7dC51c2VySWR8fHQuZ3JvdXBJZD9sb2NhbFN0b3JhZ2Uuc2V0SXRlbSh2LEpTT04uc3RyaW5naWZ5KHQpKTpsb2NhbFN0b3JhZ2UucmVtb3ZlSXRlbSh2KSxnPSExfWNhdGNoKGUpe2c9ITB9fWZ1bmN0aW9uIHModCl7cmV0dXJuey4uLiJzdHJpbmciPT10eXBlb2YgdC51c2VySWQmJnt1c2VySWQ6dC51c2VySWQsLi4uYyh0LnRyYWl0cykmJnt0cmFpdHM6dC50cmFpdHN9fSwuLi4ic3RyaW5nIj09dHlwZW9mIHQuZ3JvdXBJZCYme2dyb3VwSWQ6dC5ncm91cElkLC4uLmModC5ncm91cFRyYWl0cykmJntncm91cFRyYWl0czp0Lmdyb3VwVHJhaXRzfX19fWZ1bmN0aW9uIGModCl7cmV0dXJuIm9iamVjdCI9PXR5cGVvZiB0JiZudWxsIT09dCYmIUFycmF5LmlzQXJyYXkodCl9ZnVuY3Rpb24gcCh0KXtyZXR1cm4idXNlcklkIj09PXQ/InRyYWl0cyI6Imdyb3VwVHJhaXRzIn1mdW5jdGlvbiBmKHQ9e30sZT17fSl7bGV0IG49T2JqZWN0LmtleXModCk7cmV0dXJuIG4ubGVuZ3RoPT09T2JqZWN0LmtleXMoZSkubGVuZ3RoJiZuLmV2ZXJ5KG49Pm4gaW4gZSYmdFtuXT09PWVbbl0pfXZhciB2LGgsZyx5PXQoKCk9Pnt2PSJfX3ZhX2F0dHJpYnV0aW9uIixoPXt9LGc9ITF9KTtlKCgpPT57aSgpLHkoKSxmdW5jdGlvbigpe3ZhciB0O2xldCBlPSIwLjEuMyIsaT10PT50LGw9ZG9jdW1lbnQsZD1sLmN1cnJlbnRTY3JpcHQ7aWYocigpKXJldHVybjtsZXQgcz1udWxsIT0odD1udWxsPT1kP3ZvaWQgMDpkLmRhdGFzZXQpP3Q6e30sYz13KHMsInZpZXciKSxwPXcocywiZXZlbnQiKSxmPXcocywic2Vzc2lvbiIpLHY9dyhzLCJpZGVudGlmeSIpLGg9dyhzLCJncm91cCIpLGc9bnVsbCx5PW51bGwsXz0hMDtmdW5jdGlvbiB3KHQsZSl7cmV0dXJuIHRbYCR7ZX1FbmRwb2ludGBdfHwoImVuZHBvaW50ImluIHQ/YCR7dC5lbmRwb2ludH0vJHtlfWA6YCR7bnVsbCE9ZCYmZC5zcmMuaW5jbHVkZXMoIi92YS8iKT8iL3ZhIjoiL192ZXJjZWwvaW5zaWdodHMifS8ke2V9YCl9YXN5bmMgZnVuY3Rpb24gSSh0KXtpZih0JiYhQXJyYXkuaXNBcnJheSh0KSlyZXR1cm57cDp0fTtsZXQgZT1sLnF1ZXJ5U2VsZWN0b3JBbGwoIltkYXRhLWZsYWctdmFsdWVzXSIpO2lmKCFkfHwhZS5sZW5ndGgpcmV0dXJuO2xldCBuPW5ldyBVUkwoZC5zcmMpLHI9bi5wYXRobmFtZS5zcGxpdCgiLyIpLGk9ci5wb3AoKTtyZXR1cm4gaSYmci5wdXNoKCJmbGFncyIsaSksbi5wYXRobmFtZT1yLmpvaW4oIi8iKSxpbXBvcnQobi5ocmVmKS50aGVuKG49Pm4uZ2F0aGVyKGUsdCkpfWFzeW5jIGZ1bmN0aW9uIG0odCxlKXt0cnl7YXdhaXQgZmV0Y2godCx7bWV0aG9kOiJQT1NUIixrZWVwYWxpdmU6ITAsaGVhZGVyczp7IkNvbnRlbnQtVHlwZSI6ImFwcGxpY2F0aW9uL2pzb24ifSxib2R5OkpTT04uc3RyaW5naWZ5KGUpfSl9Y2F0Y2gobil7fX1hc3luYyBmdW5jdGlvbiBrKHt0eXBlOnQsZGF0YTpyLG9wdGlvbnM6YX0pe3ZhciBvO2xldCBkPW4oeSksZj1udWxsPT1hP3ZvaWQgMDphLl9fY2RwLHY9bC5yZWZlcnJlcixoPWkoe3R5cGU6dCx1cmw6ZCxwYXlsb2FkOnIsLi4udm9pZCAwIT09ZiYme19fY2RwOmZ9fSk7aWYoITE9PT1ofHxudWxsPT09aClyZXR1cm47aCYmKGQ9aC51cmwscj1udWxsIT0obz1oLnBheWxvYWQpP286cixmPWguX19jZHApO2xldCBfPXYuaW5jbHVkZXMobG9jYXRpb24uaG9zdCksdz17bzpkLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9LC4uLm51bGwhPWEmJmEud2l0aFJlZmVycmVyJiYhXz97cjp2fTp7fSwuLi51KCksLi4uImV2ZW50Ij09PXQmJnImJntlbjpyLm5hbWUsZWQ6ci5kYXRhfSxmOmF3YWl0IEkobnVsbD09YT92b2lkIDA6YS5mbGFncykuY2F0Y2goKCk9Pnt9KSwuLi52b2lkIDAhPT1mJiZ7X19jZHA6Zn19O3JldHVybiBtKCJwYWdldmlldyI9PT10P2M6cCx3KX1hc3luYyBmdW5jdGlvbiBiKHQ9e30pe3JldHVybiBrKHt0eXBlOiJwYWdldmlldyIsb3B0aW9uczp7d2l0aFJlZmVycmVyOnQud2l0aFJlZmVycmVyLF9fY2RwOnQuX19jZHB9fSl9YXN5bmMgZnVuY3Rpb24gUyh0LGUsbil7cmV0dXJuIGsoe3R5cGU6ImV2ZW50IixkYXRhOntuYW1lOnQsZGF0YTplfSxvcHRpb25zOnt3aXRoUmVmZXJyZXI6ITAsZmxhZ3M6bnVsbD09bj92b2lkIDA6bi5mbGFncyxfX2NkcDpudWxsPT1uP3ZvaWQgMDpuLl9fY2RwfX0pfWFzeW5jIGZ1bmN0aW9uIFIodCxyLG8sbCxkKXt2YXIgYyxwO2xldCBmPXt0eXBlOiJldmVudCIsdXJsOm4oeSkscGF5bG9hZDp7bmFtZTp0LGRhdGE6ey4uLmwsW3JdOm99fSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19LF89aShmKTtpZighMT09PV98fG51bGw9PT1fKXJldHVybjtsZXQgdz1ffHxmO2Q9dy5fX2NkcDtsZXR7W3JdOkksLi4ua309bnVsbCE9KHA9bnVsbD09KGM9dy5wYXlsb2FkKT92b2lkIDA6Yy5kYXRhKT9wOnt9O2lmKCJzdHJpbmciIT10eXBlb2YgSXx8IUl8fCFhKHIsSSxrKSYmdm9pZCAwPT09ZClyZXR1cm47bGV0IGI9ey4uLntvOncudXJsLHN2OmUsc2RrbjpzLnNka24sc2RrdjpzLnNka3YsLi4uZyYme2RwOmd9fSwuLi51KCksZW46dCwuLi5PYmplY3Qua2V5cyhrKS5sZW5ndGgmJntlZDprfSwuLi52b2lkIDAhPT1kJiZ7X19jZHA6ZH19O3JldHVybiBtKCJpZGVudGlmeSI9PT10P3Y6aCxiKX1hc3luYyBmdW5jdGlvbiBPKCl7YXdhaXQgZmV0Y2goZix7bWV0aG9kOiJHRVQiLGtlZXBhbGl2ZTohMH0pLmNhdGNoKCgpPT57fSl9ZnVuY3Rpb24gaih0KXtyZXR1cm4gdC5wYXRobmFtZT09PW5ldyBVUkwoQSkucGF0aG5hbWV9ZnVuY3Rpb24gVCh0KXtsZXQgZT10PyJzdHJpbmciPT10eXBlb2YgdD9uZXcgVVJMKHQsbG9jYXRpb24ub3JpZ2luKTpuZXcgVVJMKHQuaHJlZik6bnVsbDshZXx8aihlKXx8ZS5oYXNoJiZqKGUpfHxiKCl9bGV0IEE9bigpLEw9KCk9Pnt2YXIgdDt3aW5kb3cudmE9ZnVuY3Rpb24odCxlKXsiYmVmb3JlU2VuZCI9PT10P2k9ZToiZXZlbnQiPT09dD9lJiZTKGUubmFtZSxlLmRhdGEsey4uLmUub3B0aW9ucyxfX2NkcDplLl9fY2RwfSk6InBhZ2V2aWV3Ij09PXQ/ZSYmKGUucm91dGUmJihnPWUucm91dGUpLGUucGF0aCYmKHk9ZS5wYXRoKSxiKHt3aXRoUmVmZXJyZXI6XyxfX2NkcDplLl9fY2RwfSksXz0hMSk6ImlkZW50aWZ5Ij09PXQ/bnVsbCE9ZSYmZS51c2VySWQmJlIoImlkZW50aWZ5IiwidXNlcklkIixlLnVzZXJJZCxlLnRyYWl0cyxlLl9fY2RwKToiZ3JvdXAiPT09dD9udWxsIT1lJiZlLmdyb3VwSWQmJlIoImdyb3VwIiwiZ3JvdXBJZCIsZS5ncm91cElkLGUudHJhaXRzLGUuX19jZHApOiJyZXNldCIhPT10fHxvKCksImVuYWJsZUNvb2tpZSI9PT10JiZPKCl9LG51bGw9PSh0PXdpbmRvdy52YXEpfHx0LmZvckVhY2goKFt0LGVdKT0+e3dpbmRvdy52YSh0LGUpfSl9OygoKT0+e2lmKHdpbmRvdy52YWl8fCh3aW5kb3cudmFpPSEwLEwoKSxzLmRpc2FibGVBdXRvVHJhY2spKXJldHVybjtiKHt3aXRoUmVmZXJyZXI6ITB9KTtsZXQgdD1oaXN0b3J5LnB1c2hTdGF0ZS5iaW5kKGhpc3RvcnkpO2hpc3RvcnkucHVzaFN0YXRlPWZ1bmN0aW9uKC4uLmUpe3QoLi4uZSk7dHJ5e1QoZVsyXSksQT1uKCl9Y2F0Y2gocil7fX0sd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoInBvcHN0YXRlIixmdW5jdGlvbigpe1QobigpKSxBPW4oKX0pfSkoKX0oKX0pKCl9KSgpOw=="></script>
+</body>
+</html>

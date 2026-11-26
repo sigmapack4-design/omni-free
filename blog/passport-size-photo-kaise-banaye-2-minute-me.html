@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="How to make a passport size photo — create a perfectly sized passport photo (35×45mm, 2×2 inch) at home from your mobile in 2 minutes. Free online tool, no app needed. Complete step-by-step guide in English." />
+    <meta name="keywords" content="how to make passport size photo, passport photo maker, passport size photo online, passport photo size, CNIC photo size, visa photo size" />
+    <meta property="og:title" content="How to Make a Passport Size Photo – In 2 Minutes | Omni Free" />
+    <meta property="og:description" content="Make a perfectly sized passport photo at home from your mobile — free tool + complete step-by-step guide." />
+    <meta property="og:type" content="article" />
+    <link rel="icon" href="data:," />
+    <title>How to Make a Passport Size Photo – In 2 Minutes | Omni Free</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Make a Passport Size Photo – In 2 Minutes",
+      "description": "How to make a correctly sized passport photo at home from a mobile or computer.",
+      "step": [
+        {"@type": "HowToStep", "name": "Upload your photo", "text": "Upload a clear photo taken in front of a light background."},
+        {"@type": "HowToStep", "name": "Select the size", "text": "Choose the size for your document — 35×45mm, 2×2 inch, or another size."},
+        {"@type": "HowToStep", "name": "Adjust the photo", "text": "Zoom and drag to fit your face inside the guide."},
+        {"@type": "HowToStep", "name": "Download", "text": "Download a single photo or a print sheet (several copies on one page) and get it printed."}
+      ]
+    }
+    </script>
+    <style>
+      :root{
+        --bg:#f6f8fc; --surface:#ffffff; --surface-2:#eef2f9;
+        --ink:#0f172a; --ink-2:#3d4a63; --ink-3:#68779a;
+        --line:#dde5f0; --brand:#2563eb; --brand-dark:#1d4ed8; --brand-soft:#e3edff;
+        --navy:#0f172a; --ok:#15803d; --warn:#b45309;
+        --radius:14px; --shadow:0 10px 30px rgba(15,23,42,.08);
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#0b1120; --surface:#111a2e; --surface-2:#16223c;
+          --ink:#eef2fb; --ink-2:#b9c4da; --ink-3:#8494b3;
+          --line:#243252; --brand:#5b8cff; --brand-dark:#7aa5ff; --brand-soft:#1a2c52;
+          --navy:#0b1120; --ok:#4ade80; --warn:#fbbf24;
+          --shadow:0 10px 30px rgba(0,0,0,.35);
+        }
+      }
+      *{ box-sizing:border-box; }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0; background:var(--bg); color:var(--ink);
+        font-family:"Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+        line-height:1.65; font-size:17px;
+      }
+      a{ color:var(--brand); }
+      .wrap{ max-width:1060px; margin:0 auto; padding:0 18px; }
+
+      /* ---------- top bar ---------- */
+      .topbar{ background:var(--navy); color:#fff; }
+      .topbar .wrap{ display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:12px; padding-bottom:12px; }
+      .brandmark{ display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; letter-spacing:.2px; color:#fff; text-decoration:none; }
+      .brandmark .dot{ width:30px; height:30px; border-radius:8px; background:var(--brand); display:grid; place-items:center; flex:none; }
+      .brandmark .dot svg{ width:18px; height:18px; }
+      .topbar nav{ display:flex; gap:18px; font-size:14.5px; }
+      .topbar nav a{ color:#c7d3ea; text-decoration:none; }
+      .topbar nav a:hover{ color:#fff; }
+      @media (max-width:560px){ .topbar nav a:not(:last-child){ display:none; } }
+
+      /* ---------- hero ---------- */
+      .hero{ padding:40px 0 8px; }
+      .crumbs{ font-size:13.5px; color:var(--ink-3); margin-bottom:14px; }
+      .crumbs a{ color:var(--ink-3); text-decoration:none; }
+      h1{ font-size:clamp(30px, 5.4vw, 46px); line-height:1.16; margin:0 0 14px; font-weight:800; letter-spacing:-.5px; }
+      .lede{ font-size:19px; color:var(--ink-2); margin:0 0 18px; max-width:760px; }
+      .meta{ display:flex; flex-wrap:wrap; gap:8px 20px; font-size:14px; color:var(--ink-3); margin-bottom:26px; }
+      .meta span{ display:inline-flex; align-items:center; gap:6px; }
+      .meta svg{ width:15px; height:15px; flex:none; }
+
+      /* ---------- tool ---------- */
+      .tool{
+        background:var(--surface); border:1px solid var(--line); border-radius:20px;
+        box-shadow:var(--shadow); padding:22px; margin-bottom:14px;
+      }
+      .tool-head{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:6px; }
+      .tool-head h2{ margin:0; font-size:23px; font-weight:800; letter-spacing:-.3px; }
+      .tool-head .free{ font-size:13px; font-weight:700; color:var(--ok); background:color-mix(in srgb, var(--ok) 12%, transparent); padding:4px 10px; border-radius:999px; }
+      .tool p.sub{ margin:4px 0 18px; color:var(--ink-2); font-size:15.5px; }
+
+      .tool-grid{ display:grid; grid-template-columns: 400px 1fr; gap:26px; align-items:start; }
+      @media (max-width:860px){ .tool-grid{ grid-template-columns:1fr; } }
+
+      .stage-col{ display:flex; flex-direction:column; align-items:center; gap:14px; }
+      .stage{
+        position:relative; width:min(100%, 400px); aspect-ratio: 35 / 45;
+        background:
+          linear-gradient(45deg, var(--surface-2) 25%, transparent 25%) 0 0/22px 22px,
+          linear-gradient(-45deg, var(--surface-2) 25%, transparent 25%) 0 0/22px 22px,
+          var(--surface);
+        border:1.5px dashed var(--line); border-radius:10px; overflow:hidden;
+        touch-action:none; user-select:none;
+      }
+      .stage.has-img{ border-style:solid; cursor:grab; }
+      .stage.has-img:active{ cursor:grabbing; }
+      .stage canvas{ position:absolute; inset:0; width:100%; height:100%; display:block; }
+      .stage .empty{
+        position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+        gap:10px; text-align:center; padding:20px; color:var(--ink-3); font-size:15px;
+      }
+      .stage .empty svg{ width:52px; height:52px; opacity:.55; }
+      .guide{ position:absolute; inset:0; pointer-events:none; display:none; }
+      .stage.has-img .guide{ display:block; }
+      .guide .oval{
+        position:absolute; left:50%; top:7%; width:56%; aspect-ratio: 3/3.9; transform:translateX(-50%);
+        border:2px dashed rgba(37,99,235,.75); border-radius:50%;
+      }
+      .guide .chin{
+        position:absolute; left:12%; right:12%; top:64%; border-top:2px dashed rgba(37,99,235,.55);
+      }
+      .guide .shoulders{
+        position:absolute; left:6%; right:6%; bottom:9%; border-top:2px dashed rgba(37,99,235,.55);
+      }
+      .stage-size{ font-size:13.5px; color:var(--ink-3); text-align:center; }
+
+      .controls{ display:flex; flex-direction:column; gap:16px; min-width:0; }
+      .ctl-label{ font-size:13px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-3); margin-bottom:8px; }
+      .sizes{ display:grid; grid-template-columns:repeat(2, 1fr); gap:9px; }
+      @media (max-width:420px){ .sizes{ grid-template-columns:1fr; } }
+      .size-btn{
+        text-align:left; border:1.5px solid var(--line); background:var(--surface); color:var(--ink);
+        border-radius:12px; padding:11px 13px; cursor:pointer; font:inherit; font-size:15px; line-height:1.35;
+      }
+      .size-btn b{ display:block; font-size:16px; }
+      .size-btn span{ color:var(--ink-3); font-size:13px; }
+      .size-btn[aria-pressed="true"]{ border-color:var(--brand); background:var(--brand-soft); }
+      .size-btn:focus-visible, button:focus-visible, input:focus-visible{ outline:3px solid color-mix(in srgb, var(--brand) 45%, transparent); outline-offset:2px; }
+
+      .row{ display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+      .row .grow{ flex:1; min-width:150px; }
+      input[type="range"]{ width:100%; accent-color:var(--brand); }
+      .swatches{ display:flex; gap:9px; }
+      .swatch{ width:34px; height:34px; border-radius:9px; border:2px solid var(--line); cursor:pointer; padding:0; }
+      .swatch[aria-pressed="true"]{ border-color:var(--brand); box-shadow:0 0 0 3px color-mix(in srgb, var(--brand) 30%, transparent); }
+
+      .btn{
+        display:inline-flex; align-items:center; justify-content:center; gap:9px;
+        font:inherit; font-weight:700; font-size:16px; border-radius:12px; padding:13px 20px;
+        border:1.5px solid transparent; cursor:pointer; text-decoration:none; transition:background .15s, transform .1s;
+      }
+      .btn:active{ transform:translateY(1px); }
+      .btn svg{ width:19px; height:19px; flex:none; }
+      .btn-primary{ background:var(--brand); color:#fff; }
+      .btn-primary:hover{ background:var(--brand-dark); }
+      .btn-ghost{ background:var(--surface); color:var(--ink); border-color:var(--line); }
+      .btn-ghost:hover{ border-color:var(--brand); color:var(--brand); }
+      .btn[disabled]{ opacity:.45; cursor:not-allowed; }
+      .btn-block{ width:100%; }
+      .hint{ font-size:13.5px; color:var(--ink-3); margin:0; }
+      .status{ font-size:14px; color:var(--ok); font-weight:600; min-height:20px; margin:0; }
+      .privacy-note{ display:flex; gap:9px; font-size:13.5px; color:var(--ink-3); background:var(--surface-2); border-radius:10px; padding:10px 12px; }
+      .privacy-note svg{ width:17px; height:17px; flex:none; margin-top:2px; }
+
+      .quick-steps{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:18px 0 8px; }
+      @media (max-width:760px){ .quick-steps{ grid-template-columns:repeat(2,1fr); } }
+      @media (max-width:420px){ .quick-steps{ grid-template-columns:1fr; } }
+      .qstep{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px 15px; }
+      .qstep .n{ width:26px; height:26px; border-radius:50%; background:var(--brand); color:#fff; display:grid; place-items:center; font-size:14px; font-weight:800; margin-bottom:8px; }
+      .qstep b{ display:block; font-size:15.5px; margin-bottom:2px; }
+      .qstep p{ margin:0; font-size:14px; color:var(--ink-2); }
+
+      /* ---------- article ---------- */
+      article{ padding:26px 0 10px; max-width:820px; }
+      article h2{ font-size:27px; font-weight:800; letter-spacing:-.3px; margin:38px 0 12px; line-height:1.25; }
+      article h2:first-child{ margin-top:6px; }
+      article h3{ font-size:20px; margin:26px 0 8px; }
+      article p{ margin:0 0 14px; color:var(--ink-2); }
+      article p b, article li b{ color:var(--ink); }
+      article ul, article ol{ margin:0 0 16px; padding-left:24px; color:var(--ink-2); }
+      article li{ margin-bottom:7px; }
+      .callout{
+        border:1px solid var(--line); border-left:5px solid var(--brand);
+        background:var(--surface); border-radius:10px; padding:14px 17px; margin:18px 0;
+      }
+      .callout p{ margin:0; }
+      .callout.warn{ border-left-color:var(--warn); }
+
+      .table-scroll{ overflow-x:auto; margin:16px 0 22px; border:1px solid var(--line); border-radius:12px; }
+      table{ border-collapse:collapse; width:100%; min-width:520px; background:var(--surface); font-size:15.5px; }
+      @media (max-width:560px){
+        table{ min-width:0; font-size:13px; }
+        th, td{ padding:8px 6px; }
+        td.num{ white-space:normal; }
+      }
+      th, td{ text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); }
+      th{ background:var(--surface-2); font-size:13px; letter-spacing:.05em; text-transform:uppercase; color:var(--ink-3); }
+      tr:last-child td{ border-bottom:none; }
+      td.num{ font-variant-numeric:tabular-nums; white-space:nowrap; }
+
+      details.faq{ background:var(--surface); border:1px solid var(--line); border-radius:12px; margin-bottom:10px; }
+      details.faq summary{ cursor:pointer; font-weight:700; padding:15px 18px; font-size:16.5px; list-style:none; display:flex; justify-content:space-between; gap:12px; align-items:center; }
+      details.faq summary::-webkit-details-marker{ display:none; }
+      details.faq summary::after{ content:"+"; font-size:22px; color:var(--brand); font-weight:400; flex:none; }
+      details.faq[open ] summary::after{ content:"–"; }
+      details.faq .a{ padding:0 18px 16px; color:var(--ink-2); }
+      details.faq .a p{ margin:0; }
+
+      .share-box{
+        margin:34px 0 8px; background:var(--navy); color:#e8eefb; border-radius:16px; padding:24px;
+      }
+      .share-box h3{ margin:0 0 6px; color:#fff; font-size:20px; }
+      .share-box p{ margin:0 0 16px; color:#b9c6de; font-size:15px; }
+      .share-row{ display:flex; gap:11px; flex-wrap:wrap; }
+      .share-btn{
+        display:inline-flex; align-items:center; gap:9px; font-weight:700; font-size:15.5px;
+        padding:12px 18px; border-radius:11px; text-decoration:none; color:#fff;
+      }
+      .share-btn svg{ width:19px; height:19px; }
+      .share-wa{ background:#1faa55; }
+      .share-wa:hover{ background:#178f47; }
+      .share-fb{ background:#1877f2; }
+      .share-fb:hover{ background:#0f66d6; }
+
+      .more-tools{ padding:8px 0 40px; }
+      .more-tools h2{ font-size:23px; margin:26px 0 14px; }
+      .tool-links{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+      @media (max-width:760px){ .tool-links{ grid-template-columns:1fr; } }
+      .tool-link{
+        display:block; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+        padding:16px 18px; text-decoration:none; color:var(--ink);
+      }
+      .tool-link:hover{ border-color:var(--brand); }
+      .tool-link b{ display:block; font-size:16.5px; margin-bottom:3px; }
+      .tool-link span{ font-size:14px; color:var(--ink-2); }
+      .tool-link .go{ color:var(--brand); font-weight:700; font-size:14px; margin-top:8px; display:inline-block; }
+
+      footer{ border-top:1px solid var(--line); padding:22px 0 34px; color:var(--ink-3); font-size:14px; }
+      footer .wrap{ display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+      footer a{ color:var(--ink-3); }
+    </style>
+  </head>
+  <body>
+
+    <header class="topbar">
+      <div class="wrap">
+        <a class="brandmark" href="https://sigmapack4-design.github.io/omni-free/" target="_blank" rel="noopener">
+          <span class="dot" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+          </span>
+          Omni&nbsp;Free
+        </a>
+        <nav>
+          <a href="https://sigmapack4-design.github.io/omni-free/" target="_blank" rel="noopener">PDF Tools</a>
+          <a href="https://sigmapack4-design.github.io/omni-free/image-tools.html" target="_blank" rel="noopener">Image Tools</a>
+          <a href="https://sigmapack4-design.github.io/omni-free/blog.html" target="_blank" rel="noopener">Blog</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+
+      <!-- ================= HERO ================= -->
+      <section class="hero">
+        <div class="crumbs"><a href="https://sigmapack4-design.github.io/omni-free/" target="_blank" rel="noopener">Omni Free</a> &nbsp;›&nbsp; <a href="https://sigmapack4-design.github.io/omni-free/blog.html" target="_blank" rel="noopener">Blog</a> &nbsp;›&nbsp; Passport Photo Guide</div>
+        <h1>How to Make a Passport Size Photo – In 2 Minutes</h1>
+        <p class="lede">No need to visit a studio. Turn one clear photo from your mobile into a perfectly sized passport photo at home — the free tool below crops your photo to the exact size and gives you a print-ready file.</p>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Reading time: 5 minutes</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Tool is completely free, no sign-up needed</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Your photo stays in your browser — it is never uploaded anywhere</span>
+        </div>
+      </section>
+
+      <!-- ================= TOOL ================= -->
+      <section class="tool" id="tool" aria-label="Passport Photo Maker Tool">
+        <div class="tool-head">
+          <h2>Passport Photo Maker</h2>
+          <span class="free">100% FREE</span>
+        </div>
+        <p class="sub">Upload your photo, choose a size, fit your face inside the guide and download. That's it.</p>
+
+        <div class="tool-grid">
+          <div class="stage-col">
+            <div class="stage" id="stage">
+              <canvas id="cv" width="413" height="531"></canvas>
+              <div class="empty" id="emptyState">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.4-4.4a1 1 0 0 0-1.4 0L6 20"/></svg>
+                <span>Your photo will appear here.<br />Select your photo using the “Upload Photo” button.</span>
+              </div>
+              <div class="guide" aria-hidden="true">
+                <div class="oval"></div>
+                <div class="chin"></div>
+                <div class="shoulders"></div>
+              </div>
+            </div>
+            <p class="stage-size" id="stageSize">Size: 35 × 45 mm · 413 × 531 px @ 300 DPI</p>
+          </div>
+
+          <div class="controls">
+            <div>
+              <input type="file" id="fileInput" accept="image/*" hidden />
+              <button class="btn btn-primary btn-block" id="uploadBtn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0 4 4m-4-4L8 8"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+                Upload Photo
+              </button>
+            </div>
+
+            <div>
+              <div class="ctl-label">1 · Select Size</div>
+              <div class="sizes" id="sizes">
+                <button type="button" class="size-btn" data-size="3545" aria-pressed="true"><b>35 × 45 mm</b><span>Most common — visas, forms, most purposes</span></button>
+                <button type="button" class="size-btn" data-size="5151" aria-pressed="false"><b>2 × 2 inch (51 × 51 mm)</b><span>Pakistani passport, CNIC, US visa</span></button>
+                <button type="button" class="size-btn" data-size="3348" aria-pressed="false"><b>33 × 48 mm</b><span>China visa photo</span></button>
+                <button type="button" class="size-btn" data-size="3040" aria-pressed="false"><b>30 × 40 mm</b><span>Some ID cards and forms</span></button>
+              </div>
+            </div>
+
+            <div>
+              <div class="ctl-label">2 · Adjust Zoom</div>
+              <div class="row">
+                <span aria-hidden="true" style="font-size:13px;color:var(--ink-3)">−</span>
+                <input type="range" id="zoom" min="1" max="3" step="0.01" value="1" class="grow" aria-label="Zoom" />
+                <span aria-hidden="true" style="font-size:15px;color:var(--ink-3)">+</span>
+              </div>
+              <p class="hint">You can also drag the photo with your finger or mouse to move it. Keep your face inside the blue oval, your chin on the first line, and your shoulders close to the bottom line.</p>
+            </div>
+
+            <div>
+              <div class="ctl-label">3 · Background Color</div>
+              <div class="row">
+                <div class="swatches" id="swatches">
+                  <button type="button" class="swatch" data-bg="#ffffff" style="background:#ffffff" aria-label="White background" aria-pressed="true"></button>
+                  <button type="button" class="swatch" data-bg="#e8eef7" style="background:#e8eef7" aria-label="Light blue background" aria-pressed="false"></button>
+                  <button type="button" class="swatch" data-bg="#dfe3e8" style="background:#dfe3e8" aria-label="Light grey background" aria-pressed="false"></button>
+                </div>
+                <span class="hint grow">This only fills the empty part of the frame — keep the actual photo's background light and plain.</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="ctl-label">4 · Download</div>
+              <div class="row">
+                <button class="btn btn-primary grow" id="dlSingle" type="button" disabled>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2"/></svg>
+                  Single Photo
+                </button>
+                <button class="btn btn-ghost grow" id="dlSheet" type="button" disabled>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg>
+                  Photo Sheet (4×6)
+                </button>
+              </div>
+              <p class="status" id="status" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="privacy-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              <span>Your photo is processed inside this page only — it is never uploaded to or saved on any server. The photo disappears as soon as you close the page.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="quick-steps" aria-label="Quick steps">
+        <div class="qstep"><div class="n">1</div><b>Take a photo</b><p>Stand in front of a light-coloured wall, in daylight, with the camera at eye level.</p></div>
+        <div class="qstep"><div class="n">2</div><b>Upload it</b><p>Select your photo in the tool above — no app to install.</p></div>
+        <div class="qstep"><div class="n">3</div><b>Fit the size</b><p>Choose your document's size, then set your face in the guide using zoom and drag.</p></div>
+        <div class="qstep"><div class="n">4</div><b>Get it printed</b><p>Download the print sheet and get it printed on 4×6 paper at any photo studio.</p></div>
+      </div>
+
+      <!-- ================= ARTICLE ================= -->
+      <article>
+        <h2>Why Do You Need a Passport Photo?</h2>
+        <p>Whether you're applying for a passport, a CNIC, or a visa, or attaching a photo to any government or private form — a <b>passport size photo</b> is asked for everywhere. And the most common problem is this: the form gets rejected because the photo's size or background is wrong, and then it's another trip back to the studio.</p>
+        <p>The good news is that this can now be done at home. If you have a clear selfie or a photo taken by someone else, you can use the free tool on this page to make a <b>perfectly sized passport photo in 2 minutes</b> — no app to download and no money to spend.</p>
+
+        <h2>Standard Passport Photo Sizes</h2>
+        <p>Every document can have a different size, so always check your form's requirement before applying. The commonly used sizes are:</p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th>Document / Use</th><th>Size (mm)</th><th>Size (inch)</th><th>Pixels @300 DPI</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Most visas and general forms</td><td class="num">35 × 45</td><td class="num">1.38 × 1.77</td><td class="num">413 × 531</td></tr>
+              <tr><td>Pakistani passport, CNIC, US visa</td><td class="num">51 × 51</td><td class="num">2 × 2</td><td class="num">600 × 600</td></tr>
+              <tr><td>China visa</td><td class="num">33 × 48</td><td class="num">1.30 × 1.89</td><td class="num">390 × 567</td></tr>
+              <tr><td>Some ID cards and local forms</td><td class="num">30 × 40</td><td class="num">1.18 × 1.57</td><td class="num">354 × 472</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout">
+          <p><b>Remember:</b> All four of these sizes are already built into the tool above. Just select the size for your document — the tool sets the pixels and DPI (300) itself, which is standard print quality.</p>
+        </div>
+
+        <h2>Step by Step: How to Make the Photo</h2>
+        <h3>Step 1 — Take or Choose the Right Photo</h3>
+        <p>This is the most important step. The tool will fix the size, but the photo quality is in your hands:</p>
+        <ul>
+          <li><b>Background:</b> Stand in front of a plain white or light-coloured wall. There should be nothing, no shadow, and no other person behind you.</li>
+          <li><b>Lighting:</b> Natural daylight is best. Avoid harsh light or shadow falling on one side of your face.</li>
+          <li><b>Position:</b> Hold the camera at eye level, look straight at the camera, and keep both shoulders visible.</li>
+          <li><b>Expression:</b> Keep a normal expression — no smile, mouth closed. If you wear glasses, make sure there is no flash reflection; it is better to take the photo without glasses if your form's requirements allow it.</li>
+          <li><b>Don't use an old photo:</b> Passports and visas usually require a photo taken within the last 6 months.</li>
+        </ul>
+        <h3>Step 2 — Upload It in the Tool</h3>
+        <p>Press the <b>"Upload Photo"</b> button in the tool at the top of this page and select your photo. The photo will appear straight in the frame. Don't worry — your photo stays inside your browser and never goes anywhere on the internet.</p>
+        <h3>Step 3 — Select the Size and Adjust</h3>
+        <p>Choose the size for your document (for example, 2×2 inch for a Pakistani passport). Then:</p>
+        <ul>
+          <li>Use the <b>zoom slider</b> to make the photo bigger or smaller.</li>
+          <li><b>Drag</b> the photo to position it so your face sits inside the blue <b>oval guide</b>, your chin is on the first dotted line, and your shoulders are near the bottom line.</li>
+          <li>Your face should be neither too big nor too small in the frame — this is exactly the framing that offices accept.</li>
+        </ul>
+        <h3>Step 4 — Download and Print</h3>
+        <p>There are two options:</p>
+        <ul>
+          <li><b>Single Photo:</b> If you only need one photo file, download this one — best for uploading to an online form.</li>
+          <li><b>Photo Sheet (4×6):</b> You get several copies ready on a single 4×6 inch sheet. Get it printed at any photo studio or print shop and cut along the lines — one print covers your whole need.</li>
+        </ul>
+        <div class="callout warn">
+          <p><b>Print tip:</b> When getting it printed, clearly tell the shop to print the photo at <b>"actual size" / 100% scale</b>, not "fit to page" — otherwise the size will change and the photo may be rejected.</p>
+        </div>
+
+        <h2>Common Mistakes That Get Photos Rejected</h2>
+        <ul>
+          <li><b>Colourful or dark background</b> — always keep the background light and plain.</li>
+          <li><b>A very old photo</b> in which the person's appearance has changed.</li>
+          <li><b>Selfie style:</b> an angle from above or below, or the camera too close — the face gets distorted. Ask someone else to take the photo, or put the phone on a tripod or stand and use the timer.</li>
+          <li><b>Printed at the wrong size</b> — make the file at the correct size with the tool and keep the print scale at 100%.</li>
+          <li><b>Phone filters or beauty mode</b> — always keep them off; filtered photos are often not accepted.</li>
+          <li><b>Caps, head coverings, or sunglasses</b> — except for religious or medical reasons, covering the head and wearing sunglasses are usually not allowed.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions (FAQ)</h2>
+
+        <details class="faq">
+          <summary>Is this tool really free?</summary>
+          <div class="a"><p>Yes, it's 100% free. No sign-up, no payment, no watermark. It's part of Omni Free's free online tools, where PDF, image, and other everyday tools are also completely free.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is my photo uploaded or saved anywhere?</summary>
+          <div class="a"><p>No. All the photo processing happens inside your own browser. The file never goes to any server, and nothing remains once you close the page.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Which size should I choose for a Pakistani passport and CNIC?</summary>
+          <div class="a"><p>The common size for a Pakistani passport and CNIC (NADRA) is <b>2 × 2 inch (51 × 51 mm)</b>. Select the second size button in the tool. Even so, check your form's latest requirement once before applying, because requirements can change over time.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How do I make the photo's background white?</summary>
+          <div class="a"><p>The easiest and safest way is to stand in front of a white or light wall when taking the photo — that's the background offices accept. Changing the background digitally often makes the photo look unnatural, and some offices reject it.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Can I make this photo on my mobile?</summary>
+          <div class="a"><p>Absolutely. This page and tool are made to be used on mobile. Just open the page in your mobile browser, upload your photo, and download it — no app installation needed.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How many copies come on the print sheet?</summary>
+          <div class="a"><p>It depends on the size — smaller sizes fit more copies. For 35×45mm, a 4×6 inch sheet usually fits 6 copies, with light cut-lines marked on them so cutting is easy.</p></div>
+        </details>
+
+        <h2>Summary</h2>
+        <p>Making a passport size photo is now neither difficult nor expensive. Take one clear photo, upload it in this page's tool, choose the right size, fit it to the guide, and download — a total of 2 minutes' work. If you need a print, use the print sheet option so all your copies come in a single 4×6 print.</p>
+        <p>Bookmark this page to use the tool again, and do pass this page on to anyone who needs it — it can save someone a trip to the studio and the money too.</p>
+
+        <div class="share-box">
+          <h3>This guide could help someone you know</h3>
+          <p>Friends, family, or anyone who needs a passport/CNIC photo — send them this page and their work gets done at home.</p>
+          <div class="share-row">
+            <a class="share-btn share-wa" id="shareWa" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.87-9.9 9.87Zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg>
+              Send on WhatsApp
+            </a>
+            <a class="share-btn share-fb" id="shareFb" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07Z"/></svg>
+              Share on Facebook
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ================= MORE TOOLS ================= -->
+      <section class="more-tools">
+        <h2>Other Free Tools from Omni Free</h2>
+        <div class="tool-links">
+          <a class="tool-link" href="https://sigmapack4-design.github.io/omni-free/image-tools.html" target="_blank" rel="noopener">
+            <b>Image Tools</b>
+            <span>20 free tools to resize, compress, and convert photos.</span>
+            <span class="go">Open tools →</span>
+          </a>
+          <a class="tool-link" href="https://sigmapack4-design.github.io/omni-free/" target="_blank" rel="noopener">
+            <b>PDF Tools</b>
+            <span>PDF merge, compress, split, and convert — 20 free tools.</span>
+            <span class="go">Open tools →</span>
+          </a>
+          <a class="tool-link" href="https://sigmapack4-design.github.io/omni-free/blog.html" target="_blank" rel="noopener">
+            <b>Omni Free Blog</b>
+            <span>Easy English guides and tips for every tool.</span>
+            <span class="go">Read the blog →</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© Omni Free — Free Online Tools. All tools run in your browser; your files are never uploaded anywhere.</span>
+        <span><a href="https://sigmapack4-design.github.io/omni-free/" target="_blank" rel="noopener">omni-free</a></span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        "use strict";
+
+        var DPI = 300;
+        var SIZES = {
+          "3545": { w: 35, h: 45, label: "35 × 45 mm" },
+          "5151": { w: 51, h: 51, pw: 600, ph: 600, label: "2 × 2 inch (51 × 51 mm)" },
+          "3348": { w: 33, h: 48, label: "33 × 48 mm" },
+          "3040": { w: 30, h: 40, label: "30 × 40 mm" }
+        };
+        function mmToPx(mm) { return Math.round(mm / 25.4 * DPI); }
+
+        var stage = document.getElementById("stage");
+        var cv = document.getElementById("cv");
+        var ctx = cv.getContext("2d");
+        var emptyState = document.getElementById("emptyState");
+        var stageSize = document.getElementById("stageSize");
+        var fileInput = document.getElementById("fileInput");
+        var uploadBtn = document.getElementById("uploadBtn");
+        var zoomEl = document.getElementById("zoom");
+        var dlSingle = document.getElementById("dlSingle");
+        var dlSheet = document.getElementById("dlSheet");
+        var statusEl = document.getElementById("status");
+
+        var img = null;          // HTMLImageElement
+        var curSize = "3545";
+        var bg = "#ffffff";
+        var userZoom = 1;
+        var offX = 0, offY = 0;  // pan offsets in canvas px
+
+        function outDims() {
+          var s = SIZES[curSize];
+          if (s.pw) return { w: s.pw, h: s.ph };
+          return { w: mmToPx(s.w), h: mmToPx(s.h) };
+        }
+
+        function baseScale() {
+          // scale so the image covers the whole frame
+          var d = outDims();
+          return Math.max(d.w / img.naturalWidth, d.h / img.naturalHeight);
+        }
+
+        function clampOffsets() {
+          if (!img) return;
+          var d = outDims();
+          var sc = baseScale() * userZoom;
+          var dw = img.naturalWidth * sc, dh = img.naturalHeight * sc;
+          var maxX = Math.max(0, (dw - d.w) / 2), maxY = Math.max(0, (dh - d.h) / 2);
+          offX = Math.min(maxX, Math.max(-maxX, offX));
+          offY = Math.min(maxY, Math.max(-maxY, offY));
+        }
+
+        function draw(targetCtx, W, H) {
+          targetCtx.fillStyle = bg;
+          targetCtx.fillRect(0, 0, W, H);
+          if (!img) return;
+          var sc = Math.max(W / img.naturalWidth, H / img.naturalHeight) * userZoom;
+          var dw = img.naturalWidth * sc, dh = img.naturalHeight * sc;
+          var ratio = W / outDims().w;
+          var x = (W - dw) / 2 + offX * ratio;
+          var y = (H - dh) / 2 + offY * ratio;
+          targetCtx.drawImage(img, x, y, dw, dh);
+        }
+
+        function render() {
+          var d = outDims();
+          cv.width = d.w; cv.height = d.h;
+          ctx.fillStyle = bg;
+          ctx.fillRect(0, 0, d.w, d.h);
+          if (img) draw(ctx, d.w, d.h);
+          stageSize.textContent = "Size: " + SIZES[curSize].label + " · " + d.w + " × " + d.h + " px @ 300 DPI";
+        }
+
+        function setSize(key) {
+          curSize = key;
+          var s = SIZES[key];
+          stage.style.aspectRatio = s.w + " / " + s.h;
+          var btns = document.querySelectorAll(".size-btn");
+          for (var i = 0; i < btns.length; i++) {
+            btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-size") === key ? "true" : "false");
+          }
+          clampOffsets();
+          render();
+        }
+
+        function setLoaded() {
+          stage.classList.add("has-img");
+          emptyState.style.display = "none";
+          dlSingle.disabled = false;
+          dlSheet.disabled = false;
+        }
+
+        uploadBtn.addEventListener("click", function () { fileInput.click(); });
+
+        fileInput.addEventListener("change", function () {
+          var f = fileInput.files && fileInput.files[0];
+          if (!f) return;
+          if (!/^image\//.test(f.type)) {
+            statusEl.textContent = "This file is not an image. Please select a JPG or PNG photo.";
+            return;
+          }
+          var url = URL.createObjectURL(f);
+          var im = new Image();
+          im.onload = function () {
+            img = im;
+            userZoom = 1; zoomEl.value = "1";
+            offX = 0; offY = 0;
+            setLoaded();
+            clampOffsets();
+            render();
+            statusEl.textContent = "Photo loaded. Now fit your face in the guide using zoom and drag.";
+          };
+          im.onerror = function () {
+            URL.revokeObjectURL(url);
+            statusEl.textContent = "The photo could not be loaded. Please try another photo.";
+          };
+          im.src = url;
+        });
+
+        document.getElementById("sizes").addEventListener("click", function (e) {
+          var b = e.target.closest(".size-btn");
+          if (b) setSize(b.getAttribute("data-size"));
+        });
+
+        document.getElementById("swatches").addEventListener("click", function (e) {
+          var b = e.target.closest(".swatch");
+          if (!b) return;
+          bg = b.getAttribute("data-bg");
+          var all = document.querySelectorAll(".swatch");
+          for (var i = 0; i < all.length; i++) all[i].setAttribute("aria-pressed", all[i] === b ? "true" : "false");
+          render();
+        });
+
+        zoomEl.addEventListener("input", function () {
+          userZoom = parseFloat(zoomEl.value) || 1;
+          clampOffsets();
+          render();
+        });
+
+        /* ---- drag to pan (mouse + touch via pointer events) ---- */
+        var dragging = false, lastX = 0, lastY = 0;
+        stage.addEventListener("pointerdown", function (e) {
+          if (!img) return;
+          dragging = true; lastX = e.clientX; lastY = e.clientY;
+          stage.setPointerCapture(e.pointerId);
+        });
+        stage.addEventListener("pointermove", function (e) {
+          if (!dragging || !img) return;
+          var rect = stage.getBoundingClientRect();
+          var d = outDims();
+          var kx = d.w / rect.width, ky = d.h / rect.height;
+          offX += (e.clientX - lastX) * kx;
+          offY += (e.clientY - lastY) * ky;
+          lastX = e.clientX; lastY = e.clientY;
+          clampOffsets();
+          render();
+        });
+        function endDrag() { dragging = false; }
+        stage.addEventListener("pointerup", endDrag);
+        stage.addEventListener("pointercancel", endDrag);
+
+        /* ---- downloads ---- */
+        function saveCanvas(c, name) {
+          var a = document.createElement("a");
+          a.download = name;
+          a.href = c.toDataURL("image/jpeg", 0.95);
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+        }
+
+        dlSingle.addEventListener("click", function () {
+          if (!img) return;
+          var d = outDims();
+          var c = document.createElement("canvas");
+          c.width = d.w; c.height = d.h;
+          draw(c.getContext("2d"), d.w, d.h);
+          saveCanvas(c, "passport-photo-" + SIZES[curSize].w + "x" + SIZES[curSize].h + "mm.jpg");
+          statusEl.textContent = "Single photo downloaded — " + d.w + " × " + d.h + " px, 300 DPI.";
+        });
+
+        dlSheet.addEventListener("click", function () {
+          if (!img) return;
+          // 4 x 6 inch sheet @300dpi, portrait
+          var SW = mmToPx(101.6), SH = mmToPx(152.4);
+          var d = outDims();
+          var gap = mmToPx(3), margin = mmToPx(4);
+          var cols = Math.max(1, Math.floor((SW - margin * 2 + gap) / (d.w + gap)));
+          var rows = Math.max(1, Math.floor((SH - margin * 2 + gap) / (d.h + gap)));
+          var gridW = cols * d.w + (cols - 1) * gap;
+          var gridH = rows * d.h + (rows - 1) * gap;
+          var startX = (SW - gridW) / 2, startY = (SH - gridH) / 2;
+
+          // render one photo tile at full res
+          var tile = document.createElement("canvas");
+          tile.width = d.w; tile.height = d.h;
+          draw(tile.getContext("2d"), d.w, d.h);
+
+          var c = document.createElement("canvas");
+          c.width = SW; c.height = SH;
+          var g = c.getContext("2d");
+          g.fillStyle = "#ffffff";
+          g.fillRect(0, 0, SW, SH);
+          g.strokeStyle = "#c9c9c9";
+          g.lineWidth = 2;
+          var count = 0;
+          for (var r = 0; r < rows; r++) {
+            for (var col = 0; col < cols; col++) {
+              var x = startX + col * (d.w + gap);
+              var y = startY + r * (d.h + gap);
+              g.drawImage(tile, x, y);
+              g.strokeRect(x + 1, y + 1, d.w - 2, d.h - 2);
+              count++;
+            }
+          }
+          saveCanvas(c, "passport-photo-print-sheet-4x6.jpg");
+          statusEl.textContent = "Print sheet downloaded — " + count + " copies on one 4×6 sheet. Keep the print scale at 100% / Actual Size.";
+        });
+
+        /* ---- share links (page URL filled in at runtime so they always point at this page) ---- */
+        var pageUrl = window.location.href;
+        var shareText = "Make a passport size photo at home in 2 minutes — free online tool + complete guide: ";
+        document.getElementById("shareWa").href =
+          "https://wa.me/?text=" + encodeURIComponent(shareText + pageUrl);
+        document.getElementById("shareFb").href =
+          "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(pageUrl);
+
+        render();
+      })();
+    </script>
+    <script defer src="assets/vercel-insights.js"></script>
+  </body>
+</html>
