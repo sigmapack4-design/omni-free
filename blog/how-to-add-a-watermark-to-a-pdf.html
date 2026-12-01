@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>How to Add a Watermark to a PDF | Omni Free Blog</title>
+<meta name="description" content="Learn how to add a watermark to a PDF for free: step-by-step with Omni Free's online PDF tools, Adobe Acrobat and free desktop apps, plus opacity, position and tiling tips, watermark removal, and an FAQ." />
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/blog/how-to-add-a-watermark-to-a-pdf.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Omni Free" />
+<meta property="og:title" content="How to Add a Watermark to a PDF | Omni Free Blog" />
+<meta property="og:description" content="Step-by-step guide to watermarking a PDF online for free, in Adobe Acrobat and in free desktop tools — with opacity, position and tiling tips and a short FAQ." />
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/blog/how-to-add-a-watermark-to-a-pdf.html" />
+<meta property="article:published_time" content="2026-12-01" />
+<meta property="article:author" content="Yawar Rawi" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="How to Add a Watermark to a PDF | Omni Free Blog" />
+<meta name="twitter:description" content="Step-by-step guide to watermarking a PDF online for free, in Adobe Acrobat and in free desktop tools — with opacity, position and tiling tips." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Add a Watermark to a PDF",
+  "description": "A practical step-by-step guide to adding text and image watermarks to a PDF online for free, in Adobe Acrobat and in free desktop tools, with tips on opacity, position and tiling, and how to remove a watermark you own.",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": { "@type": "Person", "name": "Yawar Rawi" },
+  "publisher": { "@type": "Organization", "name": "Omni Free" },
+  "mainEntityOfPage": "https://sigmapack4-design.github.io/omni-free/blog/how-to-add-a-watermark-to-a-pdf.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is it free to add a watermark to a PDF?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Browser-based tools such as Omni Free's PDF tools let you stamp a PDF without installing anything, and free desktop software like LibreOffice can do it too. Acrobat's watermark tool is part of its paid plans." }
+    },
+    {
+      "@type": "Question",
+      "name": "Will a watermark stop people from copying my PDF?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Not completely. A watermark does not lock the file — it identifies the owner, deters casual reuse, and survives printing and screenshots. For real access control, add a password or permissions settings as well." }
+    },
+    {
+      "@type": "Question",
+      "name": "What opacity should a PDF watermark use?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Between 10% and 25% suits most documents: visible at a glance, with the text underneath still easy to read. Use 30–40% for a short, bold word like DRAFT, and less for a logo behind dense paragraphs." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I add a watermark to only some pages of a PDF?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Most tools, including Acrobat, offer a page-range option — stamp all pages, one page, or a range such as pages 2–5, which is handy for leaving a cover page clean." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I remove a watermark from a PDF someone sent me?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Only with documents you own or are authorised to edit. A watermark added as a separate layer can be removed in editors such as Acrobat; a flattened one cannot be lifted off cleanly. When in doubt, ask the sender for a clean copy." }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<script>document.documentElement.classList.add('js-anim');</script>
+<style>
+  :root{
+    --navy:#0F172A; --blue:#2563EB; --orange:#F97316;
+    --bg:#FFFFFF; --surface:#F8FAFC; --surface2:#EFF6FF;
+    --ink:#0F172A; --body:#334155; --muted:#64748B;
+    --line:#E2E8F0; --header-bg:rgba(255,255,255,.82);
+    --shadow:0 10px 30px rgba(15,23,42,.08);
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0B1120; --surface:#0F172A; --surface2:#16233F;
+      --ink:#F1F5F9; --body:#CBD5E1; --muted:#94A3B8;
+      --line:#1E293B; --header-bg:rgba(11,17,32,.82);
+      --shadow:0 10px 30px rgba(0,0,0,.4);
+      color-scheme:dark;
+    }
+  }
+  :root[data-theme="light"]{
+    --bg:#FFFFFF; --surface:#F8FAFC; --surface2:#EFF6FF;
+    --ink:#0F172A; --body:#334155; --muted:#64748B;
+    --line:#E2E8F0; --header-bg:rgba(255,255,255,.82);
+    --shadow:0 10px 30px rgba(15,23,42,.08);
+    color-scheme:light;
+  }
+  :root[data-theme="dark"]{
+    --bg:#0B1120; --surface:#0F172A; --surface2:#16233F;
+    --ink:#F1F5F9; --body:#CBD5E1; --muted:#94A3B8;
+    --line:#1E293B; --header-bg:rgba(11,17,32,.82);
+    --shadow:0 10px 30px rgba(0,0,0,.4);
+    color-scheme:dark;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--bg); color:var(--body);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    font-size:1.0625rem; line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{ font-family:'Plus Jakarta Sans','Inter',sans-serif; color:var(--ink); line-height:1.25; }
+  a{ color:var(--blue); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  button{ min-height:2.25rem; }
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky; top:0; z-index:50;
+    background:var(--header-bg);
+    -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    max-width:72rem; margin:0 auto; padding:.65rem 1.25rem;
+    display:flex; align-items:center; gap:1.25rem;
+  }
+  .brand{
+    font-family:'Plus Jakarta Sans',sans-serif; font-weight:800; font-size:1.3rem;
+    color:var(--ink); letter-spacing:-.02em; white-space:nowrap;
+  }
+  .brand span{ color:var(--orange); }
+  .brand:hover{ text-decoration:none; }
+  .main-nav{ display:flex; gap:1.4rem; margin-left:auto; }
+  .main-nav a{
+    color:var(--body); font-weight:500; font-size:.98rem;
+    padding:.45rem 0; display:inline-flex; align-items:center; min-height:2.25rem;
+  }
+  .main-nav a:hover{ color:var(--blue); text-decoration:none; }
+  .main-nav a.active{ color:var(--blue); }
+  .header-actions{ display:flex; align-items:center; gap:.5rem; margin-left:auto; }
+  .main-nav + .header-actions{ margin-left:0; }
+  .icon-btn{
+    width:2.5rem; height:2.5rem; border-radius:.65rem;
+    border:1px solid var(--line); background:var(--surface);
+    color:var(--ink); cursor:pointer;
+    display:inline-flex; align-items:center; justify-content:center;
+  }
+  .icon-btn:hover{ border-color:var(--blue); color:var(--blue); }
+  .icon-btn svg{ width:1.25rem; height:1.25rem; }
+  .icon-sun{ display:none; }
+  @media (prefers-color-scheme: dark){ .icon-sun{ display:block; } .icon-moon{ display:none; } }
+  :root[data-theme="light"] .icon-sun{ display:none; }
+  :root[data-theme="light"] .icon-moon{ display:block; }
+  :root[data-theme="dark"] .icon-sun{ display:block; }
+  :root[data-theme="dark"] .icon-moon{ display:none; }
+  #menuBtn{ display:none; }
+  .mobile-nav{
+    display:none; border-top:1px solid var(--line);
+    padding:.6rem 1.25rem 1rem; background:var(--header-bg);
+    -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  }
+  .mobile-nav.open{ display:block; }
+  .mobile-nav a{
+    display:flex; align-items:center; min-height:2.75rem;
+    color:var(--body); font-weight:500; border-bottom:1px solid var(--line);
+  }
+  .mobile-nav a:last-child{ border-bottom:none; }
+  @media (max-width:820px){
+    .main-nav{ display:none; }
+    #menuBtn{ display:inline-flex; }
+  }
+
+  /* ---------- Article ---------- */
+  .wrap{ max-width:46rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  .crumbs{ font-size:.9rem; color:var(--muted); margin-bottom:1.1rem; }
+  .crumbs a{ color:var(--muted); }
+  .crumbs a:hover{ color:var(--blue); }
+  .kicker{
+    display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.06em;
+    text-transform:uppercase; color:var(--blue);
+    background:var(--surface2); border:1px solid var(--line);
+    padding:.3rem .7rem; border-radius:999px; margin-bottom:1rem;
+  }
+  h1{ font-size:2.35rem; font-weight:800; letter-spacing:-.02em; margin:.2rem 0 .8rem; }
+  .byline{ color:var(--muted); font-size:.95rem; margin-bottom:2rem; }
+  .byline strong{ color:var(--ink); font-weight:600; }
+  article p{ margin:0 0 1.15rem; }
+  article h2{ font-size:1.55rem; font-weight:700; letter-spacing:-.01em; margin:2.4rem 0 .8rem; }
+  article h3{ font-size:1.18rem; font-weight:700; margin:1.6rem 0 .5rem; }
+  article ul, article ol{ margin:0 0 1.25rem; padding-left:1.4rem; }
+  article li{ margin-bottom:.55rem; }
+  article li::marker{ color:var(--orange); font-weight:600; }
+  .lead{ font-size:1.14rem; color:var(--body); }
+  .callout{
+    background:var(--surface); border:1px solid var(--line); border-radius:1rem;
+    padding:1.2rem 1.35rem; margin:1.8rem 0;
+  }
+  .callout p{ margin:0; }
+  .callout strong{ color:var(--ink); }
+  .cta-box{
+    background:var(--navy); border-radius:1.1rem; padding:1.7rem 1.6rem; margin:2.4rem 0;
+    color:#E2E8F0;
+  }
+  .cta-box h2{ color:#FFFFFF; margin:0 0 .5rem; font-size:1.4rem; }
+  .cta-box p{ margin:0 0 1.1rem; color:#CBD5E1; }
+  .cta-btns{ display:flex; flex-wrap:wrap; gap:.7rem; }
+  .cta-btn{
+    display:inline-flex; align-items:center; min-height:2.9rem; padding:.6rem 1.25rem;
+    border-radius:.7rem; font-weight:600; font-size:.98rem;
+  }
+  .cta-btn.primary{ background:var(--orange); color:#fff; }
+  .cta-btn.primary:hover{ background:#EA580C; text-decoration:none; }
+  .cta-btn.ghost{ background:transparent; color:#fff; border:1px solid #475569; }
+  .cta-btn.ghost:hover{ border-color:#fff; text-decoration:none; }
+  details.faq{
+    border:1px solid var(--line); border-radius:.9rem; background:var(--surface);
+    padding:0 1.2rem; margin-bottom:.8rem;
+  }
+  details.faq summary{
+    cursor:pointer; font-family:'Plus Jakarta Sans',sans-serif; font-weight:700;
+    color:var(--ink); font-size:1.05rem; padding:1rem 0; list-style:none;
+    display:flex; justify-content:space-between; align-items:center; gap:1rem; min-height:2.25rem;
+  }
+  details.faq summary::-webkit-details-marker{ display:none; }
+  details.faq summary::after{ content:"+"; color:var(--orange); font-size:1.4rem; font-weight:700; line-height:1; }
+  details.faq[open ] summary::after{ content:"–"; }
+  details.faq p{ padding-bottom:1.1rem; margin:0; }
+
+  /* ---------- Footer ---------- */
+  footer{
+    border-top:1px solid var(--line); background:var(--surface);
+    margin-top:2rem;
+  }
+  .footer-inner{
+    max-width:72rem; margin:0 auto; padding:2.6rem 1.25rem 2rem;
+    display:grid; grid-template-columns:2fr 1fr 1fr; gap:2rem;
+  }
+  .footer-inner h3{ font-size:1rem; margin:0 0 .8rem; }
+  .footer-inner ul{ list-style:none; margin:0; padding:0; }
+  .footer-inner li{ margin-bottom:.35rem; }
+  .footer-inner a{ color:var(--body); display:inline-flex; align-items:center; min-height:2rem; }
+  .footer-inner a:hover{ color:var(--blue); }
+  .footer-brand p{ color:var(--muted); font-size:.95rem; max-width:22rem; margin:.5rem 0 0; }
+  .footer-bottom{
+    border-top:1px solid var(--line); padding:1.1rem 1.25rem;
+    text-align:center; color:var(--muted); font-size:.92rem;
+  }
+  .footer-bottom strong{ color:var(--ink); }
+  @media (max-width:720px){
+    .footer-inner{ grid-template-columns:1fr; gap:1.4rem; }
+    h1{ font-size:1.9rem; }
+  }
+
+  /* ---------- Back to top ---------- */
+  #toTop{
+    position:fixed; right:1.1rem; bottom:1.1rem; z-index:60;
+    width:2.9rem; height:2.9rem; border-radius:50%;
+    background:var(--blue); color:#fff; border:none; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:var(--shadow);
+    opacity:0; pointer-events:none; transform:translateY(10px);
+    transition:opacity .3s ease, transform .3s ease;
+  }
+  #toTop.show{ opacity:1; pointer-events:auto; transform:none; }
+  #toTop svg{ width:1.3rem; height:1.3rem; }
+
+  /* ---------- Reveal animation (position-aware system) ---------- */
+  .js-anim [data-reveal]{
+    opacity:0; transform:translateY(56px);
+    transition:opacity .95s ease, transform .95s ease;
+  }
+  .js-anim [data-reveal].revealed{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .js-anim [data-reveal]{ opacity:1; transform:none; transition:none; }
+    #toTop{ transition:none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">Omni<span>Free</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../calculators.html">Calculators</a>
+      <a href="../dev-tools.html">Dev Tools</a>
+      <a href="../image-tools.html">Image Tools</a>
+      <a href="../office-tools.html">Office Tools</a>
+      <a href="../blog.html" class="active">Blog</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark / light theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="../index.html">Home</a>
+    <a href="../calculators.html">Calculators</a>
+    <a href="../dev-tools.html">Dev Tools</a>
+    <a href="../image-tools.html">Image Tools</a>
+    <a href="../office-tools.html">Office Tools</a>
+    <a href="../blog.html">Blog</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <p class="crumbs"><a href="../blog.html">Blog</a> &nbsp;›&nbsp; PDF Guides</p>
+  <span class="kicker">PDF Guide</span>
+  <h1>How to Add a Watermark to a PDF</h1>
+  <p class="byline">By <strong>Yawar Rawi</strong> · December 1, 2026</p>
+
+  <article>
+    <p class="lead" data-reveal>A watermark is a semi-transparent word, logo, or pattern layered over the pages of a document — visible enough to read at a glance, faint enough that the document itself stays usable. Watermarks were used on paper for centuries to identify the maker; in digital files they do the same job, plus a few modern ones. This guide covers adding one online for free, in Adobe Acrobat, and in free desktop software.</p>
+
+    <h2 data-reveal>What a PDF watermark is — and why to use one</h2>
+    <p data-reveal>When you add a watermark to a PDF, the text or image is stamped onto the pages you choose, as part of the page content or as a separate layer. Unlike a password, it does not lock the file — anyone can still open and read it — but it travels with every printed copy and screenshot, which is what makes it useful. The three main reasons:</p>
+    <ul data-reveal>
+      <li><strong>Copyright protection.</strong> A name, © notice, or “Property of …” stamp across a report, ebook, or design proof makes clear who created the work and discourages anyone passing it off as their own.</li>
+      <li><strong>Confidential and draft marking.</strong> “DRAFT”, “CONFIDENTIAL”, “INTERNAL USE ONLY”, and “DO NOT DISTRIBUTE” are the classic stamps for contracts, quotations, and HR documents — they warn every reader how the file should be handled.</li>
+      <li><strong>Branding.</strong> A company logo faded behind invoices, proposals, certificates, and training manuals keeps documents looking consistent and professional, and advertises the business every time the file is forwarded.</li>
+    </ul>
+
+    <h2 data-reveal>Text watermark or image watermark?</h2>
+    <p data-reveal>A text watermark is simply typed words — your name, your company, or a status label — in a font, size, and colour you choose. It is the quickest option, needs no preparation, and suits drafts and confidential files perfectly.</p>
+    <p data-reveal>An image watermark uses a picture instead, usually a logo saved as a PNG with a transparent background. It looks more polished and is harder to imitate casually, which is why businesses prefer it on client-facing documents. The trade-off is setup: you need the logo file ready, and a busy or low-resolution image can look messy when faded. In short: text for internal files, your logo for anything leaving the building.</p>
+
+    <h2 data-reveal>How to add a watermark online for free with Omni Free</h2>
+    <p data-reveal>Browser-based tools are the fastest route when the file is on your phone or you do not want to install anything. Omni Free's PDF tools run in the browser, and the job takes about a minute:</p>
+    <ol data-reveal>
+      <li>Open the <a href="../office-tools.html">PDF tools on the Omni Free office tools page</a> — you will also find them in the PDF section on the <a href="../index.html">Omni Free home page</a>.</li>
+      <li>Choose the watermark tool and upload your PDF.</li>
+      <li>Type your watermark text, or upload a logo image if you prefer an image watermark.</li>
+      <li>Set the opacity, position, and rotation — the tips section below gives good starting values.</li>
+      <li>Apply the watermark and download the finished PDF.</li>
+    </ol>
+    <p data-reveal>Because everything happens in your browser, this route suits everyday documents. For files covered by a strict company policy, use approved software instead.</p>
+
+    <h2 data-reveal>How to add a watermark in Adobe Acrobat</h2>
+    <p data-reveal>If you already use Acrobat, its built-in watermark tool is precise, and it can save your settings for reuse:</p>
+    <ol data-reveal>
+      <li>Open the PDF in Adobe Acrobat.</li>
+      <li>Go to <strong>Edit → Watermark → Add</strong> (in older versions: Tools → Edit PDF → Watermark → Add).</li>
+      <li>Type your text or browse for an image file, then set the font, size, and colour.</li>
+      <li>Set rotation and opacity under Appearance, and place the mark with the position controls.</li>
+      <li>Choose whether the watermark sits on top of the page content or behind it, pick the page range, and click OK.</li>
+      <li>Save the file — ideally as a copy, so your original stays clean.</li>
+    </ol>
+    <p data-reveal>Acrobat can also update or remove watermarks it added, from the same Watermark menu.</p>
+
+    <h2 data-reveal>Free desktop tools that can watermark a PDF</h2>
+    <p data-reveal>Free desktop software handles watermarks well, and keeps files entirely on your own machine:</p>
+    <ul data-reveal>
+      <li><strong>LibreOffice Draw</strong> opens PDFs for editing. Add a text box or image, lower its transparency, send it behind the content, copy it across pages, and export back to PDF. Slower on long documents, but completely free.</li>
+      <li><strong>PDFgear</strong> (Windows and macOS) includes a dedicated watermark feature with text and image stamps, plus batch processing for marking several files at once.</li>
+      <li><strong>Command-line tools</strong> on Linux, such as pdftk or qpdf combined with a pre-made watermark PDF, can stamp whole folders of files in one pass — ideal for recurring jobs like monthly statements.</li>
+    </ul>
+    <p data-reveal>Whichever route you choose, test on a copy first and check a few pages before sharing the result.</p>
+
+    <h2 data-reveal>Tips: opacity, position, and tiling that protect without ruining readability</h2>
+    <p data-reveal>A watermark fails in two directions: so faint nobody notices it, or so bold nobody can read through it. These settings keep it in the useful middle:</p>
+    <ul data-reveal>
+      <li><strong>Opacity:</strong> 10–25% works for most documents. Go higher — around 30–40% — for a short, bold word like DRAFT, where the warning matters more than subtlety, and lower for a logo behind dense text.</li>
+      <li><strong>Position:</strong> a diagonal stamp across the centre is hardest to crop out and is the standard for confidential files. A small mark in a header or footer corner looks cleaner for branding, but is easy to trim away — never rely on it for protection.</li>
+      <li><strong>Tiling:</strong> repeating the watermark in a grid stops anyone removing it by covering one spot, and means screenshots carry the mark too. Use tiling for sensitive files; a single stamp for certificates and letters, where appearance matters.</li>
+      <li><strong>Contrast:</strong> pick a colour that stands out from the page — mid-grey suits most documents. Preview at 100% zoom and print one page to check readability before sending.</li>
+    </ul>
+
+    <div class="callout" data-reveal>
+      <p><strong>Quick rule:</strong> if you can read the document comfortably at arm's length and still notice the watermark in your peripheral vision, the balance is right.</p>
+    </div>
+
+    <h2 data-reveal>How to remove a watermark you own</h2>
+    <p data-reveal>If the watermark is yours, removing it is straightforward. The simplest method is to plan ahead: keep the original unwatermarked file, and just use that copy. If you no longer have it, Acrobat removes watermarks it recognises via <strong>Edit → Watermark → Remove</strong>, and many editors can delete a watermark layer page by page.</p>
+    <p data-reveal>Note that a watermark flattened into the page content — common after “printing” a file to PDF or scanning it — cannot be lifted off cleanly, because it is no longer a separate layer. And only remove watermarks from documents you own or are authorised to edit.</p>
+
+    <div class="cta-box" data-reveal>
+      <h2>Try it now — free PDF tools</h2>
+      <p>Watermark, merge, split, compress and convert PDFs in your browser with Omni Free's free tool suite.</p>
+      <div class="cta-btns">
+        <a class="cta-btn primary" href="../office-tools.html">Open the PDF tools</a>
+        <a class="cta-btn ghost" href="../index.html">Browse all tools</a>
+      </div>
+    </div>
+
+    <h2 data-reveal>Frequently asked questions</h2>
+
+    <details class="faq" data-reveal>
+      <summary>Is it free to add a watermark to a PDF?</summary>
+      <p>Yes. Browser-based tools such as Omni Free's PDF tools let you stamp a PDF without installing anything, and free desktop software like LibreOffice can do it too. Acrobat's watermark tool is part of its paid plans.</p>
+    </details>
+    <details class="faq" data-reveal>
+      <summary>Will a watermark stop people from copying my PDF?</summary>
+      <p>Not completely. A watermark does not lock the file — it identifies the owner, deters casual reuse, and survives printing and screenshots. For real access control, add a password or permissions settings as well.</p>
+    </details>
+    <details class="faq" data-reveal>
+      <summary>What opacity should a PDF watermark use?</summary>
+      <p>Between 10% and 25% suits most documents: visible at a glance, with the text underneath still easy to read. Use 30–40% for a short, bold word like DRAFT, and less for a logo behind dense paragraphs.</p>
+    </details>
+    <details class="faq" data-reveal>
+      <summary>Can I add a watermark to only some pages of a PDF?</summary>
+      <p>Yes. Most tools, including Acrobat, offer a page-range option — stamp all pages, one page, or a range such as pages 2–5, which is handy for leaving a cover page clean.</p>
+    </details>
+    <details class="faq" data-reveal>
+      <summary>Can I remove a watermark from a PDF someone sent me?</summary>
+      <p>Only with documents you own or are authorised to edit. A watermark added as a separate layer can be removed in editors such as Acrobat; a flattened one cannot be lifted off cleanly. When in doubt, ask the sender for a clean copy.</p>
+    </details>
+
+    <p data-reveal style="margin-top:2rem;">More guides live on the <a href="../blog.html">Omni Free blog</a> — step-by-step tutorials for the calculators, developer utilities, image tools and more.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="../index.html">Omni<span>Free</span></a>
+      <p>Free online tools for everyday tasks — calculators, developer utilities, image editors and PDF tools that run in your browser.</p>
+    </div>
+    <div>
+      <h3>Tools</h3>
+      <ul>
+        <li><a href="../calculators.html">Calculators</a></li>
+        <li><a href="../dev-tools.html">Dev Tools</a></li>
+        <li><a href="../image-tools.html">Image Tools</a></li>
+        <li><a href="../office-tools.html">Office Tools</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 Omni Free · Built by <strong>Yawar Rawi</strong>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function () {
+  /* Theme toggle (in-memory only) */
+  var root = document.documentElement;
+  var toggle = document.getElementById('themeToggle');
+  function effectiveTheme() {
+    if (root.getAttribute('data-theme')) return root.getAttribute('data-theme');
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  toggle.addEventListener('click', function () {
+    root.setAttribute('data-theme', effectiveTheme() === 'dark' ? 'light' : 'dark');
+  });
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileNav = document.getElementById('mobileNav');
+  menuBtn.addEventListener('click', function () {
+    var open = mobileNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  mobileNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      mobileNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* Reveal system: IntersectionObserver + position-aware scroll fallback.
+     An element is revealed only when its top is above 95% of the viewport
+     height. No timed global reveal-all. */
+  var pending = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+  function inRange(el) {
+    return el.getBoundingClientRect().top < window.innerHeight * 0.95;
+  }
+  function reveal(el) {
+    el.classList.add('revealed');
+    var i = pending.indexOf(el);
+    if (i !== -1) pending.splice(i, 1);
+  }
+  function sweep() {
+    for (var i = pending.length - 1; i >= 0; i--) {
+      if (inRange(pending[i])) reveal(pending[i]);
+    }
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting && inRange(entry.target)) {
+          reveal(entry.target);
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
+    pending.forEach(function (el) { io.observe(el); });
+  }
+  var ticking = false;
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { sweep(); ticking = false; });
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  sweep();
+
+  /* Back to top — appears after 600px */
+  var toTop = document.getElementById('toTop');
+  function checkTop() {
+    if (window.scrollY > 600) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }
+  window.addEventListener('scroll', checkTop, { passive: true });
+  checkTop();
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+<script defer src="data:application/javascript;base64,LyogVmVyY2VsIFdlYiBBbmFseXRpY3Mg4oCUIGJvb3RzdHJhcCBsb2FkZXIuCiAgIFF1ZXVlcyBldmVudHMgb24gd2luZG93LnZhIGFuZCBpbmplY3RzIHRoZSBWZXJjZWwgaW5zaWdodHMgc2NyaXB0CiAgIHNlcnZlZCBmcm9tIHRoZSBkZXBsb3ltZW50IGF0IC9fdmVyY2VsL2luc2lnaHRzL3NjcmlwdC5qcy4gKi8KKGZ1bmN0aW9uICgpIHsKICB2YXIgdyA9IHdpbmRvdzsKICB3LnZhID0gdy52YSB8fCBmdW5jdGlvbiAoKSB7ICh3LnZhcSA9IHcudmFxIHx8IFtdKS5wdXNoKGFyZ3VtZW50cyk7IH07CiAgaWYgKGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJ3NjcmlwdFtzcmMqPSIvX3ZlcmNlbC9pbnNpZ2h0cy9zY3JpcHQuanMiXScpKSByZXR1cm47CiAgdmFyIHMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzY3JpcHQnKTsKICBzLnNyYyA9ICcvX3ZlcmNlbC9pbnNpZ2h0cy9zY3JpcHQuanMnOwogIHMuZGVmZXIgPSB0cnVlOwogIHMuZGF0YXNldC5zZGtuID0gJ0B2ZXJjZWwvYW5hbHl0aWNzJzsKICBzLmRhdGFzZXQuc2RrdiA9ICcxJzsKICBkb2N1bWVudC5oZWFkLmFwcGVuZENoaWxkKHMpOwp9KSgpOwo="></script>
+</body>
+</html>
