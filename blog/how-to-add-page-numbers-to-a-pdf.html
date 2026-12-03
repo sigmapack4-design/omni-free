@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>How to Add Page Numbers to a PDF | Omni Free Blog</title>
+<meta name="description" content="Add page numbers to a PDF in minutes — free, in your browser. Choose the format, pick the position, skip the cover page, and download your numbered PDF with the Omni Free Page Numbers tool." />
+<link rel="canonical" href="https://sigmapack4-design.github.io/omni-free/blog/how-to-add-page-numbers-to-a-pdf.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Omni Free" />
+<meta property="og:title" content="How to Add Page Numbers to a PDF | Omni Free Blog" />
+<meta property="og:description" content="Add page numbers to a PDF in minutes — free, in your browser. Choose the format, pick the position, skip the cover page, and download your numbered PDF with the Omni Free Page Numbers tool." />
+<meta property="og:url" content="https://sigmapack4-design.github.io/omni-free/blog/how-to-add-page-numbers-to-a-pdf.html" />
+<meta property="article:published_time" content="2026-12-03" />
+<meta property="article:author" content="Yawar Rawi" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="How to Add Page Numbers to a PDF | Omni Free Blog" />
+<meta name="twitter:description" content="Add page numbers to a PDF in minutes — free, in your browser. Choose the format, pick the position, skip the cover page, and download your numbered PDF with the Omni Free Page Numbers tool." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Add Page Numbers to a PDF",
+  "description": "Add page numbers to a PDF in minutes — free, in your browser. Choose the format, pick the position, skip the cover page, and download your numbered PDF with the Omni Free Page Numbers tool.",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "author": { "@type": "Person", "name": "Yawar Rawi" },
+  "publisher": { "@type": "Organization", "name": "Omni Free" },
+  "mainEntityOfPage": "https://sigmapack4-design.github.io/omni-free/blog/how-to-add-page-numbers-to-a-pdf.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I add page numbers to a PDF for free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Omni Free Page Numbers tool is free, runs in your browser, and needs no account or sign-up. Open the PDF tools, choose Page Numbers, pick your file, set the format and position, and download." }
+    },
+    {
+      "@type": "Question",
+      "name": "Will page numbers work on a scanned PDF?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The number is stamped onto each page as a new layer, so it works whether the page holds typed text or a scanned image. No text recognition is needed." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I start numbering from a page other than the first?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Set the starting number when you add the numbers — for example, start at 1 on the second page so the cover stays blank, or start at 5 if the first four pages are front matter that should not count." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I remove page numbers after adding them?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Not with one click. Stamped numbers become part of each page, so removing them means editing every page. That is why it pays to keep the original unnumbered file and to check the result before sharing the numbered copy." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do page numbers make the file much bigger?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Barely. A page number is a tiny piece of text stamped on each page, so the file grows by only a few kilobytes — far less than adding an image or a new page." }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --navy:#0F172A; --blue:#2563EB; --blue-dark:#1D4ED8; --orange:#F97316;
+    --bg:#FFFFFF; --bg-soft:#F4F6FB; --surface:#FFFFFF;
+    --text:#0F172A; --muted:#475569; --faint:#64748B;
+    --border:#E2E8F0; --code-bg:#EEF2F7;
+    --header-bg:rgba(255,255,255,.82);
+    --shadow:0 10px 30px rgba(15,23,42,.08);
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0B1120; --bg-soft:#0F172A; --surface:#111C33;
+      --text:#E7EDF7; --muted:#A9B7CC; --faint:#8494AC;
+      --border:#22314F; --code-bg:#0F1B31;
+      --header-bg:rgba(11,17,32,.82);
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      color-scheme:dark;
+    }
+  }
+  :root[data-theme="light"]{
+    --bg:#FFFFFF; --bg-soft:#F4F6FB; --surface:#FFFFFF;
+    --text:#0F172A; --muted:#475569; --faint:#64748B;
+    --border:#E2E8F0; --code-bg:#EEF2F7;
+    --header-bg:rgba(255,255,255,.82);
+    --shadow:0 10px 30px rgba(15,23,42,.08);
+    color-scheme:light;
+  }
+  :root[data-theme="dark"]{
+    --bg:#0B1120; --bg-soft:#0F172A; --surface:#111C33;
+    --text:#E7EDF7; --muted:#A9B7CC; --faint:#8494AC;
+    --border:#22314F; --code-bg:#0F1B31;
+    --header-bg:rgba(11,17,32,.82);
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+    color-scheme:dark;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{ font-family:"Plus Jakarta Sans","Inter",sans-serif; line-height:1.25; color:var(--text); }
+  a{ color:var(--blue); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  ::selection{ background:rgba(37,99,235,.22); }
+  button, summary{ min-height:2.25rem; }
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky; top:0; z-index:50;
+    background:var(--header-bg);
+    -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border);
+  }
+  .header-inner{
+    max-width:1120px; margin:0 auto; padding:0 20px;
+    height:64px; display:flex; align-items:center; gap:20px;
+  }
+  .brand{
+    font-family:"Plus Jakarta Sans",sans-serif; font-weight:800; font-size:21px;
+    color:var(--text); letter-spacing:-.02em; white-space:nowrap;
+  }
+  .brand:hover{ text-decoration:none; }
+  .brand .accent{ color:var(--orange); }
+  .main-nav{ display:flex; gap:26px; margin-left:12px; }
+  .main-nav a{ color:var(--muted); font-size:15px; font-weight:500; display:inline-flex; align-items:center; min-height:2.25rem; }
+  .main-nav a:hover{ color:var(--text); text-decoration:none; }
+  .main-nav a[aria-current="page"]{ color:var(--blue); font-weight:600; }
+  .header-actions{ margin-left:auto; display:flex; align-items:center; gap:10px; }
+  .icon-btn{
+    width:40px; height:40px; border-radius:10px; border:1px solid var(--border);
+    background:var(--surface); color:var(--text); cursor:pointer;
+    display:inline-flex; align-items:center; justify-content:center; flex:none;
+  }
+  .icon-btn:hover{ border-color:var(--blue); color:var(--blue); }
+  .icon-btn svg{ width:19px; height:19px; }
+  .menu-btn{ display:none; }
+  .mobile-nav{
+    display:none; border-top:1px solid var(--border);
+    padding:10px 20px 16px; background:var(--header-bg);
+    -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  }
+  .mobile-nav.open{ display:block; }
+  .mobile-nav a{ display:flex; align-items:center; min-height:2.75rem; padding:10px 4px; color:var(--muted); font-weight:500; font-size:16px; border-bottom:1px solid var(--border); }
+  .mobile-nav a:last-child{ border-bottom:none; }
+  .mobile-nav a[aria-current="page"]{ color:var(--blue); font-weight:600; }
+
+  /* ---------- Article layout ---------- */
+  .wrap{ max-width:760px; margin:0 auto; padding:0 20px; }
+  .breadcrumb{ padding:26px 0 0; font-size:14px; color:var(--faint); }
+  .breadcrumb a{ color:var(--faint); display:inline-flex; align-items:center; min-height:2rem; }
+  .breadcrumb a:hover{ color:var(--blue); }
+  .breadcrumb .sep{ margin:0 7px; }
+  .post-head{ padding:14px 0 8px; }
+  .tag{
+    display:inline-block; font-size:12.5px; font-weight:600; letter-spacing:.04em;
+    color:var(--blue); background:rgba(37,99,235,.1);
+    padding:5px 12px; border-radius:999px; margin-bottom:18px;
+  }
+  h1{ font-size:clamp(31px, 6vw, 44px); font-weight:800; letter-spacing:-.02em; margin:0 0 16px; }
+  .lede{ font-size:19px; color:var(--muted); margin:0 0 22px; line-height:1.65; }
+  .byline{
+    display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center;
+    font-size:14.5px; color:var(--faint);
+    padding:14px 0 20px; border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+    margin-bottom:34px;
+  }
+  .byline .author{ color:var(--text); font-weight:600; }
+  .byline .dot{ width:4px; height:4px; border-radius:50%; background:var(--faint); }
+
+  article h2{ font-size:26px; font-weight:700; letter-spacing:-.01em; margin:42px 0 12px; }
+  article p{ margin:0 0 16px; }
+  article ul, article ol{ margin:0 0 18px; padding-left:24px; }
+  article li{ margin-bottom:8px; }
+  article strong{ color:var(--text); font-weight:600; }
+
+  .steps{ counter-reset:step; list-style:none; padding:0; margin:0 0 18px; }
+  .steps li{
+    counter-increment:step; position:relative;
+    padding:0 0 20px 52px; margin:0;
+  }
+  .steps li::before{
+    content:counter(step);
+    position:absolute; left:0; top:1px;
+    width:34px; height:34px; border-radius:50%;
+    background:var(--blue); color:#fff;
+    font-family:"Plus Jakarta Sans",sans-serif; font-weight:700; font-size:16px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .steps li::after{
+    content:""; position:absolute; left:16.5px; top:42px; bottom:2px;
+    width:1px; background:var(--border);
+  }
+  .steps li:last-child{ padding-bottom:4px; }
+  .steps li:last-child::after{ display:none; }
+  .steps .step-title{ font-weight:600; color:var(--text); display:block; margin-bottom:2px; }
+
+  .checklist{ list-style:none; padding:0; margin:0 0 18px; }
+  .checklist li{
+    position:relative; padding-left:34px; margin-bottom:12px;
+  }
+  .checklist li::before{
+    content:"✓";
+    position:absolute; left:0; top:1px;
+    width:22px; height:22px; border-radius:50%;
+    background:rgba(37,99,235,.12); color:var(--blue);
+    font-size:13px; font-weight:700; line-height:1;
+    display:flex; align-items:center; justify-content:center;
+  }
+
+  details.faq{
+    border:1px solid var(--border); border-radius:12px; background:var(--surface);
+    padding:0 20px; margin-bottom:12px;
+  }
+  details.faq summary{
+    cursor:pointer; font-family:"Plus Jakarta Sans",sans-serif; font-weight:700;
+    color:var(--text); font-size:16.5px; padding:16px 0; list-style:none;
+    display:flex; justify-content:space-between; align-items:center; gap:16px;
+  }
+  details.faq summary::-webkit-details-marker{ display:none; }
+  details.faq summary::after{ content:"+"; color:var(--orange); font-size:22px; font-weight:700; line-height:1; flex:none; }
+  details.faq[open] summary::after{ content:"–"; }
+  details.faq p{ padding-bottom:18px; margin:0; color:var(--muted); }
+
+  .cta{
+    margin:44px 0 10px; border-radius:16px; padding:30px 28px;
+    background:var(--navy); color:#E7EDF7; text-align:left;
+  }
+  .cta h2{ color:#fff; margin:0 0 8px; font-size:24px; }
+  .cta p{ color:#B9C6DC; margin:0 0 20px; }
+  .cta-btn{
+    display:inline-flex; align-items:center; gap:9px;
+    background:var(--orange); color:#fff; font-weight:600; font-size:16px;
+    padding:13px 24px; border-radius:10px; min-height:2.9rem;
+  }
+  .cta-btn:hover{ text-decoration:none; background:#EA6A0A; }
+  .cta .cta-note{ font-size:13.5px; color:#8494AC; margin:14px 0 0; }
+
+  .more-links{ margin:36px 0 0; padding:22px 0 6px; border-top:1px solid var(--border); }
+  .more-links h2{ font-size:19px; margin:0 0 12px; }
+  .more-links ul{ list-style:none; padding:0; margin:0; }
+  .more-links li{ margin-bottom:9px; }
+  .more-links a{ font-weight:500; display:inline-flex; align-items:center; min-height:2rem; }
+
+  /* ---------- Footer ---------- */
+  footer{
+    margin-top:56px; border-top:1px solid var(--border); background:var(--bg-soft);
+  }
+  .footer-inner{
+    max-width:1120px; margin:0 auto; padding:34px 20px 40px;
+    display:flex; flex-wrap:wrap; gap:22px 40px; justify-content:space-between; align-items:flex-start;
+  }
+  .footer-brand{ font-family:"Plus Jakarta Sans",sans-serif; font-weight:800; font-size:19px; color:var(--text); }
+  .footer-brand .accent{ color:var(--orange); }
+  .footer-tag{ color:var(--faint); font-size:14.5px; margin-top:5px; max-width:340px; }
+  .footer-links{ display:flex; gap:44px; flex-wrap:wrap; }
+  .footer-links h3{ font-size:14px; margin:0 0 10px; }
+  .footer-links ul{ list-style:none; margin:0; padding:0; }
+  .footer-links li{ margin-bottom:7px; }
+  .footer-links a{ color:var(--muted); font-size:14.5px; display:inline-flex; align-items:center; min-height:2rem; }
+  .footer-bottom{
+    max-width:1120px; margin:0 auto; padding:16px 20px 26px;
+    border-top:1px solid var(--border);
+    font-size:13.5px; color:var(--faint); text-align:center;
+  }
+
+  /* ---------- Back to top ---------- */
+  .to-top{
+    position:fixed; right:20px; bottom:20px; z-index:60;
+    width:46px; height:46px; border-radius:12px; border:none; cursor:pointer;
+    background:var(--blue); color:#fff; box-shadow:var(--shadow);
+    display:flex; align-items:center; justify-content:center;
+    opacity:0; visibility:hidden; transform:translateY(10px);
+    transition:opacity .3s ease, transform .3s ease, visibility .3s;
+  }
+  .to-top svg{ width:20px; height:20px; }
+  .to-top.show{ opacity:1; visibility:visible; transform:none; }
+  .to-top:hover{ background:var(--blue-dark); }
+
+  /* ---------- Reveal animations (js-anim gated, position-aware) ---------- */
+  .js-anim [data-reveal]{ opacity:0; transform:translateY(56px); }
+  .js-anim [data-reveal].revealed{
+    opacity:1; transform:translateY(0);
+    transition:opacity .95s cubic-bezier(.22,.61,.36,1), transform .95s cubic-bezier(.22,.61,.36,1);
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .js-anim [data-reveal]{ opacity:1; transform:none; }
+    .js-anim [data-reveal].revealed{ transition:none; }
+    .to-top{ transition:none; }
+  }
+
+  @media (max-width:760px){
+    .main-nav{ display:none; }
+    .menu-btn{ display:inline-flex; }
+    body{ font-size:16.5px; }
+    .cta{ padding:24px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">Omni<span class="accent">Free</span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../index.html">PDF Tools</a>
+      <a href="../image-tools.html">Image Tools</a>
+      <a href="../calculators.html">Calculators</a>
+      <a href="../dev-tools.html">Dev Tools</a>
+      <a href="../blog.html" aria-current="page">Blog</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark / light theme">
+        <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="../index.html">PDF Tools</a>
+    <a href="../image-tools.html">Image Tools</a>
+    <a href="../calculators.html">Calculators</a>
+    <a href="../dev-tools.html">Dev Tools</a>
+    <a href="../blog.html" aria-current="page">Blog</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb" data-reveal>
+    <a href="../blog.html">Blog</a><span class="sep">›</span><span>PDF Guides</span>
+  </nav>
+
+  <div class="post-head" data-reveal>
+    <span class="tag">PDF Guide</span>
+    <h1>How to Add Page Numbers to a PDF</h1>
+    <p class="lede">A PDF without page numbers is harder to navigate, harder to print, and harder to talk about. This guide shows how to add page numbers to any PDF in minutes — free, in your browser — and how to choose a format and position that suits the document.</p>
+    <div class="byline">
+      <span>By <span class="author">Yawar Rawi</span></span>
+      <span class="dot" aria-hidden="true"></span>
+      <time datetime="2026-12-03">December 3, 2026</time>
+      <span class="dot" aria-hidden="true"></span>
+      <span>5 min read</span>
+    </div>
+  </div>
+
+  <article>
+    <h2 data-reveal>Why page numbers matter</h2>
+    <p data-reveal>A numbered document is easier to use in four everyday situations. First, navigation: in a 40-page report, a reader can jump to page 27 instead of scrolling and guessing. Second, printing: if a stack of printed pages falls off a desk, the numbers put it back in order in seconds. Third, references: “see page 14” only works when the pages are actually numbered, and reviewers, teachers, and clients all refer to pages this way. Fourth, professionalism: numbered pages look finished, while unnumbered ones look like a draft that escaped. If a document will be read, printed, shared, or reviewed by anyone else, it should have page numbers.</p>
+
+    <h2 data-reveal>Decide the format before you start</h2>
+    <p data-reveal>Page numbers come in a few common styles, and the right one depends on the document. Plain numbers — 1, 2, 3 — are the simplest choice and suit almost everything. “Page 3 of 12” shows the reader how far through the document they are, which works well for reports, proposals, and manuals. Roman numerals — i, ii, iii — are the convention for front matter such as a title page, contents, and preface in a thesis or book, with Arabic numbers starting at chapter one. Chapter-based numbers such as 3-1, 3-2 restart the count in each chapter and suit long manuals. Pick one style for the whole document and stick to it: mixing styles inside one file looks like a mistake, even when it was deliberate.</p>
+
+    <h2 data-reveal>Where to put the numbers</h2>
+    <p data-reveal>Position matters almost as much as the format. Bottom centre is the classic choice for books, reports, and theses — readers expect it there. Bottom right is common in business documents and letters. Top right works when the footer already holds other information, but avoid stamping a number where a header already sits, or the two will collide. Whatever you choose, keep the number clear of the page edge — printers cut off anything too close to the margin — and clear of existing footer text such as a company name or a confidentiality note. One page, one number, in the same place every time: consistency is what makes numbers useful.</p>
+
+    <h2 data-reveal>Add page numbers free with Omni Free</h2>
+    <p data-reveal>Omni Free has a free Page Numbers tool in its PDF toolkit. It runs entirely in your browser, with no sign-up and no file upload to a server. The steps:</p>
+    <ol class="steps" data-reveal>
+      <li><span class="step-title">Open the PDF tools</span>Go to the <a href="../index.html">Omni Free home page</a> and choose the Page Numbers tool.</li>
+      <li><span class="step-title">Select your PDF</span>Pick the file from your device. It stays on your computer while you work on it.</li>
+      <li><span class="step-title">Choose the format and position</span>Pick plain numbers or “Page X of Y”, choose bottom centre, bottom right, or top right, and set the number the first page should start from.</li>
+      <li><span class="step-title">Download the numbered PDF</span>Check the result, then download. The original file on your device is untouched, so you can always go back and try a different style.</li>
+    </ol>
+
+    <h2 data-reveal>Skipping the cover page</h2>
+    <p data-reveal>Most documents have a cover or title page that should not carry a visible number, even though it still counts as page one. The usual fix is to start the visible numbering on the second page, so the cover shows nothing and the first content page reads “2” — or reads “1” if you set the count to start there. Either way, decide before you stamp: a cover page with a big “1” on it looks wrong, and a document whose numbering starts at 2 on the first content page confuses readers. If your cover is a separate file, merge it with the rest of the document first, then number the combined file in one pass.</p>
+
+    <h2 data-reveal>Mistakes to avoid</h2>
+    <p data-reveal>Stamp over an existing footer and you get two numbers on every page — check whether the PDF already has numbers before adding more. Place numbers too close to the edge and a printer will trim them off; leave a comfortable margin. Reorganise pages after numbering and the numbers no longer match the order — always merge, split, or reorder first, then number last. And keep the original unnumbered file: once numbers are stamped onto a PDF they become part of the page, so going back to a clean copy is much easier than removing them one page at a time.</p>
+
+    <h2 data-reveal>Checklist before you download</h2>
+    <ul class="checklist" data-reveal>
+      <li>The format matches the document: plain numbers for most files, “Page X of Y” for reports, roman numerals only for front matter.</li>
+      <li>The position is clear of headers, footers, and the page edge.</li>
+      <li>The starting number is right, and the cover page is handled.</li>
+      <li>First, middle, and last pages checked — the numbers run in order and none are hidden behind other text.</li>
+    </ul>
+
+    <h2 data-reveal>Frequently asked questions</h2>
+
+    <details class="faq" data-reveal>
+      <summary>Can I add page numbers to a PDF for free?</summary>
+      <p>Yes. The Omni Free Page Numbers tool is free, runs in your browser, and needs no account or sign-up. Open the PDF tools, choose Page Numbers, pick your file, set the format and position, and download.</p>
+    </details>
+    <details class="faq" data-reveal>
+      <summary>Will page numbers work on a scanned PDF?</summary>
+      <p>Yes. The number is stamped onto each page as a new layer, so it works whether the page holds typed text or a scanned image. No text recognition is needed.</p>
+    </details>
+    <details class="faq" data-reveal>
+      <summary>Can I start numbering from a page other than the first?</summary>
+      <p>Yes. Set the starting number when you add the numbers — for example, start at 1 on the second page so the cover stays blank, or start at 5 if the first four pages are front matter that should not count.</p>
+    </details>
+    <details class="faq" data-reveal>
+      <summary>Can I remove page numbers after adding them?</summary>
+      <p>Not with one click. Stamped numbers become part of each page, so removing them means editing every page. That is why it pays to keep the original unnumbered file and to check the result before sharing the numbered copy.</p>
+    </details>
+    <details class="faq" data-reveal>
+      <summary>Do page numbers make the file much bigger?</summary>
+      <p>Barely. A page number is a tiny piece of text stamped on each page, so the file grows by only a few kilobytes — far less than adding an image or a new page.</p>
+    </details>
+
+    <div class="cta" data-reveal>
+      <h2>Number your PDF now?</h2>
+      <p>Open the free Page Numbers tool on the Omni Free PDF Tools page — it runs in your browser, with no sign-up.</p>
+      <a class="cta-btn" href="../index.html">Add page numbers to a PDF</a>
+      <p class="cta-note">Free, no sign-up, and your file never leaves your device.</p>
+    </div>
+
+    <div class="more-links" data-reveal>
+      <h2>Keep reading</h2>
+      <ul>
+        <li><a href="../blog.html">All articles on the Omni Free blog</a></li>
+        <li><a href="how-to-compress-a-pdf-without-losing-quality.html">How to Compress a PDF Without Losing Quality</a></li>
+        <li><a href="../index.html">Browse all free Omni Free tools</a></li>
+      </ul>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Omni<span class="accent">Free</span></div>
+      <p class="footer-tag">Free online tools for PDFs, images, and everyday calculations — everything runs in your browser.</p>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h3>Tools</h3>
+        <ul>
+          <li><a href="../index.html">PDF Tools</a></li>
+          <li><a href="../image-tools.html">Image Tools</a></li>
+          <li><a href="../calculators.html">Calculators</a></li>
+          <li><a href="../office-tools.html">Office Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../dev-tools.html">Dev Tools</a></li>
+          <li><a href="../index.html">Home</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 Omni Free · Built by Yawar Rawi
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+  // Gate reveal animations on JS availability (no-JS visitors see everything).
+  document.documentElement.classList.add('js-anim');
+
+  // ---------- Theme toggle (in-memory for this visit; default follows system) ----------
+  (function () {
+    var root = document.documentElement;
+    var sun = document.getElementById('themeIconSun');
+    var moon = document.getElementById('themeIconMoon');
+    function effectiveDark() {
+      var t = root.getAttribute('data-theme');
+      if (t === 'dark') return true;
+      if (t === 'light') return false;
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    function paint() {
+      var dark = effectiveDark();
+      sun.style.display = dark ? 'none' : 'block';
+      moon.style.display = dark ? 'block' : 'none';
+    }
+    document.getElementById('themeToggle').addEventListener('click', function () {
+      root.setAttribute('data-theme', effectiveDark() ? 'light' : 'dark');
+      paint();
+    });
+    if (window.matchMedia) {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      if (mq.addEventListener) mq.addEventListener('change', paint);
+    }
+    paint();
+  })();
+
+  // ---------- Mobile menu ----------
+  (function () {
+    var btn = document.getElementById('menuToggle');
+    var nav = document.getElementById('mobileNav');
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+  })();
+
+  // ---------- Reveal on scroll: IntersectionObserver + position-aware fallback ----------
+  (function () {
+    var items = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+    if (!items.length) return;
+    var pending = items.slice();
+
+    function reveal(el) {
+      el.classList.add('revealed');
+      var i = pending.indexOf(el);
+      if (i !== -1) pending.splice(i, 1);
+    }
+    // Position-aware sweep: only reveal elements whose top is above 95% of the viewport.
+    function sweep() {
+      var limit = window.innerHeight * 0.95;
+      for (var i = pending.length - 1; i >= 0; i--) {
+        if (pending[i].getBoundingClientRect().top < limit) reveal(pending[i]);
+      }
+    }
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting && entry.target.getBoundingClientRect().top < window.innerHeight * 0.95) {
+            reveal(entry.target);
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
+      items.forEach(function (el) { io.observe(el); });
+    }
+
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () { sweep(); ticking = false; });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    sweep(); // initial pass for anything already in view
+  })();
+
+  // ---------- Back to top (appears after 600px) ----------
+  (function () {
+    var btn = document.getElementById('toTop');
+    function check() {
+      if (window.scrollY > 600) btn.classList.add('show');
+      else btn.classList.remove('show');
+    }
+    window.addEventListener('scroll', check, { passive: true });
+    check();
+    btn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+</script>
+<script defer src="data:application/javascript;base64,LyogVmVyY2VsIFdlYiBBbmFseXRpY3Mg4oCUIGJvb3RzdHJhcCBsb2FkZXIuCiAgIFF1ZXVlcyBldmVudHMgb24gd2luZG93LnZhIGFuZCBpbmplY3RzIHRoZSBWZXJjZWwgaW5zaWdodHMgc2NyaXB0CiAgIHNlcnZlZCBmcm9tIHRoZSBkZXBsb3ltZW50IGF0IC9fdmVyY2VsL2luc2lnaHRzL3NjcmlwdC5qcy4gKi8KKGZ1bmN0aW9uICgpIHsKICB2YXIgdyA9IHdpbmRvdzsKICB3LnZhID0gdy52YSB8fCBmdW5jdGlvbiAoKSB7ICh3LnZhcSA9IHcudmFxIHx8IFtdKS5wdXNoKGFyZ3VtZW50cyk7IH07CiAgaWYgKGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJ3NjcmlwdFtzcmMqPSIvX3ZlcmNlbC9pbnNpZ2h0cy9zY3JpcHQuanMiXScpKSByZXR1cm47CiAgdmFyIHMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzY3JpcHQnKTsKICBzLnNyYyA9ICcvX3ZlcmNlbC9pbnNpZ2h0cy9zY3JpcHQuanMnOwogIHMuZGVmZXIgPSB0cnVlOwogIHMuZGF0YXNldC5zZGtuID0gJ0B2ZXJjZWwvYW5hbHl0aWNzJzsKICBzLmRhdGFzZXQuc2RrdiA9ICcxJzsKICBkb2N1bWVudC5oZWFkLmFwcGVuZENoaWxkKHMpOwp9KSgpOwo="></script>
+</body>
+</html>
